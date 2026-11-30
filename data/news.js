@@ -2,8 +2,44 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-11-30T07:51:05.298Z",
+  "actualizado": "2026-11-30T13:36:12.357Z",
   "items": [
+    {
+      "titulo": "GTA VI Player Count: 39M PS5 Players, Leak Says 43.8M",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0t3aF9JVTY0NExJemlHZTFHemwyWjRDdDFkY1BHYm5qWGtwSWVaZHBmWk1Rcm9BMUY5WVpGajlKejhzZVJkbDN1LUItenA3MUV1dXhudk9Ea1dPN21YSUJweHdCLXc1cmp2ZVVWNVBYVm5XLWQwUHJ6clpFMG9UUVd4OWxYUlB1LWFyYzlGSEF4dw?oc=5",
+      "fuente": "shattered.io",
+      "fecha": "2026-11-30T13:20:08.000Z",
+      "imagen": "",
+      "categoria": "Rumores"
+    },
+    {
+      "titulo": "How to use Focus in GTA 6 and level it up fast",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44VTdmVVdWTGxsNkw0dEMtcGdHSDVJTDZIbjFEWGJmNHZsOHlGR1l1SXJZNlFSNE5OUndkaG1WVlpITUs1OXpHQm9uanNuQzdOY0FGZDI3T3VrckdCRXM1Ukl3?oc=5",
+      "fuente": "Red Bull",
+      "fecha": "2026-11-30T12:30:32.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "GTA VI Soundtrack Makes History as First Video Game Album to Top Billboard 200",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMzJ0dzgtMF9qcXVvV2c1Q2Q1OXBWdndWQzBNSFVDMExmNDd5MzEzU1F0aXlJVkh3MF8zT3dWQjNOcjRSTEZoQUxTNXhXMHdxUmRweDZrUHdBeWlfaU5JMUpnWUVxUEwwVDFkOWNla01kS3pxdE9MTFNzYmNCUU5BbTJyNlA3b1BQdkZSVjg5Nl9mQ2w0aDhqWEt1Zy1md3A1aXdvRE5YbUN5TUtwVkpMVDNfLVpaMmRx?oc=5",
+      "fuente": "Indie Boulevard Magazine",
+      "fecha": "2026-11-30T12:13:26.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 has surpassed 53 million units sold in one week, already close to becoming an all-time Top 10 best-selling game",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZ3drZzVXTnZYc3pOUktEOHd1VUJjUmsyd3hxZmE1Um80dUxmU0lfR1lXTldCNjF1VXpLRkdZUkc1SmszNVQ4NnZkNklnNUwzYWhIdlNpWEk0Mjd1QmlUWGVSNkl5aThUNlliX0FXT0RZSExCbnEtREEtLXNHU1FzNXhILVEzcnZWaTAySjRFcTRKbnhJM2Z1dzM3b3h1R3JZUnplTUxGZnp2MXVIMk5qOUpCUEZDUDVzaVdSYkFHR010d1FHNFJiVWxvWDlWckRJLS0xQmFGdm5qUGlLcDFzS1BkeGUzcmI4V2pCQkRMV3o0Qkw4LVhvaQ?oc=5",
+      "fuente": "TweakTown",
+      "fecha": "2026-11-30T09:32:16.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "Port no oficial de GTA 6 para PC: qué significan los 180 FPS",
       "resumen": "",
@@ -658,42 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSnVEaTU1WGgyTEJQVkxWM3pvRGkxREF0T3h5dkdyZTU2dmlZbHdVd1FjWmVwV243czd1LXE1Wk1DYzRZS2wxVHNmUl96elRpUFlhal83d2Vwc08ybXYxaUN2XzF6TmQ2alFpT1E4UFZyTl9pSkpWbTh3OHR2LWRPMHhoSHhSZV8wMnYyMk1XVmhBdmxhUFVTNHB6dHAwaDJjMmFaUWtxWV90ZGNXN2FqR0Y3X05QejQ1UjRlVGQ5azRDMFQ1ZUZlcDBOd3J3VllrUEptYXhPNlJkc2p6Q0JB?oc=5",
       "fuente": "Diario CAMBIO 22",
       "fecha": "2026-11-29T19:12:35.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Rockstar explica por qué GTA 6 dejó la motosierra fuera del arsenal",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KUjFVS1dGbmNxUjJDOU5aVzJldEFsNHFXMXdHb1JiMTFJLUpXTVZkTXhkWjY4dDZSd01CaGhVVElKbWFZR2hIVUQ2QVFpNTRsbXNCa2F0bERmMmJjZkNmTTJPLXdiY0lUS25qUg?oc=5",
-      "fuente": "https://fomoera.com/",
-      "fecha": "2026-11-29T19:08:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Anna Paulina Luna se compara con la senadora Camila Fuentes de GTA 6",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwX2IyS2FpZ3RWSFdweVdyZzUzVFNlZHZxZEt1V0o2OU5SbmRQeVJnaTAyclk0enpTSFZYOFFSY25SekozU2FHNU1xcGJjNzE4aG5tVkZhVmMzQXN3LXRJRVI0RjF6Z0tVR0g4?oc=5",
-      "fuente": "https://fomoera.com/",
-      "fecha": "2026-11-29T19:05:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "5 Biggest Mistakes To Avoid In GTA 6",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TT1o4R29aTloxSmI4WS1kUHNpeXJtajZQX0FOZnNfcm5wZk5XN0h3dDRma0dTZWF4STIwdkFORnp1eG92V2paejdRTWxUWnJfQ3diVjVBX3pBalNrWEE?oc=5",
-      "fuente": "SVG",
-      "fecha": "2026-11-29T19:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Rockstar Games explica por qué no agregaron prostitución en GTA VI",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS0NPUGZyLS1HSFhwS2tTUF9oY05ISjZCanloTFB5bG9vNm5KNmtUZEl4ZjNEd0JfZFUwMVdiSkJoN3IzYXZFYkxkMUU5ODZ5R0tfdFZnNkticTdfSENtWHRUQXJJcEpoLTlZMzJhaHI3bXB1b0VXWjBPMUJiREVMUklRblJ2U3J0RTdDVA?oc=5",
-      "fuente": "Atomix",
-      "fecha": "2026-11-29T19:00:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
