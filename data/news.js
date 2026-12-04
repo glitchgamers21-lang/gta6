@@ -2,8 +2,26 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-04T02:33:07.064Z",
+  "actualizado": "2026-12-04T04:31:34.418Z",
   "items": [
+    {
+      "titulo": "GTA 6 recibe un nuevo Port de PC 'Darner' con Mejor Rendimiento en 1440p en Áreas Exigentes – Configuración y Video de Gameplay",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSmlsOVo5cnlvUDZVTDJlYVJCMVBXdWVuWGJIQ3Ridkl1UmEzeTJoTlNORGxQY1pCQUV5aWlqenRKM1VCV0JoNGtuXy1scmRoUTlMNlhuTVg5T0swaXJhckZGajZxOF9FWHFhYURXNnVCN0hpc1NQa2dpNkdjaVpiQg?oc=5",
+      "fuente": "PC Master Race Latinoamérica",
+      "fecha": "2026-12-04T03:00:09.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6: Was it Worth the Wait?",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1QnFGT3E3dm81eFREak5EcElXbXE0Sk52bXIyRmYzQUczZUZIcnViVlZpU1hEdlRrVVBGakJraU1sWDdTRDhEdERsSzhXS1ZEWmtQQVJ4cDFyS2k4bDhkeV95cDVzREVDZjBhZlhqMHdsQ3djLUFxRFp2X2Y?oc=5",
+      "fuente": "The Forest Scout",
+      "fecha": "2026-12-04T02:51:36.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "Truth and Justice Caracara GTA 6 Location – Where to Find the Best Off-Road Truck",
       "resumen": "",
@@ -41,6 +59,24 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "VIctory Falls in Take-Two's Latest DMCA Wave Against GTA 6 PC Ports, Total Nears 14,000",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSVVaVzE0VkFla2RnM1MtSVotcUxUeVpFM2hkX3FReFJDbE80SlFyZjZLYkV1ZzZJMDU4d0l0eWgyQVRoSVFCck1hVkxQY2c0QTZoeVN6cWRkOG4xMFdlZl9mZGFMQWtrRUxvTEMzZ0I0dURseUJpNGZVV1JST1NoZHhQUG1NWFZSYWtSTXFEcklzV0J0c2hocFZ6MFR5eVkyenpfZDJmUzBfRUg0bjA0Ym5RZDN3ei05MUcwUdIBwgFBVV95cUxNbmNsQkZ2RkpjZ1BuZFRVU3AzSW05Z3JYcmZ3UEtIczZKYTVSM18zNE8zenVTYktQdGVVazU2U1NadkR0Z3FpRHlrRWstR1pBakRZb2RRbTNPdFVhTTVLWVhBb3dKT2x0dEpENzNkODFYVzlNbFE1bFpXY0xUZzg4Y3paVUhUeURBYlJHRTBHeHJGbG9Wa0lsLXlyWXJpYkQ3MmpzeEZCUlUyWlFveU9oNGVha1lmYzlJV0R0T0ZWWUVhZw?oc=5",
+      "fuente": "TechPowerUp",
+      "fecha": "2026-12-03T23:58:29.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOM3RXUHVOVHN4dWRMTWpMWkhjYUJEMUNPcU1veDFiS0w3SHU5NXRJMWhSYTV4c2dYQU5sakI4Ml95WmItYk1uU0lhU24wZDRYU2YybmZUYkJiUU5DN0lqazY4RW5mSFhaOTl0ZHJ0LUtQc2VhU0tIaUsyNG1Ma0JURG9MS3lxQm5lTlRjSHNUSFpYS2RTaXYyaURiTnVtVzVxb3lCYktibEFNVWtleV9LTjY5TmZXQWtVTnZlNnVwNC1ISDJYaWRzLVhqU0lzOHlTUHRfdjdSb3B2VUVIVUJvX05mTHZGODROSUJhcVNuNzhLbnd3RGJNdWxaSDRsb1pOc3JoOC1QcklpcWo4YlJIWXg1MVJINFRNVFB2U2l5Rk1VVDVzUy00?oc=5",
+      "fuente": "PC Gamer",
+      "fecha": "2026-12-03T23:18:34.000Z",
+      "imagen": "",
+      "categoria": "Online"
+    },
+    {
       "titulo": "GTA 6: Todas las misiones del Capítulo 3 y cómo completarlas",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUVI2bkVPMXZhRnBLSU1Ra1VFTFhGa0RJVDNlMkFXR2NRX3AxQzdhYVBwVzNUaGFjZ2N6dVVqWTVuc1NQTTd5X1BzM0JFRTlKVWxmSjZKaTdWMzlULVFrMkRWaFJVWFJCcFhNVjZQR2dBcUI3Q0dyWFdOanFkT2J5VGFDYTRRcTZrMTg0aFJha0ctcnhXamIxeXh1by1rUdIBowFBVV95cUxQbHk1Tjh3QVluSm5LYUM1Z0tuQzRfNjlqUlhWaWdzNGZWT2IwTUxEOERKbHVnelVNcHo0Ny03bXNCUnhGQmZ4VEhORDZ0SDNtSmE3RDQ2NFg3UEN5dG9vVzdFVHRqUHhzRzVpQlZaTHVfMHEwSm8wVHF2LVhuOWhkaW1xSUk4enhkeU1TMDBOdzVBQ2psaVpFbmVheFY3em5OS3JB?oc=5",
@@ -75,6 +111,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-03T22:41:52.000Z",
       "imagen": "",
       "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "How to rob ATMs in GTA 6",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYTTcyU0VWTF9MOVJsZjNVVGI2TEF0dE9ZQ1h1dnBmN2p3dlVROGtOQ0NxN0Zha3RLR0JTUWdYTmJ6Y3ZkSjdLU0ZsSWhlM3VxRWFJaGI0TmNXQmxNQkFhcDhlZTNUQnNVQVdCdUlRUE4?oc=5",
+      "fuente": "Polygon.com",
+      "fecha": "2026-12-03T22:40:30.000Z",
+      "imagen": "",
+      "categoria": "Guías"
     },
     {
       "titulo": "¡Épico! Luis Enrique sorprende a reportero: \"Ya acabé el GTA 6\"",
@@ -120,6 +165,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-03T22:02:29.000Z",
       "imagen": "",
       "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 release renews conversation about gaming disorder and signs parents can watch for",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV3ZOb0xGVlBpUTAxWk5lRkw3TmZlbmR5LUtLSU9JQmxlSDRITHpKZkxUZzRMblRhS2VxdkNQWFRkS0Q3dXFjTGdNRDB4bDdWWWEyUmN3RkYxVzk1bW04WnlYeW5CTF96SWxxS25ybmdtdHdWVTVQV3JGNHZGd0pheklVbklTT2NFbjhlb294Smp2Zjk0SU9XT09xTW92YTdaYmVxaEZNOHFtSk9WZ3AyY19ZZk1UODJIM0hST2dUYmdUTUpSQmtYU0ZkLUVLMGE0dXRPR0Z5YnRCenVNcFF6OUtOOXBiUS1YTDVr?oc=5",
+      "fuente": "WJAR",
+      "fecha": "2026-12-03T21:54:57.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
     },
     {
       "titulo": "GTA 6 Lead Says The Game’s Love Story Is ‘The Most Subversive Thing We Could Do’",
@@ -640,60 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOXR5dGFTVUVsdk5aMkFad1hJZkkweEtaWExXNkd4elVvRFphMElKLWl4ckhCQ2NPeGZBYkVUUjB5amJHTFFRSFZ3aDhScHNJWDJ0ZUN3TDk0Yl9UeERmVC0weEltdzYyTUxEb0V2YXBSNEtDdGl0eG52aVpLLXd5TGY0OUxHaTFkRXJaRzR3N1pmNmRoTFZBeTBySGF2MzJOT19VN19OLVI4bzFOOEpOQVBuSDVPbFZCR0ZYMnJR0gHLAUFVX3lxTE9lcERFYndmd2VMbkNLV1VhaWJHVFhHLTFmZmR0M3I0X1BpWTlsa01IMktWOXpHRW1Ya2FBalg4TU4tS1lqbXdwbjdSSUxvV0JReGZvRFZIcUJBdVlJclh5NlpaZHN5YmpfVlNYdzZRZHNUUjdEM004OWM3bllLUUZFWXloZldIbTdwSXZ1Y3RtUTFSM0VjTDJmT2pJV1I1cEVFdjM1X1ZhSnM4RzNGWUhseEhWZlBQcFBkcklfZUFXN1BHTnVJWllFemFj?oc=5",
       "fuente": "Mundo Deportivo",
       "fecha": "2026-12-03T16:54:30.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Rockstar explica cómo dio vida a las bandas de GTA 6",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaSTY4RmpKNmVCbm5JZHhzUXFlNE05dnJIRGVKSzRjdEswd3ppQXRBQUpVQXlaVGJRQ1lzRVR3cDVoT1hjOVQ0dlN4OXFvUzFLcnRQSWc1cVRPLVRUVFE?oc=5",
-      "fuente": "https://fomoera.com/",
-      "fecha": "2026-12-03T16:53:51.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Oficial: GTA 6 tiene más de 1.000 edificios en los que puedes entrar y más de 100 bares únicos",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNHJWeU51VnJPbjA4TkhEbHhSWkpFS0VneXJkek9IaWdIVXZxa1RvQkRYYlhRWV9nbm1EcV85aERETzZBdWlPQl9FUTJCYkdQWmNTVjBmcXFZakV3aTRTZDFkT1k2eTlQZHlLTGRUdVA3MGdiR1dNWTVfcTA4SUs4aGJiYWs1WlljQ0hpZ3VSWk11a3Mxbl9WTmdFNWlUX0ZFdk91UlJ1dUFQWmpCaG4yVUlRanlYaDNxOUR4eExtZmJlTlNiUjBNSzdNenh0Y3h6OGx2RVF1ZVhNSkhvWkx0UDIzamthdlhvWGfSAe8BQVVfeXFMT0d6YUNmTW85QlZjOGxBZWhxdDRPdzhvUDktVFdDQmJKdVBROUFQcjFFdE1zbGw5VUFrV0o0bmY3M0NDUmQ0UmVnbTJ5bS1heWhuQndNamhQMGdiNlNVM3RESkUxUGVfYUx1cXVRWWhOZWRUdVE3STU5elBJWExhRGFjcjdlVGRDcmUzNnJaM1NXdHVudUlaV0ZwYnlic2p4V091VmMwcUhPUGxteHdZbFFWTGVRWGpLQnlXSlN4eHMtM2kwMWNWRHJQQ0sxME9LQWJPZHZzXzJwVWJHbkp3enVuMnBreEJscGJyblRnVGc?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-03T16:53:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Misión de Saw en GTA 6 - Cómo sobrevivir a la cacería estilo Manhunt del secuestro en la Isla Hyde",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94c2I1Sk8tR2xRM2NqcXhMeVdYS0VqXzdVVlBJNEFvbUlRazZEa1JIdDVTUEdDb0VYRGFkV2RHWl9QaXVFNTE0V3kwNkM1NXEzZVZZX0xFZGRZMmw3RjBxU3Fuc2QzZC1rSjB6NGkwTmE2NTJqb3pnWA?oc=5",
-      "fuente": "Eurogamer.es",
-      "fecha": "2026-12-03T16:46:40.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "After ‘GTA 6,’ Here Are The Next Big Games To Play In Early 2027",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR24yc0txT0dTeTN6VHJ3RmhBSWM2MFdTRXk1dFVFTWU1enpNUFRtOGZpeGdUZDc2RE5IQlpiSG5wTGlLUnhOckwwUmlwcndBaFVFd3BaTG83OFg2OHo4NkY2YVhiY2FXNW9oS0xKRzVTTFJFelJudW1jYlBQRDM3emRQcHVDNVBJeTlRSXhwaWFkZ0txN2RXYTRzc0NwNFRFcWo5QVNCNEhDN0txS0JrUDR3?oc=5",
-      "fuente": "Forbes",
-      "fecha": "2026-12-03T16:45:36.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Ocelot Jugular GTA 6 Location – Where to Find One of the Best Cars in the Game",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84bkRGMDBYcmdVVHk3NFp5cW1oN2NNM0Z4Z2ExS2hUSkxnYUx0TEZFUHFVUEhRU0owVzRlMTJuSnUxTktPX2hLSzZVbVVwUFlOVmQ4b0ZjVUVSOEFrSG5TWHpZY25WMFNKWDBfTlBISQ?oc=5",
-      "fuente": "VICE",
-      "fecha": "2026-12-03T16:38:35.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "‘GTA 6’: su soundtrack hace historia en Billboard y alcanza el número 1",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMkRUSGhhOEE1WTF5UTNTeUZqTk90Z1JOQXJnSEdoRU1aaXFQX25LR2VFdWxtNkVmbVEwYktoM21CVXNnb3o5bTVBZTZIZ3pvc3JCX2NsTlhyUDVKSHNqYWVmdFpidVJHRFd3YWFrYUgxenZrR3hNczZIcVRGdlV4VTVGeko?oc=5",
-      "fuente": "La Cueva del Nerd",
-      "fecha": "2026-12-03T16:38:11.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
