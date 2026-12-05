@@ -2,8 +2,71 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-05T01:42:03.244Z",
+  "actualizado": "2026-12-05T04:19:07.684Z",
   "items": [
+    {
+      "titulo": "You Don't Need a PS5 Pro for GTA 6. I Tested It on the Cheapest Console to Prove It",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelVZNVZzRm9pbmFsTGZEdXJOUS1aRzhScXBPeVpPNDRWUWdXN2ZRMDZERS1HemxOYUZpMWRCOXFFX2ZVeW5xWWVfMGtYbGpUWVN4SW80Q2pTWFNCMkU5bUJpTzJkeURoWGl5Z2l6alU5SVRjN0xjRENsbGlfYkw0WTZ2YlRtcU12VkpPUkJMUENpZVkzT0xiUGxwcEJ3WFE?oc=5",
+      "fuente": "PCMag",
+      "fecha": "2026-12-05T04:00:56.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Una pista sobre la fecha de lanzamiento de GTA 6 Online aparece en el mapa en un cartel de un edificio sin terminar",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNDZoNGlBTmpmTnhBalFqS3RqMUdzM0R2ai1YTWdZQWZJVnpoWnRPdHV2SlBSTkhMenhmaDhTdW1kUWw4bWR4RnJpUGtpaE5lZVNBZXcxVElRTVV5T2FkRXlTV2hyLXJNbjZFMGp2REkxR1hGYjNjUGtyM2dfNFowbFhPSzZYUlRUbVc1WHV1aVdXV1gzLW9kYW1LNlk0czYzNzFEVGpQZ0lZMjhESm03VmpvdXJ0eGhteGh6ZllIeXNtOTFBR0VTUTRxRGZDV3RpNW03eGNaVzF0V2d2OTNHSHUyUDNwTXdqNmlhVmhrb2ludw?oc=5",
+      "fuente": "Notebookcheck.org",
+      "fecha": "2026-12-05T03:33:10.000Z",
+      "imagen": "",
+      "categoria": "Online"
+    },
+    {
+      "titulo": "Este sitio web recopila todos los atuendos de GTA 6 para que puedas llevar a personajes icónicos al juego",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSXhfZWd4TXBST1JrenRkWFd4UEVDVVdXcy1Yb3VnR3k4dFRJWnRSMjQ0MlM3WFBIcHFYTG5WN1pTZHd2ZlFudFJGTE42T09oejZ0WTdoZUxYdmhDTE94MmhXdnlLUFRTZkMxMTBxcTdDSlE0VjduZnlwNnFfYjRBTGJfcWFXTEthamtoUWpvV3FUdE1OZFd6T0dlV2N0TERuUDVRX2ZWQzhTTVpGUkxyTG0ySHZmSlhxYkotbDU5dldoeC1aSnlkTndJZFFkeGtDWGgyYWVHbkdaYVcxbDdvbThWX2k?oc=5",
+      "fuente": "Notebookcheck.org",
+      "fecha": "2026-12-05T03:33:07.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Un proyecto no oficial de GTA 6 para PC busca solucionar los cierres inesperados en equipos con 16 GB de RAM, mientras mejora el rendimiento con la RTX 3050",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPcDJCWHdkSzVOWUxRUVJGd2piZnByLUNqcl8yOTZsSWlfdDNMTUpjT3hPY0ZqOTdGalVsS211MjZJM2RQLVZzMXpCenh0T1VYUlhlVk9ncEN1Y0kxanFtOGhlLXVBS2loX0Z2d1Q2b0JNRnJNb0V3SXJxS2Q4ZGNaU2szZVlBa0hETFJ1ODhNYk5ud0NtU3k0RnBwVEpsZDZ0T1lXOTVDWVpNczhjblZCaHdYQjdQNUJqTjdadDN0Vk81aXFnUkw5SkEzZGhocHQ4cU1wUS1lT190S0liV2psVFVRaEZOWDZjSXhEbUJfUVdqTFU0VVRka1d3ZUhqMVJpN3RzeUFxejVTRk1ycDFwZDNzM1R4RUJHblZTcnhKS283RDY2TnB3?oc=5",
+      "fuente": "Notebookcheck.org",
+      "fecha": "2026-12-05T03:32:56.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6: el dinero tendría un objetivo narrativo",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbVI5anJpSk5JNjg3S2hoR0lnS3FnWHlUUkN0WkxwVk80bTVMZ3VJQ2ZfTGpDdXBpY2x5NFNqcUxRdHNzRDlwcV9sQ0NkcFRYV3M1Qlk4cFhuQnpqajlBSjNVWWNlM0FJOTdVdi1paGw4S29yOGdzSEh3X1FPWFpveXJR?oc=5",
+      "fuente": "NeoTeo",
+      "fecha": "2026-12-05T02:37:21.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Review de Grand Theft Auto VI",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BbzZNbEdzeDF1amdVdVJCWnhFZUtsWFJoWVFOX0xHNlpmbElWUGFlLVNmV0pvZU1Vcm41ZnFxSzJ0U1VET3d3Y2RSV2hwa0dySklPUXp4a0dZZ2tQZlFlQkxsYzJMa3d3T21kRUw4NHpxNHBGN0M4?oc=5",
+      "fuente": "Revista Gamer Style",
+      "fecha": "2026-12-05T02:35:09.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Vice City Dreamin’ llegará en marzo de 2027 con música de GTA VI",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONm5UWTFVNmd3ZmMwZEJZUnJhT1hxZ1ctYTZtdEJzUS1LMkExVHFhSVVReVhIN01DYlpySmFEWU5yMXRiMkxtbFN6U0dDQmI1NFhTMFlycUZoT0w4T0JpcFc4TS10UXZieW4wcEtDT2J2enFaNzkzSkpWMTdVN2dZcWxBeUdDZXRxOXdocm00a0pmWkxfOWFFYTk5VGs2WEE?oc=5",
+      "fuente": "TierraGamer",
+      "fecha": "2026-12-05T02:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "The Future of Driving Down Under — Will It Be Just Like GTA 6?",
       "resumen": "",
@@ -14,11 +77,11 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
-      "titulo": "You Don't Need a PS5 Pro for GTA 6. I Tested It on the Cheapest Console to Prove It",
+      "titulo": "GTA 6: Todas las misiones de Papa Audacity",
       "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelVZNVZzRm9pbmFsTGZEdXJOUS1aRzhScXBPeVpPNDRWUWdXN2ZRMDZERS1HemxOYUZpMWRCOXFFX2ZVeW5xWWVfMGtYbGpUWVN4SW80Q2pTWFNCMkU5bUJpTzJkeURoWGl5Z2l6alU5SVRjN0xjRENsbGlfYkw0WTZ2YlRtcU12VkpPUkJMUENpZVkzT0xiUGxwcEJ3WFE?oc=5",
-      "fuente": "PCMag",
-      "fecha": "2026-12-05T01:00:56.000Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS3I1eWdnRjhtLUdHVVdzc2JqMDNlRGhBazR6Q3Iyallzd3RKUDVyeGM4NlNsdlFGTnFQaHF2VzVTdzJ3OFZ4SGFaWV9LM0hvNEszRVl3aGdCTnhXZE83OXlZa1lzd0ltVWZlZHNUUWNRaWpOdld5WEJIamtyWjdHLTliWkpUVlJ5Zk9JVXphZGJHV0xYWDVZY19OWmdsOEU1a2M0T1g0Y3l6UURwTWZmR21n0gG3AUFVX3lxTE9COXF0bmhqSEwtTTBxZERCa0pQbmxCa1hJZG12c0dpajgwdnY2REZkMnF5NERqV0RnSmo1ckZGb3Nod3lCazZmaHVUU2lKRzIwUVNKaUYzOEZEblNtS241OVU1ZHB3SVQ5VEtRckdTbE9OQkFTZ05xT0RFaDMweGI1NUpZMHI2el9tZHdpdHRYZ19jUGJSMmt0ekxFb3NWcUVUZWdLTTd6andQOWozTHcwRXlXM09ETQ?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-05T00:08:52.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -86,7 +149,7 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
-      "titulo": "GTA VI: Vice City Dreamin’ de CircoLoco Records | Marzo 2027",
+      "titulo": "GTA VI: Vice City Dreamin’ llevará la música de CircoLoco Records Radio fuera del videojuego",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSkhMSVR1SjhGcG4yQzBZaW9tY3VMQmFEZldJRGo5VGtEMGZZUUo2cWNIeXpYR1RUYXNMUGliU1BZQVZYRFZsTFVMX203ejduUzgtbmhCYWRDazUwdGtLNWRGbmVPT3BmRml6dGM2S3ktYS1ReEhmUFl0QTNBN1JDcTVTUnM?oc=5",
       "fuente": "CineMedios",
@@ -140,6 +203,15 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "Ports de GTA VI en pausa por el costo de Claude, un modder agotó los tokens de toda una empresa",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QaDFXOVhWWGhUMzVYUm1aUjM4UUlpcGpFV21aNHBlRm0ydU9hdHVfTDJmcTFCS3JZQU85elRVQ2tIM0FqQWNGcnh4LXR3RXp6UEd2RXVGNmFidkIxRmFjc21oNkNoSFBGTGM40gFwQVVfeXFMTy1OT0FIWkMzdzRjQi12cXJxaG0yTFRaOFlEeTFsNmNBVTB2TV9XZlpNc3pFM3JhRDZUN0lBdV85YnZRcVJnb1h1dUlCYmhLS05zbkJMWV9sMU92S2FzcHRYUWQyRC1Rd3U4aVc4ODUzcQ?oc=5",
+      "fuente": "HD Tecnología",
+      "fecha": "2026-12-04T21:27:11.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
       "titulo": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdmd2eXhSY0o0VmczRk5jTTVKRlpjNVY0QjJuUlE5NVhyTTk5MlNyV2U0Mm9PcnVtQkNFckdiOGhtNGdnc2FOck14eHppNDJnMF85LVRjQnZyOHZuaGItLXpSbnNpOTQ2REhaSnVRN2ZyeDRPWkNpOXY1a0lDNFAyNUloUXlCTjk1X1lZeDVodDRsWXF3aWc?oc=5",
@@ -158,11 +230,29 @@ window.GTA_NEWS = {
       "categoria": "Trucos"
     },
     {
+      "titulo": "GTA VI en PC ya roza los 40 FPS con una RTX 5080 gracias a un port no oficial",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NZlVNOE1UTXNtZ3ZfbkhKd21EUXRza2tkMEoyV29FcU5EWk9DbzFuVG9oaEd1MmVqWmJFa2VxOGY5cnRWa0NtQ1hnNC1lRmJqMzd0TVUwSEM4WFFyS0ZQU3lfWC04NldvcE1F0gFwQVVfeXFMT2pDLUZfakYzUlBCY1lYYWtSN2h2dkczUFU5d2JwMzJCWnczallUR1NxWXZsV1ZQQzJuMTFjemtxWFNLLWs0MEFwM3oxRzB2ZXVodkdsTUpnLU1icHRSNFFqQmNITDlGMUQwWkFDSW1FWA?oc=5",
+      "fuente": "HD Tecnología",
+      "fecha": "2026-12-04T20:57:22.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
       "titulo": "Dónde encontrar a todas las personas desaparecidas en GTA 6",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRENfeGFzTUJDNUs3Z2RaWlI2LUhfWldwUHowd3REMVFseExHbTZyeEExTnFOVkt6T3JIbmw2a3F6MHB3OVRqaWU3bTRueVV2S0tSdzdSazFnLW9hQlZxeU9iTHRnUGJUNXhPWDJhVUkxQmVyX2pXcTh0TndzTlZqMHgtekptLUFJSms2WG9RMNIBjwFBVV95cUxQRENfeGFzTUJDNUs3Z2RaWlI2LUhfWldwUHowd3REMVFseExHbTZyeEExTnFOVkt6T3JIbmw2a3F6MHB3OVRqaWU3bTRueVV2S0tSdzdSazFnLW9hQlZxeU9iTHRnUGJUNXhPWDJhVUkxQmVyX2pXcTh0TndzTlZqMHgtekptLUFJSms2WG9RMA?oc=5",
       "fuente": "The Art of Gaming",
       "fecha": "2026-12-04T20:51:09.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Un detalle que nadie notó en el comienzo de GTA VI: los colores de las pinturas para decorar nuestra casa son los mismos que las de los tres protagonistas de GTA V",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYUR0Sm55N2NXMU1SVmk3WDd2aUVGekVWWExjblVCWm9GVjN1UjE5bndzbWpOczVvSE9sako4Y0FMbWdfZ2Z0aF9ab19KMjVOQUV4X0E3bXMwYzg2Q3VOM3VBU3JBSmJFMm5IQ3hLbHhKX3hCdXo3em94Z1JEeFlmUVpiYXpwMVkzUWwyUWUzSHVwUERvUGM4d2d2cUliSkdpd0psOVk2SXZjbl9ic1NMcDlsMzJYdldQSW9QQzNidTRUUGJIWU02WTd6YmRKWDdsNDZfck0xejlwOE5lLVgxTHQ4aGFPd2w10gHuAUFVX3lxTFBCV2JNQm1rbG5qSno2ekdjWWNONm93VjljbGFqdEE3UzhoX1lZVGJZT0l3VXl2ZmJNMW9wOWt2aTE1U1dmdm4yREtnU2QxeDdrV205Z0xqd3draENyb1cwUjQxSWJTcGM5YWJ2Q0Jvb1lzREU1LVYyT3hZOTNudk5pWS10cVhvS24yWU1jVlJ4aHM2ZW5yLVBaSi1BM3NjdXpQbmMtUi1pY1dJNFJ0ZkZGUElLOTNBLVZfcVBRNkFpNXU2dFpVT2pQWG8tX2tNN21EcEdrOUtjal9lcFBiQ1NjbjRQaWpKRjBtRHhuclE?oc=5",
+      "fuente": "3DJuegos México",
+      "fecha": "2026-12-04T20:40:21.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -606,96 +696,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-04T14:48:22.000Z",
       "imagen": "",
       "categoria": "Actualización"
-    },
-    {
-      "titulo": "Maine business revels in company name featured in GTA VI",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdU80WU9mWXE3MFR5VWk4NTZjM2U5d1ppc0U3al9iOERWakhIY09IR0ZkYmxXd2ZIX053cGVZWm5hX1NnQ2ZBcGpqOXFtc2psLS1UZTJ4T2dfQVNYNExHbnJzY0dKWHYza0JZVDA1dkdfM2huWVpfdXNZWDNxS2lyWl9ZWFdNUDdiUG9BcDBPNDZGenB2Mk1kSDh5OHN1bmRnWnZHSmhfek92blV1Ym0tQ3MtZlh3Q19FX09LdUNVT010bzlHM2ZEQnBteWVXam9GWEUxR3JpU3NIZmo2M1cxUEplSQ?oc=5",
-      "fuente": "newscentermaine.com",
-      "fecha": "2026-12-04T14:37:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Stephen Root on ‘Widow’s Bay,’ ‘It’s Florida, Man,’ GTA 6",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmp3YWlvZll2YXQ3NG5Fd3g1ZlJxZVBxdWc5M0prdFEtMlJOM1A4RnkzVjYwdGRQTmJKYWZFd2xNR3hSb0lfVHp5ZjRYM3k3UHlzUGxZeWZaVC1jcnJra0ctYnlyOGZJcDM4VUZ1blE3M3pBWjlhaklHWFdGTk12WmhvYkdCMV81dm1NbmdpLWo2blRfRndpd09UMVZmNlItWVFMT3BB?oc=5",
-      "fuente": "TODAY.com",
-      "fecha": "2026-12-04T14:32:11.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Black Moth Kamacho GTA 6 Location – How to Get One of the Best Off-Road Trucks",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LZWZqWVZPclNxanhjaGk2ZWxLSWlWVS1TbjRrbHhYWFN4VE5PZjNEc2VOMDBnUVNmVEM2Zmg4WWFWWjhuSmtlNG53QkhRT0xSWjVEeTd5UDFSakdsQ3VFb2FiZXJJVGRJVmNBTUxENzB1blVx?oc=5",
-      "fuente": "VICE",
-      "fecha": "2026-12-04T14:29:41.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Rockstar Puts GTA VI Early Builds And Design Documents In Library",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUHZVaVBaSGhNeU01YmgyVDBKSUcya3YxQTNnYUJSZUo0V3hDLURrTVZjQXktS3FxTWxwRld0dVlKSmlfTGJUVzBFUm9tQ2stLUltT29kRjBsU3Yxd3dKTjV6TkM1Rzcybi1rOU1vMXo5U2EwdzlFWU1HSUVFQkQxQ3ZXUEpObTZCTi1zV0xRN2VrTTQzZEpz?oc=5",
-      "fuente": "RockstarINTEL",
-      "fecha": "2026-12-04T14:12:33.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "How To Get All Known ‘GTA 6’ Endings With The Best And Worst One",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVnB3RlZFcjhzX0dfdjhQcHZOOHVLaVMyRy16QmhPWlU1RE5TbjBHRWdPWnFlaDVGRzhsZXZONHVQZ29PQXJnd2FqQkY0ZUc4UkZiZ2Q2OXNydm1xYnhnX2dzZmtobDJrR29nQTN6Qk4wazVmeGJiR0VTME5qaVFQVXBsTEt4b1FNSjlMc1JXUGdKX3lnSmtFSk5RbGhRUUpSb0Vpd2d5bGJUMUt0R29OMExvZw?oc=5",
-      "fuente": "Forbes",
-      "fecha": "2026-12-04T14:10:59.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "GTA VI: el error dentro del juego que permite ganar millones en segundos",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSExwNkUwUGl1Zm9HYXcycEI3WWxrOEtMMUVpX3hOMHhaWHViRm5saVVsdHp4X0NEM0dpRlJnbzZEaVRZZUJFVGdJVVBubXA4a3ludWNfQmlhN1R1cFpYRlJza0x1aWdrQ0F6cEJ4d1k0WGo4VEkzMXEzQmpFcHlnQzJBeEZURGF6TU9aTjBNRFFEMEpuaGVib0RxbzNORC1KU1hQcVVCLWtoUWJxZkJQSDd0UdIBzgFBVV95cUxPQjFRYWVQOWczY3UzQnFLazhwT3lmb2JzRmo3ZkowZGI0Yjk5RG1TWG52RV9ObzB1Vi1OTVp4UGstd1lVRm9ZdWRNTnYwN3ZFQWdXZ2wxcnppcmR3LTRhQnhCMzNVUTN6dXd6dWxDc1hWVFFNTEJCQS1sakx4NGtPLWpIMWY1c0RRZHE3VDNFNTAxVW5VZXdTVjBWXzVIWmllaUdodERyZEtjX0RhZW15ZkN6RjIyNjRqUHRMY0w1aG5yejNMbndLcm5KNG9KQQ?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-04T14:07:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6’s satire is my escape from the AI dystopia we actually live in",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYS1fdUg5SFFCeVJsNEY0QnNMXzl2NmEtR1lMZEpRdmthclM2MnBqYmVvVi13dkllX2x2OElEXzdHNnh1YmJaY1pFS0tGdXJUSXVMc2JfbFNSRkpJZTNRUS1ZNWpOQnZjWjR5QlpQbXV6VHA1c2YxS2hJT2JlUExOTEwyQmN1eDEzTWlkZzdzNDM0RVAwMVJCWVYweE45TkJpSGFJakZhVHVRcUhNNDdlekpoa1ZvanNtUGQydkJFQ1dKX3duWEE?oc=5",
-      "fuente": "PCWorld",
-      "fecha": "2026-12-04T14:01:15.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Cómo recuperar el coche de Jason en GTA 6 después del Capítulo 1",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUW5jaVlLWUxaV3E3ODBxQ2R2LVZZUkdJQ01EckhlQ2dET0t1S1pZOGpWZmRndmJQNVNwLTZsX2t4X1cxdXotRGRneUpBYnNhalFna01FMjdBTlNTRFl5ZkJYdTV1OEZOUzZ1VS03TTFIelB6aFZ5X21WMlhQXzUwS1Bjd080dUQtd0ZpTXZxQ1ZvdmUtNDgxZkhMSC1feDRKc2c4UnpMT0pwTWpN?oc=5",
-      "fuente": "Hobbyconsolas",
-      "fecha": "2026-12-04T14:00:00.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Luis Enrique dice que «ya se ha pasado» GTA VI y habla de los hábitos de juego de sus futbolistas en el PSG",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRFhmejZVNXl6TWRLeXNoU096QTdXUVFMZ25wYUJ3VVlITGNvSV85V3NWMng3N0lEMy1kbHhkWTh2WnpIMmtzRHZQN0s3el9FNm9KRDNFdUdnajdFUGxpd1lhVm56YnpBR0twWDcyMDBEWjNhWlZ2dlhwMzNzMldNcWdDbkI2Z01NYXBQel9ib0EwLUJUY1BlWEdMcGwzN0tLU0lZYXJUWkFJOEM3MHlhbjJPRndPbjlydExHMFlFSVpNR2QyQnBwQ3Q5RjBPT0JxSWFCQzA0c1ZSMGZxaDh5RWlPZGxrWGRnT0paMmZkQQ?oc=5",
-      "fuente": "Goal.com",
-      "fecha": "2026-12-04T13:48:07.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA News: Will Your PC Run GTA 6? Don't Upgrade Yet",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zZXFSMllKU3F3bVA3M0FuQndCWHBJbGVjdF9rTlFfNEZCdWJia2t0NXZJRWU4bkVtNFRIaTJRQTR2QQ?oc=5",
-      "fuente": "YouTube",
-      "fecha": "2026-12-04T13:45:38.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
     },
     {
       "titulo": "GTA VI llega el 19 de noviembre de 2026 a PS5 y Xbox Series X|S",
