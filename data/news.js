@@ -2,8 +2,71 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-05T07:28:32.571Z",
+  "actualizado": "2026-12-05T10:07:57.789Z",
   "items": [
+    {
+      "titulo": "GTA 6 Online will be released in May 2027 and will be sold separately for $40.",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSndvUW45YWtjekNrODlXLWJRN3Jxa3JULVBtNnROdVFLU1BqV0tlWlpsbEp6X1hHVVg3SHBNcFpaYnRLRmxyVzlUYmpPX3pva0d3ZHdzVWtOZFFJSnQtbXplVGRTRmVSVjF2UDZscG9WMmM5VkdicDdsQUFEZnFSMFp2M1VRMFhad3FaMXhCMlU1UVplOEZUMHUxR2RDbFo0dUFEaGQ5bV8?oc=5",
+      "fuente": "GameGPU",
+      "fecha": "2026-12-05T09:55:14.000Z",
+      "imagen": "",
+      "categoria": "Online"
+    },
+    {
+      "titulo": "GTA 6: Todas las misiones de Papa AudaCity",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS3I1eWdnRjhtLUdHVVdzc2JqMDNlRGhBazR6Q3Iyallzd3RKUDVyeGM4NlNsdlFGTnFQaHF2VzVTdzJ3OFZ4SGFaWV9LM0hvNEszRVl3aGdCTnhXZE83OXlZa1lzd0ltVWZlZHNUUWNRaWpOdld5WEJIamtyWjdHLTliWkpUVlJ5Zk9JVXphZGJHV0xYWDVZY19OWmdsOEU1a2M0T1g0Y3l6UURwTWZmR21n0gG3AUFVX3lxTE9COXF0bmhqSEwtTTBxZERCa0pQbmxCa1hJZG12c0dpajgwdnY2REZkMnF5NERqV0RnSmo1ckZGb3Nod3lCazZmaHVUU2lKRzIwUVNKaUYzOEZEblNtS241OVU1ZHB3SVQ5VEtRckdTbE9OQkFTZ05xT0RFaDMweGI1NUpZMHI2el9tZHdpdHRYZ19jUGJSMmt0ekxFb3NWcUVUZWdLTTd6andQOWozTHcwRXlXM09ETQ?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-05T09:15:25.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Por qué una PS5 Pro hackeada puede hacer funcionar GTA 6 a 120 FPS y la PS5 Pro original no",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KR1Z5VDRRR1d6b1hVRk1WS1dCLVBqY1Z3eThiYzV5YUF0bkxKRDFQa3hSZWFNS29KQm5oQ1VtXzdYdnZ0Y19HVDl4RzZONXJFcElkMEprS24xcHpwdXFKb0RnWmdKcTNObDQtdFFCVy1oUQ?oc=5",
+      "fuente": "AVPasión",
+      "fecha": "2026-12-05T09:00:16.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 ya inspiró un reloj en el mundo real: de qué marca es, cuánto cuesta y dónde comprarlo",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3pROU9ZNXVFWjZkR1QtV0F0QjFvbHV0aUZ6Zkc1d3RLOVpUa3p5aEd1eGFVenFDMFJlNVVtQVUtTlUwdnRLaUZ2WTZaZVp0X1ZVTDl2TVdiNzViYUNDWm9oV196V1JINXNuVHBLUHdBVEVSNU5seVNsRWRBbGw3bW41R2tvd0xiVVpKanIyQUEwc0toSk4xRzQzRGw5VGJSM0pEN1dUZlg1RkJaUHlYVFhhMmxPX0xXcngwNW5lQ1VRZmRkcThDek00VHE0X0JDWlhv0gHnAUFVX3lxTE9LMGVEYlR6eW5QSWNUQ09IbURwdDI5SVZUNVp0c2JfS0NpRVRYN3YyS1pHY3A0WkI2MnBUSzgtanJFeTdGQTRDUjFoU2RTV1phU1BndVJiNkVZb0ZibHdPWm40YVluNDl4QTFTVlJ2WkFJVHRuUFoxN050cENrUDBseWVwdmdKekhFbUVoOFhvNHpycklqZnkyNjVYSUY2UTJocHE5MFZKT3VzcERzRmhqSDVJaGNtN0FPZFRMSlZsejJ4Z1lRdmpBUndTUkU0WUdPa2E0NjdEM09oaVBOMUhxVlNNdlNnZw?oc=5",
+      "fuente": "Bloomberg Línea",
+      "fecha": "2026-12-05T09:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "La comunidad de GTA 6 tiene una gran queja con los pisos francos: '¿Por qué no incluyeron esta opción?'",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUmFPUkhEMEZ6R1BxOHFHYlVnYzJrQ2c4V3hFT3EwTDZzcHdzSmV2XzhEdDZBQUdkdUt1cDFfRTB5dUVrMUdrNUE0MDlzR2tBOFVHbEhZQndpQXgzNVBPajVIVFRzRXJfN0Q0TlVqUUlfN3c5QTlNSm5ZTkdpdnVGdEdXV3hWcldaMHR6NzZrS0tFVWNSMVFyRUU0TW5EMGd1ZmwzRkNlVE4tOGNSWnFzVkZNdnI4YzA4VThpTkpRaHpIX1g2QUtVNzFyb0ZYT3VQTU9aQXVObWJWRllRVmlQTdIB5gFBVV95cUxNOXJ1NmU0SmRkYWlKQXJxZGxWcVBpUHlqZzZaSlE2VTRZWUlrdmRlWGROMGJBbHlrQjhBRXRDeDBPN3MwdmpNVWkwQzA5TWRJTHIwOEdWVmFZRGJLS2pDWm1oaU41Q1FFdDZvbUEtdDZNYXN2aWQtcHhLNWNVdkI2aHlRY08zLUh6OElHTF9VZGNPdmowOWZxMm5INWNPRTgzZk1ERHNqZFI0alROU0RwSExiNXFkS1J3UTdESXoyM1Q4Wkt0YWZnVTcxQ2x3SVRSRFJXOGpjLVNVRnA1a0xlOWlBQWNQdw?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-05T08:45:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "You Don't Need a PS5 Pro for GTA 6. I Tested It on the Cheapest Console to Prove It",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelVZNVZzRm9pbmFsTGZEdXJOUS1aRzhScXBPeVpPNDRWUWdXN2ZRMDZERS1HemxOYUZpMWRCOXFFX2ZVeW5xWWVfMGtYbGpUWVN4SW80Q2pTWFNCMkU5bUJpTzJkeURoWGl5Z2l6alU5SVRjN0xjRENsbGlfYkw0WTZ2YlRtcU12VkpPUkJMUENpZVkzT0xiUGxwcEJ3WFE?oc=5",
+      "fuente": "PCMag",
+      "fecha": "2026-12-05T08:20:17.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Take-Two intensifica las retiradas de ports de GTA V y GTA VI en GitHub",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQWdPSkZHbDRjMk8zbUplRzhQMTNIem9HQUswbm1oVF9FYU51dy04dWduZlJOU0o3bXQ1X0xnOTJmR1lEVFU3TkM4S3BDVFpaSTItQ1dwd3ktTF9yei1HZVZRZVJMMTVIU3A1UWtaa0dpZGJXOFlzQ3h2VkUtQWp0RDdpeWpaWXhYdFRfWkhvdWhMLXdLMEh2amc5c3Y3STdyZ0lpNDRBY2x6bGVkN1JTclRTRQ?oc=5",
+      "fuente": "DiarioBitcoin",
+      "fecha": "2026-12-05T07:40:11.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "Iñaki Lajud, psicólogo, sobre el 'GTA VI': \"Es interesante ver las reacciones de los hombres machistas que disfrutaban maltratando a mujeres en el juego y ahora no pueden\"",
       "resumen": "",
@@ -19,15 +82,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1ZwWVBQRl9qeXI5OFllNTZnbXhBaElrZFpLU0hhd1ZGSVNaeThZUk03UDBxRkJzZ3NMell6eTc0Tzl0OUZPenktUzdBLWExdjVkZS1HcWNyQlVqQXd4S0pUanBRbWdXdEN1Z29LTGF4UnlvT2tmN1AtUjJ2WlVTb2ZvdTJJZ2RzaFB4Tk13RFFHQ1k4dFN5TnozNEhGQ0pIXzNQaVF5UTBYX0swYnZzUlNB?oc=5",
       "fuente": "Todoliteratura",
       "fecha": "2026-12-05T06:17:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "You Don't Need a PS5 Pro for GTA 6. I Tested It on the Cheapest Console to Prove It",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelVZNVZzRm9pbmFsTGZEdXJOUS1aRzhScXBPeVpPNDRWUWdXN2ZRMDZERS1HemxOYUZpMWRCOXFFX2ZVeW5xWWVfMGtYbGpUWVN4SW80Q2pTWFNCMkU5bUJpTzJkeURoWGl5Z2l6alU5SVRjN0xjRENsbGlfYkw0WTZ2YlRtcU12VkpPUkJMUENpZVkzT0xiUGxwcEJ3WFE?oc=5",
-      "fuente": "PCMag",
-      "fecha": "2026-12-05T05:31:29.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -138,15 +192,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-05T00:09:37.000Z",
       "imagen": "",
       "categoria": "Guías"
-    },
-    {
-      "titulo": "GTA 6: Todas las misiones de Papa Audacity",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS3I1eWdnRjhtLUdHVVdzc2JqMDNlRGhBazR6Q3Iyallzd3RKUDVyeGM4NlNsdlFGTnFQaHF2VzVTdzJ3OFZ4SGFaWV9LM0hvNEszRVl3aGdCTnhXZE83OXlZa1lzd0ltVWZlZHNUUWNRaWpOdld5WEJIamtyWjdHLTliWkpUVlJ5Zk9JVXphZGJHV0xYWDVZY19OWmdsOEU1a2M0T1g0Y3l6UURwTWZmR21n0gG3AUFVX3lxTE9COXF0bmhqSEwtTTBxZERCa0pQbmxCa1hJZG12c0dpajgwdnY2REZkMnF5NERqV0RnSmo1ckZGb3Nod3lCazZmaHVUU2lKRzIwUVNKaUYzOEZEblNtS241OVU1ZHB3SVQ5VEtRckdTbE9OQkFTZ05xT0RFaDMweGI1NUpZMHI2el9tZHdpdHRYZ19jUGJSMmt0ekxFb3NWcUVUZWdLTTd6andQOWozTHcwRXlXM09ETQ?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-05T00:08:52.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
     },
     {
       "titulo": "Qué dice el aviso de Take-Two sobre GTA VI para PC",
@@ -493,7 +538,7 @@ window.GTA_NEWS = {
     {
       "titulo": "GTA 6 entregará documentos de su desarrollo a la Biblioteca Nacional de Francia",
       "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaHpwUjNXck1PMHZ5bFpfS2N5QS1STTZzci1meTdXajNRRUU2MTYxNFhiRU5IRnlwZUc5R1ZLMFRUcWY1X2hoNHdNM3BoR0FUUENFV1VWb0YteWUza0h6aHNjSEs2YTEzQWdlQklldVVtRDRKaHRlNU9EMUpEa0R2ZThRZDdnMzZTZUhjRHMycFNJWGhaOTdTdFhLMUFXMEVWM1N6MGlKaktROEh6QzBYSWNyMnBMeXE2aDBtUw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZzVpUDRYUl9NUXF1RVVSZVNWZ3kwSkpoNEE1Mm9Wa01HX1M4R3FHNUNnRkxtQ2w5Q3RBT2tobmhDNEtsNE5zWVBBLU9oS0Zkc3FGYW1hMDJvR25pTTdQV25PZHREcmxtM1dFZnp3eDhORUNnR1VyQlR5NG0tWkV2dWFHU0s5aGQ3QXY0SUg5QXhmTXp3U1paZkpvMEU1NkdtVWZwSGI1d1NkOFpaTWFqRzc1MUxvME00aGd3?oc=5",
       "fuente": "Reporte Indigo",
       "fecha": "2026-12-04T18:08:27.000Z",
       "imagen": "",
@@ -649,51 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZHh1TURtZi1aR1BDZVhiT19yM1k2cG5CV2J6bDg4MW0zaDlRbEV5NzdsNi1iQnhoTGdFZk5QSzg5N2twbEZkX1pCbENqbkNYZzUzWWZ6NmszclhQNVY2UDUyU01nTDhzYjhTVXJVR0FHQ0tndm0zeC1DWkxCcFJBNGtlbUV2R1JhR3NjQmc3VGdjMmJLTVBwSUp6OG56YzVxb1lVcA?oc=5",
       "fuente": "Digital Foundry",
       "fecha": "2026-12-04T16:02:42.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Los speedrunners ya están haciendo de las suyas con GTA 6. Las estrategias son de lo más variopintas",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORms3ekRVUmp3ZS1FOWdVNTdidWZPczg4WU9rODltVWIyMFVOZkYxWHhZQU5DTUl3MFNVVkpTdVByNTJqazJyX1psNmNZR3g5S0sxSmhXSnU1SUpkTXIwa3JNdDNUb1Q5SVd1eDBjb2FRQWtYM0hSQlgzTW5DeEh3bF8yem50cmpyUTE1bHZvd2VQbUg4SXRLaVBDYjUzZ21INFEzbzVEUk9YZ3h6MnprYW16ZWhLYmQxVmVQc1NZR2FOOGU1T185aGdIZExwMnVseXV0c0xQRzJMTmVMSXc?oc=5",
-      "fuente": "IGN España",
-      "fecha": "2026-12-04T16:01:51.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: 11 MORE Things You Didn't Know You Could Do",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkV3ZjN3ZWZ6VWlfWGIySUxiNlNnb1F3MGhfSXg1YU1BdW9CX2xndUxncjZuVnEteHZ0Q1ZURDdTMUpRRFpzQU9nYWFHRGJqVjhGOXVvMDl3ZFhpd0VpWEVWMGRvbVg4U2U0NWlBektyT3JyTXdRdGZ3OU5HdU84MW51OHNvdXVocE5rSnpzOFN0Z0NDbUp1XzdLajVyMFE?oc=5",
-      "fuente": "IGN Nordic",
-      "fecha": "2026-12-04T16:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "El entrenador del PSG, Luis Enrique: \"Ya terminé Grand Theft Auto VI\"",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR01RVFVUWHhvRUc4RFpBWDlFTWlyTlUxa2FrN09SaENyU2JwQnRyalBrRkFRWjNrRE5TYlc4b29TMzQwMXJvTDhqb3oyYlNLUVdWeGI2b1E0REJELXd1U0hzczdJT1piUFB5VEZMU2wwY3RoeXBsb3hPOUUtaGtjUFBxcnFUdkVEOEd5NXZfTG4xR2J4clJNV1hyWjFmZEc5VHc?oc=5",
-      "fuente": "ESPN Deportes",
-      "fecha": "2026-12-04T15:53:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Rockstar llevará la música de GTA 6 fuera del videojuego con un nuevo álbum dedicado a una de sus emisoras de radio",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM2NKM2FMQlVicEFBdFQwVlFwVGMzTkNQb0xBdS1rSnJxRUpMWnVTOVJfdVNQcU1fZ2JKTEIyeHJSZlZQSWpLMHdLRk9DUHBQR2xIUm5xT3UxMXNCamZfLVgzUEhJRVR5azYyUlRjZUtMMlhRZnVVMmhSaHdxSVJ5aExKdGNnSGJhNFpuWEFjSk9DNmR6bG0wZGtiWUlEYldZUHdkQzdxaGJiSy1iMF9CNzRMajdqdW9FenF5S2F4ejFESlVJOFZQVTB0RDBhRWlNTmpiQ29QMlRhdFFmSy11NNIB5gFBVV95cUxPcGJncjZRTUVYbzJ6ejAwcjFwdGVVUTNGamU3ekRLSU1LZW5JdEk3Rmo1dS16c3VCbTB0ZDY2TXZiRTBoQXlDaFBIU1NaOXJ1MFAyQWE3ZFExNlpGTVJKS1Rsc3Z1VnN6VWtVbHVoblYtRkNYUG1iWEFjMzZ2QTlCNVF6QTg0cHFpSnpaeThrM1BRekcwYVZwVnJRRllVR1hHb0RBT3ZOb3JhSTJjQ094djBvcFpzVjhfbHlSdzFLaFRQeHl6NlhKTTVIaGtIcWVIZkdvUUMwM0MzTm40R3RLZ1pwMTFDUQ?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-04T15:42:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Pegassi Infernus GTA 6 Location – Where to Find the Lamborghini",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XTUJ3bDFTdzNSTm5aWGRnUjNvekVjTXpRNHZ6aFJuc3lsU3NNb2kwa0pJdHNsRGp4cmRwUDVXN2I1ODk3SnlfQ2pwR05hTFNTNlJfRkItTkItZHc1OEJoOU91NkNzWGw5bGFQTUwzaWcwZw?oc=5",
-      "fuente": "VICE",
-      "fecha": "2026-12-04T15:40:53.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
