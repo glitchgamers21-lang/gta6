@@ -2,8 +2,107 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-05T10:07:57.789Z",
+  "actualizado": "2026-12-05T13:19:16.194Z",
   "items": [
+    {
+      "titulo": "The 5 Best GTA 6 Story Missions, Ranked",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1INGRlNzQ0eHluYzZKT1BEa0FGanRXckhuU1NpcTlaVzRlS2g3VTVyb28wd1A5NTFrYzhieWdaUDJvZEp1ZzRFemxybmNJUXpxR0xQalpIQmFTUndfNXlhbw?oc=5",
+      "fuente": "Polygon.com",
+      "fecha": "2026-12-05T13:00:19.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI, Elizabeth Holmes y el negocio de parecer real",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15SEc4OExlcE5xQk9JOUp5YzVFa2hHUVhrbEl6TFR5V29FTDMtQlpvRjkxZmNKeUhjY3YzbEFaallGN2FwYmlneUdON1Y1cnB0cXpjVklCU3FaUjZkLXNCZWdVS1p2R2Z5cnZSVkY4N2cteFRaRW1fNTYxUmhBdw?oc=5",
+      "fuente": "Cenital",
+      "fecha": "2026-12-05T12:31:26.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "El nivel enfermizo de detalle de GTA 6: Rockstar ha hecho 3 animaciones distintas para interactuar con cada objeto",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUDZKdWU4U0hxTlRRc3owTl9fNUN5UHJHeU1OWF83UUJYR3ZzUjluWUF4NEl3bEdOUzRER04xOTN2V0wybTNxWUxEeUtTU0JMUUZQdFNrV2ZXaVhRdnJCMHBJaHBjMWotYldSS0d6dXp6eHFUc1RGbjZrZjB4R0lDN3JhYnhoQnlDUlptSjA4dS1sSUdfSjktenVBR3pqT2lUX1hQWEkxaHJ5MlRGYkNYTklxREJFbEY2UHQxaFQ2elZ4VHFGR29Sd0lETjRLT1lhOXRsUHlmY3RwTlczcTNSWng3ZHNLMUJSU0hmYVQ5V3FqRVZo0gH6AUFVX3lxTE9VQWc0b1NlT01IM3FONlF3R09CSldUQlBsdVRrWU5nX0E4ZkxGU1U1NFB6ZGVlXzloSTVSd2lnVmZTaDI4QURnQkwzWlB3QlZvTE9uVWxKQnBaamEtdjhqbXJOVGpBaUxWRWZPZnE2S2Y2WmJVdFZSbmpxekY4NHl1RGdfUGRMWm1Ya3ZXdE9lcXZqSEw3M25JUXNFMXk5b0NZbk5KUng0QW5mMmp0U2dzb2JMTDQ2T0lrRnNpVlpBeTNhWlFiUlZYSklEMU4yWG05bHRGaG1lZXc3TUZIeGVpb0JSRjEwLXNLWTNVQVRIQW1ISC1yS19aQ0E?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-05T11:45:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "You Don't Need a PS5 Pro for GTA 6. I Tested It on the Cheapest Console to Prove It",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelVZNVZzRm9pbmFsTGZEdXJOUS1aRzhScXBPeVpPNDRWUWdXN2ZRMDZERS1HemxOYUZpMWRCOXFFX2ZVeW5xWWVfMGtYbGpUWVN4SW80Q2pTWFNCMkU5bUJpTzJkeURoWGl5Z2l6alU5SVRjN0xjRENsbGlfYkw0WTZ2YlRtcU12VkpPUkJMUENpZVkzT0xiUGxwcEJ3WFE?oc=5",
+      "fuente": "PCMag",
+      "fecha": "2026-12-05T11:15:30.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 esconde el Mitsubishi Eclipse verde de Paul Walker en ‘A todo gas’ (y así puedes conseguirlo)",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNXNvRURpZVRYenJ3UkhPd25Vc3d1dm1wMUo4cjM2T0drUEtiV1BSTjlPRnFBSkFtMS0zTDBYZDFGZVlWRm92dXgzbTl2OTNrX2ZvVGpvQy1URlRWLUEyTi1FQmZfU2xXVkJsR2pWN1hnTmRUc29wQS1WR3V3T1JqaHJ4VGxHa05PVVctMmRoRW5yYUNaUlhLTEJhTEpzRm16RDhVZlVURkdEOVZLQm9uV3paRGRsN293RVNOSXVwSU1SU3FnZGsyVkpnUWg?oc=5",
+      "fuente": "Motor EL PAÍS",
+      "fecha": "2026-12-05T11:09:08.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "El aviso DMCA de Take-Two sugiere que la versión de GTA 6 para PC está en camino",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQV82d2xyWm1TTzU5RDlmdnhQNVRYTGdTd1M1MXAxbE1kbUZfd3RPQVBUd05TY2VUMWJRTWg3emhjekNTaTdOWVN2dFkxbFhEQjJkWDUzVy1pVTE5cHhwMFdYSzhmT1hVdXRYNjFqd2wzUmVRSEVfTUdxeHBfek5oUzZ0YTE3OEY0Nzk3dm4xYVV3YVpKNF9Od05ycXBULVZXMkRz?oc=5",
+      "fuente": "Gamereactor España",
+      "fecha": "2026-12-05T11:04:09.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "¿Cuándo llega ‘GTA 6’ a PC? Take-Two revela una pista mientras combate los ports pirata",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUDBfeEgzc29MSEw2TEhYdDV3YVRYVjBXRkxXOWlhRnBXZTRyamw1bC1UMUp5T185ZlZmYzhmLXB4WUVlTmV5c2g0TzBZWUpkYUxNS204Mm5oemRTTjh5N1Q0SzZ0YXZZMThUVlB5UFFlTmNQQmU1VG15NktSRTJmTFA2QkFMdjdkSnB2Wk56SUk?oc=5",
+      "fuente": "Hipertextual",
+      "fecha": "2026-12-05T11:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 ya tiene cartas de colección en preventa: 16 por casi 300 dólares",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWx1cFMwU19pMlUyR1RBQWg5R1RQTDVJVGg3ODVnZ2J3el9kYjBXRm9IMGhDdGVfN0ZObjFJeHR5dWtNamFPbTlmQ3lvR3lpeUJKck1VTDZqRFlDendoQnN4Q2JOeE51YzZMNVE0N19nTmNzbW8xdHdPZWZpaFJXeWY0UEs2OHFoT1h6bVd2SEw3dWhna3lmbmRIME1KeHBLeDlLZVZKdTA?oc=5",
+      "fuente": "Softonic",
+      "fecha": "2026-12-05T10:50:18.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "GTA 6 para PC apunta a 2027: 7 funciones que podrían hacerlo aún mejor",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2c5dkRTSEJ1cTVsaGRSXzY3M2ZReUk0Nk1vWkNIRnhZQ1BlS1hkUU85RlFIUE1pa2FlcGlmb0VYRkpibWM3U3VTczJxZk9hS2NwRHhmeVB3QjZxb2JlQkJGU3BuOC1LUUEwU2hrbkw1cUg4RDNBQ1E1amR4RTZsVWwtTVVGRTNydWpYV1RHeHQ0UVNsalUtUXpnOUlNLTYtMXJnU1dwQQ?oc=5",
+      "fuente": "Softonic",
+      "fecha": "2026-12-05T10:49:47.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Rockstar revela el reto de GTA 6: arreglar una cosa podía romper otra",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRzNkeUQ0YWdxcVZYUjR4d0tITGFVVmxuZDJRTndxSVR2QWdTdDY2WFVZdGxuTTIxU2Jxd0dybnNnZk9tMUNXNFkzSFhpR2t1aG5Fekw0OXlJZ0lkMXVoRnJ4N0llejR5eXQ3bGxOMURfbVM0V2hxTklHbnZkdlZhN2YwMHc1dEgwbzdIWTBfMEV5RHNvOHpES0dERmlLMXBQdGthZFdB?oc=5",
+      "fuente": "Softonic",
+      "fecha": "2026-12-05T10:49:47.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Electrician inspects 'GTA 6' buildings for codes violations",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVk1QTNQSVZseUU4dFBvMlVXSjRJampZcTQ2TUUwQTVJWTBZcU4td3BjVUp5TDBjVlpDMnFEb2RReUZadmRGYmduNHJMeUJDN2RBNkwwbGUycEhaQmhtSk9lbTR3TFVPM1l1aE82Z0JWVUlRQW9JSC1uWGZOVXc1TWJmNzRpZDVTcWZQVFBR?oc=5",
+      "fuente": "Mashable",
+      "fecha": "2026-12-05T10:04:56.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
+    },
     {
       "titulo": "GTA 6 Online will be released in May 2027 and will be sold separately for $40.",
       "resumen": "",
@@ -46,15 +145,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUmFPUkhEMEZ6R1BxOHFHYlVnYzJrQ2c4V3hFT3EwTDZzcHdzSmV2XzhEdDZBQUdkdUt1cDFfRTB5dUVrMUdrNUE0MDlzR2tBOFVHbEhZQndpQXgzNVBPajVIVFRzRXJfN0Q0TlVqUUlfN3c5QTlNSm5ZTkdpdnVGdEdXV3hWcldaMHR6NzZrS0tFVWNSMVFyRUU0TW5EMGd1ZmwzRkNlVE4tOGNSWnFzVkZNdnI4YzA4VThpTkpRaHpIX1g2QUtVNzFyb0ZYT3VQTU9aQXVObWJWRllRVmlQTdIB5gFBVV95cUxNOXJ1NmU0SmRkYWlKQXJxZGxWcVBpUHlqZzZaSlE2VTRZWUlrdmRlWGROMGJBbHlrQjhBRXRDeDBPN3MwdmpNVWkwQzA5TWRJTHIwOEdWVmFZRGJLS2pDWm1oaU41Q1FFdDZvbUEtdDZNYXN2aWQtcHhLNWNVdkI2aHlRY08zLUh6OElHTF9VZGNPdmowOWZxMm5INWNPRTgzZk1ERHNqZFI0alROU0RwSExiNXFkS1J3UTdESXoyM1Q4Wkt0YWZnVTcxQ2x3SVRSRFJXOGpjLVNVRnA1a0xlOWlBQWNQdw?oc=5",
       "fuente": "Vandal",
       "fecha": "2026-12-05T08:45:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "You Don't Need a PS5 Pro for GTA 6. I Tested It on the Cheapest Console to Prove It",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelVZNVZzRm9pbmFsTGZEdXJOUS1aRzhScXBPeVpPNDRWUWdXN2ZRMDZERS1HemxOYUZpMWRCOXFFX2ZVeW5xWWVfMGtYbGpUWVN4SW80Q2pTWFNCMkU5bUJpTzJkeURoWGl5Z2l6alU5SVRjN0xjRENsbGlfYkw0WTZ2YlRtcU12VkpPUkJMUENpZVkzT0xiUGxwcEJ3WFE?oc=5",
-      "fuente": "PCMag",
-      "fecha": "2026-12-05T08:20:17.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -284,6 +374,15 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "Playstation 5: Sony reacondiciona consolas ante escasez por GTA 6",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTNjYkprS3ZCb1h5d1RRUzFkUnhaT053UWRERkNacUpiREZMUzJ3NUlhZkViSXFDaTJSbWNlRkFtM2xUdHA2LXFxZ3NlZGIteU5OdTBVTFZXaUxoRGRoUWxYODJDeGhWWnFGVkpVdnNVQ2xKblpEOW9MU3Vxbk1lNHJ1NDNVT1ZaaUhTdU85Q0VvTGZwZE9wbjZBSUhodHJyV1BnOdIBqgFBVV95cUxNNXJleVRIRVoyOUlzckMwWDFleUxYdk8tTE1oR2ltNXVYaUd5WFZnMEtmZzFkcjhPYUh3ODY4eFlmRGt0NERaOGUtS3kwaEF1azkydUp1bjI0b2NaOTA1c1BMZEJjQTF0VEYyNVdSTmFodVRHVHdIV1hVUkl1X2VVcWkwcjA0dDVXV25FdmVxOGYwSHlqOVh5NThVOUxEaF9LR1lsQ0ZjaU5YUQ?oc=5",
+      "fuente": "MiMorelia.com",
+      "fecha": "2026-12-04T22:01:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
       "titulo": "Epic 'GTA 6' scavenger hunt erupts after actor asks for help finding him in the game",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNEdoMExBM1AtOEtsbGozUnJubnNPX3RnQkh2Qy1WSldfa0tDWjlvVUFVTTY0WWF0UktVOXNWQTVyVnRNNFFpOEVNbkhQR2p3ZFFhSXVJX2ZRdWxPVnNzcmJ6UVZySHlwcmJZdTJhcHUxU2Q0a0t3bUg1QWRMYzdidUNKXzkwZVFY?oc=5",
@@ -307,6 +406,15 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU3gwaTlWRVlBbkMzdjUxVmlIVE1mWldNUEQ1MWI4d1RZZ2tCMjZIa1hKTVJvSVNFYUFocFBmVmplVURFR2ZwM2NPenpuLWZCb2JwZnhBMXpGRDRTN3R1SEJ2R2NIV0lEZ2JHNk9IcWxuUlVZYncyRmgtSVNobk9HRG1vN1hPNlU?oc=5",
       "fuente": "Lifehacker",
       "fecha": "2026-12-04T21:43:02.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "La lista completa de ganadores de los Premios 3DJuegos México 2026: GTA VI, Resident Evil Requiem y más grandes juegos se llevaron los aplausos",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaUxzdng4STgxd3lHWUhkTGpxOXJ2RmQ4b3duUFVIYmJmbFd0MFRobWdJaE9XQmFVWS1ZZHB3bWN6REJJYVBlR3JFeVZpLW5KbjBvMGw5TVQ2bDhTVzlkLTd4TVU5aHd6ekNHZnhPNU1rVmN0X3czdFFJQWdtTklRLWs0SDdtTWp1NTI2UUdBUHNCSkphYm5YZ3J5V0JPZGp3RjVZYVpKakx2X0ZsWktldVdqOWxkSzVQNEZNWWE5b0p3UVRXQXdVVWVYc19LeTlIQnZ3NkRMLWkzckdIYktMU2VHYVNhcFczNkVSM9IB8gFBVV95cUxPUnl1Z0RnUmpuSU92ZU5QZzRpM1dQVFo5bWE0b2E4blhSamZNRng5NnRreDlpYjVCMXJ3V1I5VTVOSmJtMjRiNU8yRkRSeU10N2NFdG5zYlVxbFMtbkZ3blppQ3hXdFVhZHB0M1VuSVJidGJQdVlXeUZGOEVCeUsyc0x3azlBZHo0d0xEWjliaUdBMGEySjZZYmM5c3NrZ2xLaVpwODdXVUZ3U0Q5UEY1bmwxQW1CckpsU0d5S3daUHNQZmhCbGtBeFpEVHFqbkxubG9QdHhFc2pWbVFqdHhtRU5ySUtETm1uVldZdHBVMmF1QQ?oc=5",
+      "fuente": "3DJuegos México",
+      "fecha": "2026-12-04T21:40:21.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -586,114 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc3pmeWxJanNfYnktTlBvcDZWaThWODhHMFhqWFpGRXM0ZF8xdUgwQjZTeHhYMmJmRXZqSVZtdHZfb2pTYTY5LVdIREx5aVVpMjNqWnV2TXJ6ejlWSFU4WUhJRXR1VzAwTFhydmlIQ29DWkYxX2ZZZ003cUZxNXdTWEFkUjBzYTlvVk41TjVTQ2w0dzVoaUtKMlN0RGtmM1ZQOGpDYU1pNWZXNk1ISXBHNjJtMVRnaUgwU2czLXJFS1VQT3RCeFpBY0dyamZjeHVrSFNsZmcyU25KNEVwN2thenB2YmswdWM?oc=5",
       "fuente": "Goal.com",
       "fecha": "2026-12-04T17:31:48.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Un port para PC de GTA VI ya va a 1440p a 40 FPS en una RTX 5080",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcXMyNlMxMUFvYi1XN2U0dHVQZnEzMFdDNkd2UFU4Tmw5U2xNV2VXbG9GRHhQcDMwOWVaYTNNcmMzMS0zUVF2X3ZjbGVDS210TXNJbExOS29CU2RPeTdQVU4wZjh2bUlodE03S0xIanpkdF9VSUlwbDBYMnp6YXoxLVhDbDFRYllMbXBrNUxPSV8ySjZCb1ZpbndhQlpSTEpualRNZHhYS2YyeHlhc2hRZFhSZHNrQQ?oc=5",
-      "fuente": "Instant Gaming News",
-      "fecha": "2026-12-04T17:18:24.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 Officially Gets a Brand New Release in March 2027",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtbVhaYVNfcWlweUZ5WjYyV2ZKcUVKc0tqYjBodnlDVmtyTW9nVjRLVWZPblF0SU5iQmhzd2RZMWNNOEhDZ0RJb3lPLTZMalBKcFQ1b3JwX1lFQlhvX1hCS1hUdWRqU2U1NkFv?oc=5",
-      "fuente": "Polygon.com",
-      "fecha": "2026-12-04T17:13:24.000Z",
-      "imagen": "",
-      "categoria": "Lanzamiento"
-    },
-    {
-      "titulo": "GTA VI con resolución dinámica: ¿debería haberlo utilizado Rockstar para superar los 30 FPS?",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWXIyWkQ1MjNJNTlHd2ZIOEh6YlBRZGd0djUyQVVmOHNUbHVicWJjY2lTN1JaVndmWFRXSThlS0NQMjEtZDRQc1h3TFNLSFU5ajdHcWtqQU5sNGtvRlNORU5mMXRaaWRKSDg1QjRhQ1VQVng5MnU5Q3RUZXpqWHRWQV9aSmhOZFZGM0xzbXZOb1c3bGJ1RkE?oc=5",
-      "fuente": "Noticias 3D",
-      "fecha": "2026-12-04T17:11:15.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "‘GTA 6’: ¿cuántos autos puedes tener y qué otras propiedades puedes comprar?",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjh4aHRKZVNVOC1lNWVQQ0JZMk0wcXVmaG16MzJkQnZBZTJ4Rk1qVXh5VGNwMmE4MFNaS1VQZXpNeFh5UWFUYWJROTh5S1BhZVYwS3FWQjh1blJ0NkVTV3VvaFA5NW5mV0J2X2ZjSXhqUm9EcTkyV1JJU1Jvb09YbWoyVk40alFhMnJMT2UtYVZMRUtfR2wzUlNrbDg4S0FXWG9XeUp4THE?oc=5",
-      "fuente": "Independent en Español",
-      "fecha": "2026-12-04T17:02:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Todas las galerías de tiro de GTA 6: dónde están, cómo conseguir todas las medallas de oro y todas las recompe",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcnRURVpVODlaY2ZIcldKbkhiYW9sTVlkaGljWkVqWU16YlBGNFJKUlptQ1V0SnotNkstMDZFUVByU2J0czlIaE04WmN1SkJEZ0xpWXM2TXE2NFdSVEl3cGdfZGtpWkdVVFFFeFZuNm9NdVc4MnR6dUNCeGxqRFVERWNVR0U4WVVLZEVkdW9QVjczLW5ZYU9mLW0zb0VudS1fUVg5eUcwaE9XZFNOZENBaFIwTEpIWWN4clFZWGFkSFVXZnZZMnFRaER3d0dkZmdacF9oWDk4Tl93bFo5Sk52RjZPNnRWbHYtcWU3c2JhcU5OZHJ30gGIAkFVX3lxTE5IUlJLU1V1S0ZRMUtlRXY0ODN2ME1yb2xndGtva1dXb0gya0FaaXBwYXFjSWF3S29fUXZXb3ZwSmEyMlpVYVB4X2F2QkExSUhiNFAxTXpOcVVTcnNpdE9fbHNKMnpZZzQ2aWN4Vzg5RncxZFQ0M2ZXeEJWdHZadkJkYklZRk1YNzZtRy1FNW1oVWYxenlJWFdzak5fSGY3QktPVDQ5RVhXTklmMG04MnBzYWtjZWtQb3dUVWVrWjltTy1NNC1MblY2LW9OcW94VGM5NV94R29RWjdVTzBDUC1VSFliMWlOZy1CTzg0eFZ0WUdfWXVhVGpyY2UxS1BkYTJaSjZUYkVTcQ?oc=5",
-      "fuente": "Diario AS",
-      "fecha": "2026-12-04T17:00:43.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2tHY0xXLWtNd195VHA1OVV2cGI5TkZaNGFBdG1HdlRVQ0czenRPRDk3ZWl1ZFRNWGRqdTdfa1dacHZxNlJBY3dGTEE3TVNqSVM1a1FZU2NLMm40X1hZa18wQmtQQVg0aXJMa093anhlbmowSTZRZV9nd1I1VTY1X0FlX0VtOXNJMVV4NzY2bVotLWNtVU1UOW55YzdyeGxOMjM4?oc=5",
-      "fuente": "PCMag",
-      "fecha": "2026-12-04T17:00:10.000Z",
-      "imagen": "",
-      "categoria": "Lanzamiento"
-    },
-    {
-      "titulo": "‘GTA VI’ imagines a world where Latinos aren’t NPCs",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2tBSkFKaWRTeFZfcWNtcEQtS3YxaHNOZk1hS2ZsSUdKMThzdTZnY3FTUlVRRjZhdDA0OU8ySG1ISTR4ZkkteVVQbUp0dm9PQl9VMXlqOVlZSjg3S1RGTHprNXlWWHJ5akJLbXd5dFZNZ2lJQW13Z2hwSWdqOXdFdzRfWjd0S3JhTjR3ZlQ2TDNoLXdkdlVGeEdZVG5iUUItWkNZbVdtYkEzWEtfbE5DV3F6X1lBZGhsSWJGV1FvMVFoNHZaVlZUNVB3?oc=5",
-      "fuente": "Los Angeles Times",
-      "fecha": "2026-12-04T17:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "5 Weirdest And Creepiest Things We've Found In GTA 6 (So Far)",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZjFLU2stdEhwMlhJYUZ3MDdXUnlxYkVWWExTNnVpM0s2dy0yOFdlNExDT1EwZEZaRlJ6NmlUR1Z4TGV5Z2FVdGNHcmlEMzJGVXRGd3N3N0V5QmZSM3NvRjZMOXg3VzlLamJwZg?oc=5",
-      "fuente": "SVG",
-      "fecha": "2026-12-04T17:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "¿Ha bajado el rendimiento de los jugadores de la NBA tras el lanzamiento del GTA VI?",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU18yQlpPSFprWFVSMk1zbTBLT0ViX0ZGb2pzaEVUdDR2UmNMQlN5OUhjTUIxZUtaMm5pcVQ0RGc5eHBSNTNmc2c2WHNsYTFTcV95aUpOblZlWjdaMmhCbUtfako4bkRkRTRiRWpvbnh2WVNCVS1nanNjN3hkRXRjRll5UlFyTUZrSklCbjdGVjVzQkFhc1RYNUl3cC1oY0ZCMzJnNHc1Z19oU0hDanhjRk4zSHZRaGtVZXFZM3pFMznSAdQBQVVfeXFMTWFCNmN5TGNQZ3hTclJHelhOSVdkb0JNcTNoa1p5aFRyNHE5dEg3RUlmMnE2V0g0QjVQRHBRam1iZGJOeXJsbzR2S3pRY3VfdFJObklSZkRVRDF5amNZX2hESkNJRHk0WHd5M2V3Sy1NSFF6QVpyVzVXanNMWlNmdnJxY0pmYnVWdmtOTmRRTWg1VVFGWEhydG8za0hLNllOYTVha3J0ZEZOLUdQRnBsUlBpVFN3Z2VDeVlOLVMwV19mTjdfUGk3bW50dUJVMEFQSWpIWno?oc=5",
-      "fuente": "Diario AS",
-      "fecha": "2026-12-04T16:53:50.000Z",
-      "imagen": "",
-      "categoria": "Lanzamiento"
-    },
-    {
-      "titulo": "Returning to the streets of Vice City in ‘GTA VI’",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLVpUUHMxZXVuRk8tQjBvVWY0RDBaRjgyZ01ZMzRiMEg1S0xfTU5Tdm1DRGl6MW5mUU5SanNRdzUwWVdEak1RU0w4VnZ0SG5Zc1A1QkdEWjhkTEI3S1pjSE9qVVZYamgxZEpBZ1VVNzVRckNtTWlud2poNzNmVkRJV3RKdnRyU0FXVnJJZk5mNm91NUJMM3NLUDJUOXBHWTg?oc=5",
-      "fuente": "lmcexperience.com",
-      "fecha": "2026-12-04T16:07:26.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Live Musical Performance From GTA 6 To Be Featured At The Game Awards 2026",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqNkNjcjJ0dWMydnotMVlmbm1rUnB6cXNkZlNQRTZsdHNJbkR0Rzg2VzVNX1FMNHdzTEh3YlJEY0NPbzdWczV2MExZdmVPT3dudnBhVlp2bUNYaXIyd3lTZm9rRURmWEc4bC13ZUJn?oc=5",
-      "fuente": "IGN",
-      "fecha": "2026-12-04T16:06:53.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 at 60fps or Even 120fps: Veyra PC Frame Generation Tested",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZHh1TURtZi1aR1BDZVhiT19yM1k2cG5CV2J6bDg4MW0zaDlRbEV5NzdsNi1iQnhoTGdFZk5QSzg5N2twbEZkX1pCbENqbkNYZzUzWWZ6NmszclhQNVY2UDUyU01nTDhzYjhTVXJVR0FHQ0tndm0zeC1DWkxCcFJBNGtlbUV2R1JhR3NjQmc3VGdjMmJLTVBwSUp6OG56YzVxb1lVcA?oc=5",
-      "fuente": "Digital Foundry",
-      "fecha": "2026-12-04T16:02:42.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
