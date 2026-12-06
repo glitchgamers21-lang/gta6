@@ -2,8 +2,26 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-06T19:07:57.801Z",
+  "actualizado": "2026-12-06T21:59:39.129Z",
   "items": [
+    {
+      "titulo": "GTA 6, un juego protagonizado por delincuentes, ha dado un respiro a la policía en una ciudad de Estados Unidos: \"Es tremendamente sospechoso\"",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZkU1NGIzUEh6dW9RMFlmVmNKbFpVWGtPb1dCYzRZYW9FOGFhQTF3Ukk2RGV3MkF1NHYzRnhuMU0tZXoxS0JLS0RzTXB3OEhNVGNnSmJmaHZCYUFYWGlubEVjMkdsRjZyM0tod0dJQ3poMVVQSEhvMTUtdEZyRHNKUXZmc1pucmlOLU8xUG1kRWg3Z2ltbnZVODBoQlc2b1FXZjR6NHVrcjU2dlRSby15MXNrNVdLcjBXY05SRkRQQnZlYnNTc1VQeXhKVEVVY1RTLU91R1lwT2ktc0pRYnNKSUNJdC1qbU1FRnQ1ZF9YbVp6UWxZcnZrLTJvVW1Kb29GU1HSAYcCQVVfeXFMUERQZnM0UEg2N3kxRWprbDNINThod25mdUViZkxncE5Xd0xuUzFyc2tnTmNSWS1LRjFMTFpHOUJXMGphVlkwNE51TEk4YUh4c21rcUxvLTJfd05KUzQ1RzE4ZEtkSnhPRU5XUTRmd1cxT3E0TU5yaEotQWNyVHhpUlV1NGxVUGJUN2ZOelZkN1VsUGZXNWhyOXR5N2JUaVRDQkdqc3pwMVNXanhOZTEzblJuNWVIUnIxUnlGaVNoUnZjQ1FhRFEwaFlWUXUtT2I2dlFXMTRCWEdNRlFFZTJoOGFpUl9oT1V3c1o1MkxRRjVHbS14T09fTk1TMnFza0tnRmE3aVlJRjA?oc=5",
+      "fuente": "3DJuegos",
+      "fecha": "2026-12-06T20:08:59.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 tendrá un álbum musical antes de su lanzamiento, CircoLoco Records anuncia Vice City Dreamin’",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcU9yZ21fYjU3M3FwZnlKMDFYZTNLWWM2bU5tUWZ5NVVMUi14STVrbkFKWjZBWnFjWGVubzJZLW1PcWQ1ajJEcEREMG93TlJ3ekhHSEIwUFF0bUxjV1paY2NjVmdfcW93ZEVNLTQyOFZMM1Z1Z1hMbmJSUG0ya1IzcDc3c3R0cmpENUpIcmtRZkFzQWMyQV9KaXI0Q3pKX1JkV09UR1c1Qkpmc0R5NlN5b2JHVVd5SjV3VU5CbWN0VQ?oc=5",
+      "fuente": "Revista Merca2.0",
+      "fecha": "2026-12-06T19:09:56.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
     {
       "titulo": "El curioso detalle de GTA 6: tiene farolas moradas por culpa de una chapuza real en las calles de Florida",
       "resumen": "",
@@ -73,6 +91,15 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNXRNRU5hTC1GU3ZBMV95M1JJSFE3MFlXSXZkX3JTLXZsZkVET3pwSEcydmpLeUpCVVRnclRpSy1qZFRsOUFHRUo0V2xkQlpPdGxiV0h4Z2tRT0lLdTlWRjFDVFEyakpIWlBmYzBwSUdoTUVuOEVIOHlvQ1l4UmxENmtQSUxDV1ZqNnVpN3BOVWotbHNxWW8yZmh1TzBaZVNWVW9PQUdZcXdqWVM5dk4tTEF6Z1NqVGvSAdIBQVVfeXFMTnhTV1ExVG16YkNQLUUxNlY5a3RxOTEwVjFFc19CWEFSQlR0NXloS1cxaWJNT2FTM090WjgtWUpyOVVJbWVEMlhOREhyRHJNSG82dUZqcXNvaENoXzBYOWJ1eW52OWdPeUphNUZLR2pOVnhIemMtWXhHa2JCb3p4TktxVzdGSFljVzQ0TWRSWHRlOVlCUlc3dHhCbElJV1lBVi10WHlZOHZIcHdLNDM0OU9PZVBFNE9hd0FwMERQOUZfYzhkYXFvd29VdGxmVElTMmdn?oc=5",
       "fuente": "Infobae",
       "fecha": "2026-12-06T17:10:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "All Investigate the Photos Locations in GTA 6 – Serial Killer Quest Explained",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uelFqcGpvSmc0eGZjRlp4eFB0NEQxQTRtSmh4aUxQRUlkRzVYNS1QZ1hyVFhUWTZkRzg0OUtvVVhuQTRYTkhSTlU4U3dSUmh4ZUpMb3M2LUo2LVdadXJ3NnEyNXJpLU8xWnlxLXlBbTFneHBnVDlzRkFVQQ?oc=5",
+      "fuente": "VICE",
+      "fecha": "2026-12-06T17:07:41.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -158,6 +185,15 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "Benefactor Dubsta GTA 6 Location – Where to Find It for Randy’s Wishlist",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YWHJSOXBEYmM0Y1k3RnBmV202eVlBLWZKaEppT2RXVnBvUU9CVHo3ZHVXYV9vdVh6TW50c0stTzlGaWhBTTZmdGZLLXF4a1pmZXcxUmY2LVpVVEpyRlZmeUt2LUxlcEVKbzRJME5zYzliMWc?oc=5",
+      "fuente": "VICE",
+      "fecha": "2026-12-06T14:55:29.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
       "titulo": "How to Use Nitrous in GTA 6 and Where to Unlock It",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyc0tRR3JHSFNoY0QtR2pqZk5fbVg4MllvekNQeXAwSGltQWt3eUFQX3dYSGJ3SzI0UjhBN0VEcUROR3hycjF1WU5HWXgzUzlhOHMzV1NSZ0ZCN0lzU1F6bkFxRVgtX09C?oc=5",
@@ -165,6 +201,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-06T14:13:13.000Z",
       "imagen": "",
       "categoria": "Guías"
+    },
+    {
+      "titulo": "GTA VI Slips to No. 2 on Metacritic Behind Ocarina",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGZjUDBXa0UtbGtuRXJjWUdteUo1c2pTbUtkVDRFZGk0ZE1GRy1TZEtsUFN2Y2FkVVdpbk5zSGx2NEt6SUFiLVc1dWVHcGNuU0Y3UTkzY1dKRXpQbVJDVExMUHFyUXdCZmM2YnI3YWhPV1A0Yng1ZFVxQldlVVdRS3ozRlc?oc=5",
+      "fuente": "shattered.io",
+      "fecha": "2026-12-06T13:14:16.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
     },
     {
       "titulo": "Rockstar dona a la BnF el archivo de desarrollo de GTA VI",
@@ -651,51 +696,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-05T15:37:57.000Z",
       "imagen": "",
       "categoria": "Noticias"
-    },
-    {
-      "titulo": "Rockstar dona los archivos de desarrollo de GTA 6 a la Biblioteca Nacional de Francia para su conservación",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTXZERjJSVXpENDdmbS1hbFZ5VFJ6UjBaVmNlME14MlQ2TUIxTWx1Y1VWb3VOak9acVRTQVRLSzYxSTRSd3pqaUZkMEJ0NVU3UE1sQ245NzdlcG1NY1UxU2VOYzFicm1lbXV4SUR3N3VHNU5qZnBDc2MySkItbzlvV2pSNThCWm4yS1hJN0lmazVta2o2Wk13QmpvVzBSNm5NX0VMX25yOFd6YkpQMmZaWTNONzA4YXVENW5pZHZjamx4eUdmcFRDRTRVSHVwYTlnR1g1NGJ1X0dvSG1TOTdoTnJQZXFqTVJReHJ4WFVlRks?oc=5",
-      "fuente": "Hobbyconsolas",
-      "fecha": "2026-12-05T15:30:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "¡Una locura! Estos son TODOS los FINALES disponibles en el GTA VI",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV0l1a21HMVpLdkJuSzIwVml2TXNIaHBLQS1abUs0MVBaQjc4Ty1IY1dGMWlsZEo4LVZrYlE0V2FQV3JURHVIMEVsN25sbFRCYS1aTXluSGhtNDhOdXg4THpDSHBJb1N2b2pYbXJFTDU4S283eGZRMWh2dUY5NlU1MFRaR2JSazVBSURoNjEtQ3FPcmF0cnBoemxON0NXSVUydEpEZUFPQQ?oc=5",
-      "fuente": "TV Azteca",
-      "fecha": "2026-12-05T15:18:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "You Have A Secret Private Jet And Speedboat In ‘GTA 6’",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVFFmbXc2TmdSWEVYRUdzZFg0X0xLUEk1VU5zSEhFV00zcWhYN29Ec0NUcl9iSGZaSW1DbGtkZGY2U215ZWRKT0VsdkJnOE9LcWgyYjNIY1RQQURoWUpwXzBmTWlGcG5QNG9DQjVXSTV5bDV6a19ZMlRDMkVtUnpXRTk3V1labWJVbzFoS1JOVXhyTXRkVDlON2I1THBtdzhRVW5WVDdn?oc=5",
-      "fuente": "Forbes",
-      "fecha": "2026-12-05T14:57:35.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
-      "titulo": "Análisis de GTA VI para PlayStation 5, una experiencia vital para el jugador",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1ekhHQTFGRFBBc2pHMHAzZWxPdmtzS1BYSmh0bW02QU03M25GX0E4VkNmRTVwWWNFbXRZNHYzUENBX2Q3ZEIxblF3enZ3bGg0TjFXM0ktUVRCVzg0SEpSMw?oc=5",
-      "fuente": "NextGame.es",
-      "fecha": "2026-12-05T14:54:42.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Ted Lasso Star Jason Sudeikis Has A Secret Role In GTA 6",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDMzhpYnVqenNEQkJzMDd1TWJUbjRudllLQndDck1ZTDJta3d6VThBUTVPUDJ0NlktZzB4WDRGcXRRY2Y4MWh3Nm5ybUcwLVUxNzhjenZJdUdRb0dLWi03ZHhFNUc1MmlRZ1E?oc=5",
-      "fuente": "IMDb",
-      "fecha": "2026-12-05T14:43:24.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
     },
     {
       "titulo": "GTA VI llega el 19 de noviembre de 2026 a PS5 y Xbox Series X|S",
