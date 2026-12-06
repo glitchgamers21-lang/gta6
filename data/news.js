@@ -2,8 +2,26 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-05T21:58:52.198Z",
+  "actualizado": "2026-12-06T01:27:34.681Z",
   "items": [
+    {
+      "titulo": "¿Lucía y Jason son pareja en la vida real? Las fotos de los actores de GTA 6 que desatan rumores entre los fans",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOX0N6Nmg0WDEwZXpRVFpWQ2JjckczOG1pV0RrS1RiandSQ2czMVl3YVBuVmZNQWpQOWNhdUVWVVpNM2QtWGxRVk5zMEZYY1pJdU1WM2xrejdzN2pPWndQYTAxelFTRkl5cmxBR2Y3SkJ1Tmk0Y281ME01TXZ2OF9vZU45YzdnWkk1TDVjRjl6TktFSW41M0JqdmdtUGU2QUtOMlJYV2FIOGMyeWcyNnJTSGlSUGRQZlNIZTI1cTc4R0NnaGNmRmE2ckktalZZaVZ2WTV6Q2FZYkZDdFhOcU1mS0pybWtkMGFiaWFZVjNfZ0ZXUkh5OHBr?oc=5",
+      "fuente": "Reporte Indigo",
+      "fecha": "2026-12-05T23:15:00.000Z",
+      "imagen": "",
+      "categoria": "Rumores"
+    },
+    {
+      "titulo": "GTA 6: Todas las misiones del Capítulo 3 y cómo completarlas",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUVI2bkVPMXZhRnBLSU1Ra1VFTFhGa0RJVDNlMkFXR2NRX3AxQzdhYVBwVzNUaGFjZ2N6dVVqWTVuc1NQTTd5X1BzM0JFRTlKVWxmSjZKaTdWMzlULVFrMkRWaFJVWFJCcFhNVjZQR2dBcUI3Q0dyWFdOanFkT2J5VGFDYTRRcTZrMTg0aFJha0ctcnhXamIxeXh1by1rUdIBowFBVV95cUxQbHk1Tjh3QVluSm5LYUM1Z0tuQzRfNjlqUlhWaWdzNGZWT2IwTUxEOERKbHVnelVNcHo0Ny03bXNCUnhGQmZ4VEhORDZ0SDNtSmE3RDQ2NFg3UEN5dG9vVzdFVHRqUHhzRzVpQlZaTHVfMHEwSm8wVHF2LVhuOWhkaW1xSUk4enhkeU1TMDBOdzVBQ2psaVpFbmVheFY3em5OS3JB?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-05T21:26:50.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
     {
       "titulo": "GTA VI tiene a todos fascinados, pero pocos recuerdan dónde comenzó su revolución: GTA IV fue el juego que convirtió los encuentros aleatorios en historias inolvidables",
       "resumen": "",
@@ -66,6 +84,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-05T17:49:11.000Z",
       "imagen": "",
       "categoria": "Noticias"
+    },
+    {
+      "titulo": "One city’s crime calls plunge after GTA VI release",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uNnJUMkR3YklPSXlVNzR6LXJTdnlKdVo5bG9raUlJTWJFbE42dm9mcVBkeGRFcUI1UVBZNjVBMzZ2aU1Bc2JINTlwc3hBWEJqcTMxTGdGUHVIUkt3NkFLX3VGaVRzTmxONlVnaks0amcxUG96emctdGF4ZkbSAYIBQVVfeXFMUDNnU2k3elNXRmlPSUQzbFNYUGZOcUdzSUZGVUVsbUJCMEpnYk9IbGk1RGVLcEFlNTYzNXlMVU5lREgwNHU4ZHZyNjNQRVAxU1lzR3dNeUVoUFdMZ3Z6WmZxMDEwRkpPc2dNTi1xeGdtclJnYzE2YlZod3NVNEd3b1RmZw?oc=5",
+      "fuente": "FOX 8 News",
+      "fecha": "2026-12-05T17:47:56.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
     },
     {
       "titulo": "Actualización 1.003 de GTA 6: todos los fallos que arregla",
@@ -669,33 +696,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-04T21:58:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
-    },
-    {
-      "titulo": "Change These 10 Controller Settings to up Your Game in GTA 6",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU3gwaTlWRVlBbkMzdjUxVmlIVE1mWldNUEQ1MWI4d1RZZ2tCMjZIa1hKTVJvSVNFYUFocFBmVmplVURFR2ZwM2NPenpuLWZCb2JwZnhBMXpGRDRTN3R1SEJ2R2NIV0lEZ2JHNk9IcWxuUlVZYncyRmgtSVNobk9HRG1vN1hPNlU?oc=5",
-      "fuente": "Lifehacker",
-      "fecha": "2026-12-04T21:43:02.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "La lista completa de ganadores de los Premios 3DJuegos México 2026: GTA VI, Resident Evil Requiem y más grandes juegos se llevaron los aplausos",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaUxzdng4STgxd3lHWUhkTGpxOXJ2RmQ4b3duUFVIYmJmbFd0MFRobWdJaE9XQmFVWS1ZZHB3bWN6REJJYVBlR3JFeVZpLW5KbjBvMGw5TVQ2bDhTVzlkLTd4TVU5aHd6ekNHZnhPNU1rVmN0X3czdFFJQWdtTklRLWs0SDdtTWp1NTI2UUdBUHNCSkphYm5YZ3J5V0JPZGp3RjVZYVpKakx2X0ZsWktldVdqOWxkSzVQNEZNWWE5b0p3UVRXQXdVVWVYc19LeTlIQnZ3NkRMLWkzckdIYktMU2VHYVNhcFczNkVSM9IB8gFBVV95cUxPUnl1Z0RnUmpuSU92ZU5QZzRpM1dQVFo5bWE0b2E4blhSamZNRng5NnRreDlpYjVCMXJ3V1I5VTVOSmJtMjRiNU8yRkRSeU10N2NFdG5zYlVxbFMtbkZ3blppQ3hXdFVhZHB0M1VuSVJidGJQdVlXeUZGOEVCeUsyc0x3azlBZHo0d0xEWjliaUdBMGEySjZZYmM5c3NrZ2xLaVpwODdXVUZ3U0Q5UEY1bmwxQW1CckpsU0d5S3daUHNQZmhCbGtBeFpEVHFqbkxubG9QdHhFc2pWbVFqdHhtRU5ySUtETm1uVldZdHBVMmF1QQ?oc=5",
-      "fuente": "3DJuegos México",
-      "fecha": "2026-12-04T21:40:21.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "How to Play GTA 6 in 'Dad Mode' (so Your Kids Don't See Anything M-Rated)",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrQUZZRkdQLXphLXZtbklyN05nUzFCM1RTZ25BYjRfMlRlQy14TlJlamo2blpwQzNCOUFhLThuaUtqNDVYWWYtYUlfZGV4VlRSakxjX3A3MXFMNVJRMFhhODJoSzZ1bEJsSHEza3BYQzY5WE9BU200Qw?oc=5",
-      "fuente": "Lifehacker",
-      "fecha": "2026-12-04T21:38:20.000Z",
-      "imagen": "",
-      "categoria": "Guías"
     },
     {
       "titulo": "GTA VI llega el 19 de noviembre de 2026 a PS5 y Xbox Series X|S",
