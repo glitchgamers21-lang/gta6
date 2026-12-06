@@ -2,8 +2,35 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-06T01:27:34.681Z",
+  "actualizado": "2026-12-06T04:12:18.883Z",
   "items": [
+    {
+      "titulo": "Jason y Lucían no estaban en el plan original de GTA 6: esto reveló codirector de Rockstar",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSmt4VnNXMzB0d0tqZ051WHNJZ3Vta2h2REZxSXM2ZmxVOUw4VlV3UDhuSFA4OVVaY1ozS0lmcFpJc0h0NmlSVV93WkxyYzNVLVVXbXpUNEFMNFVraDNXZzhQeVpISU1qXzJNQkFwcE9kSFhvamxCZGQycU1GUnlyV1VsVHk5Tk4xWVR1T2pWb1dmclRTdE16RTJsaC1tdFYzVk90X3dya1dwTFQwb2NJaVlyOU9ILWRnV2FvS0Vwbll2ZjBVSWp5NzZlTdIB5gFBVV95cUxPMU5nUUtCQWtJTlBpRjJSb2xOOUtHTkFWeVNQa2E4SEdJZlpULWlqVktiSmJDV3ZuaHV6Q19LMFVJX3FrVDRMc3YwMUlzLVF2TEpwOGN5d0dGMV95S0ZDdWtkYUxBYURFNGw3aEE1dTRGckpJOFBEcUhwcDNxYkFrZ1VXNGw0M2ZFQkVlNWd3UTJ2dnBvbTFpdXo4dE56eWN4dzU2djJoUXFZMkZzWHByOHJ6ZlhmZUk2VUE4YXM5cDl6eURTMG82NllnbC1FUnp4TFcteE9KZnpJRE0wQWdQa2JZWWFndw?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-06T01:52:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI Lessons for NetEase, Tencent: $3.79B in 24 Hours",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlRzbU1EWmFxWnNFMWdoVy1vd2o1QjV2eWdrQW45UXdMS1NoQzZLN01jSlN3QnZFWDZJdERkTDdnTnFrb0RQenNiekJ0a2o4Um1MMHh2ejkwLTJlZThPRXFaYWpSVmNzWHRoU1dvX0hxZzJoYXlrWHlhVEJGTklBYmhULXplQVk?oc=5",
+      "fuente": "shattered.io",
+      "fecha": "2026-12-06T01:43:56.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Epic 'GTA 6' scavenger hunt erupts after actor asks for help finding him in the game",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNEdoMExBM1AtOEtsbGozUnJubnNPX3RnQkh2Qy1WSldfa0tDWjlvVUFVTTY0WWF0UktVOXNWQTVyVnRNNFFpOEVNbkhQR2p3ZFFhSXVJX2ZRdWxPVnNzcmJ6UVZySHlwcmJZdTJhcHUxU2Q0a0t3bUg1QWRMYzdidUNKXzkwZVFY?oc=5",
+      "fuente": "Mashable",
+      "fecha": "2026-12-06T01:26:54.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "¿Lucía y Jason son pareja en la vida real? Las fotos de los actores de GTA 6 que desatan rumores entre los fans",
       "resumen": "",
@@ -12,6 +39,24 @@ window.GTA_NEWS = {
       "fecha": "2026-12-05T23:15:00.000Z",
       "imagen": "",
       "categoria": "Rumores"
+    },
+    {
+      "titulo": "GTA 6’s Soundtrack Falls Short in One Major Way",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EakthRXdqMVJGV3JsMC1vU3R6aG93U0ZCTzB5dGhWZkNxR0VLTVpLTXRvTkFBeFBUSmRfTV91V2FGQm5tRzhXdG1EZWx4MzhybkJYeHF1dHZIeGU0RzRHRmtOSlNiUlBlelczLTNrSFRUc0tVOFE?oc=5",
+      "fuente": "Polygon.com",
+      "fecha": "2026-12-05T23:01:18.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI y su proceso creativo serán preservados por la Biblioteca Nacional de Francia",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUJOLU4wdWxsUHI4cmV2MHhwNzhQamEtUmg2WDJ4QW9DU1dEV3RyTVA2MTktYW0yeUU1WWg5alJoRE1KNHF3NndmcDh5RDl2dll1ZkNxLUJOVWU3MGFfWmc4dUV1bVV1TnZUdDJObG1vZV9HUExOTFV1bWQ0bmxKdnpPMm53NDcwQXM1RFJNUGF3by1CM1hnTWd3U1k2S2tGZW5EdDcyMjBqVS1lQVJSbE5JU0V1OGs?oc=5",
+      "fuente": "Mundo UR",
+      "fecha": "2026-12-05T22:02:48.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
     },
     {
       "titulo": "GTA 6: Todas las misiones del Capítulo 3 y cómo completarlas",
@@ -37,6 +82,15 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUHZLUm8zNjBqTExzOUVJUFI4N0Q0TE5MeWpYdEtrTUU0UDlFMV81bHlDdDRjaEZGODg5NlRCeDlYSUNXM1liMGNvNTlFYjdqZGRlWlR1Wm1pZDYzUXFqa2RRZEktRklVV3hTU19JZ2RXX2FDTlkxWWV0R1BKUFRHLWhyUkprajloRGRuYWNQdUZGR25aWGlLMktvSQ?oc=5",
       "fuente": "Diario de Ibiza",
       "fecha": "2026-12-05T20:25:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6: Palabra de seguridad - Misión al 100%",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRmZLM2pEWVdjRl9MZEFMNXpNSmREc19Ic1FoUmROWUR1U2hRS3lfVkhLbFQ3RFNLZkdjNm0zaHNWa0VNU3JMQURRUjJUVmZ0S0c0U0JyckhueUhGWkJ6RXlfUFp0aVk1dUlmMHBwY2pORXVuc0VJNEJHYjRwWG1paTlxbjhlVzlQYzZtb0o1N2VFZnB0VXRvcmg1V3FZc0JYN0hoTUxHcF9EYknSAbABQVVfeXFMUHJYcFYyc1JSVlEwRHdNN0QtcHI3NTdyb012N1ZOclplZUJfUE93QzNrY0x4ekRjMzY2YjZzdnlRZ3ZPZzBubUpYTWo0Q2x5bVYza0s1YVJINXJtNzhFeXdqcGRFYUxTZE9qMVBTcVk5a3FHdWdGbTduY045SWd6eHZZZ0tHWTJtSW50MWNFMzNPbVFDTlFmN1V6OEtCc1JjX0NNcXR0YnlDbjZWM0VoMjU?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-05T19:14:56.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -210,6 +264,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-05T14:43:24.000Z",
       "imagen": "",
       "categoria": "Trucos"
+    },
+    {
+      "titulo": "I Just Wanted to Play With GTA 6's Photo Mode. Instead, I Got Tased, Gassed, and Threw a Dead Bird",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR3oxbThiT3d2X0FZQjlLOTJpX1UtN1MtRXpGOUtFS0h5dzluOGxJNXVCSm1VZDdLM1RZMU5fTGtXd2ZYR1p2UTZBQWxSSGEzVW9TcEE2TzZ0WmFsZDFfbjhKUWh0WlBXMmNtNnpCaG9Ib0tOeUZBTTFKdXRiSDhHbEFoZXEwYzVDS0pzMVVJNFIxWE9WRVYxTDhYRDFxY0RzMThpa2FPcw?oc=5",
+      "fuente": "PCMag",
+      "fecha": "2026-12-05T14:41:07.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
     },
     {
       "titulo": "GTA 6: la música sonará en The Game Awards 2026",
@@ -631,69 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3dIc2YxWXBnSWNRa0Jya3h1N0doQWJXUU5PN09vRkotVG4tNWpTTktTS21ndDJkempuRFlMQklvWXpWTWZ6ZUFPZjZBRjhjcGtKWXYzSnJyMGVKU191S1VnNnhtN1l5NEY3QUpLYUJ0cHJXU1NoQUhHV2dVbjFRamZ1Zlozam80MzNIeEtac1RHVms5S0d3VV9OODdwVUJZQkYtZTNIMGpZb2c?oc=5",
       "fuente": "VICE",
       "fecha": "2026-12-04T22:53:37.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Descubrieron un error en GTA VI que hace ganar una fortuna en poco minutos dentro del juego",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeDJQRTRlYVQxSWxyclkzRkVBOHhzbFB6ekhIM3dsNnRTdm5GUmE3Z0x5STNXcVM3MURjZkh6X2tvYUtDU2gtMV9SUmdZV3dVS2ktODRyWDJkczE5eWgxWkwwQnNNY2JQeFZHSVkxQ0IxYzVoVUdubEc1MTY4SFBZNHlCYVpHa001amxhekVXaHpJVl9rdWlESE5Wazdld1pIQW1fc1FWSS0zYXltczNfaEhLRVd1WjQ3TXlGc25ibGR6aFdqZ08yMWYwcThyNGQ4OTF4bdIB6AFBVV95cUxQTHE2MnpIQkdFSnQ3S0VZT2tlRzdRVXRCS3o4Tm5COXV0QXF1S2FMYmpNc2Frdy1wU3doYmtCeDFHLXFRY3BkTTVENEJHandoWlBEMVJ2YXRjOUFMcFg2SzBmLXhKdGFkVEdwU3lhOVBpRmNocmRjTnJwTHp3dkFMS0JWXzI0cEs5c3o3YTJMMlN5el9YM1FrNEh6dWcxWFo4SXZpa2MzZWVTQ1JneUo5c2NsQ1pfNmUzQ3lSbmlBcUxDY2lBdEJRbG50R3R5c19iclFMTXVKck1Hci1OXy1iTU1pSkgyeU5f?oc=5",
-      "fuente": "TN",
-      "fecha": "2026-12-04T22:52:40.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Carly Rae Jepsen juega GTA 6 y reacciona a la escena con «Run Away With Me» | #Games #GTA6 #CarlyRaeJepsen",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV0FkRnItNGZVNFNlZGRuX1paSEhiVmc3UkZ0dDdpZGFySlBib0RlVC1Bald0WkJwLXdjTF9HMGdrU1ozQzdZXy1xUzR2NFlFM0VhUVpycHVrSExhNzhtdDh4dkhrZjNEdU40SDI0VmR5ZEYxNjdJRldvaXZuS1hqMmo4Qkw5VjhDV2xTRV9DUEpBdko3YnpZ?oc=5",
-      "fuente": "MultiAnime.com.mx",
-      "fecha": "2026-12-04T22:39:38.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI: Vice City Dreamin’ llevará la música de CircoLoco Records Radio fuera del videojuego",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSkhMSVR1SjhGcG4yQzBZaW9tY3VMQmFEZldJRGo5VGtEMGZZUUo2cWNIeXpYR1RUYXNMUGliU1BZQVZYRFZsTFVMX203ejduUzgtbmhCYWRDazUwdGtLNWRGbmVPT3BmRml6dGM2S3ktYS1ReEhmUFl0QTNBN1JDcTVTUnM?oc=5",
-      "fuente": "CineMedios",
-      "fecha": "2026-12-04T22:24:09.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Una copia no oficial de GTA 6 para PC circula en un paquete de 147.4 GB",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFUFpmcEcyUFI5VF9XVE9qUENCOEFja1c3Z21xRmtnMUZJTEY5TWRMYm8tX2NTRGNqQjIzN2pMZWVEbzlaWDZ1Qms1M2FYai02cldDcXRSOHhjMDRTenRkdlY2WHJMemxSdnRyVEtTTThuWmc?oc=5",
-      "fuente": "https://fomoera.com/",
-      "fecha": "2026-12-04T22:10:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Playstation 5: Sony reacondiciona consolas ante escasez por GTA 6",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTNjYkprS3ZCb1h5d1RRUzFkUnhaT053UWRERkNacUpiREZMUzJ3NUlhZkViSXFDaTJSbWNlRkFtM2xUdHA2LXFxZ3NlZGIteU5OdTBVTFZXaUxoRGRoUWxYODJDeGhWWnFGVkpVdnNVQ2xKblpEOW9MU3Vxbk1lNHJ1NDNVT1ZaaUhTdU85Q0VvTGZwZE9wbjZBSUhodHJyV1BnOdIBqgFBVV95cUxNNXJleVRIRVoyOUlzckMwWDFleUxYdk8tTE1oR2ltNXVYaUd5WFZnMEtmZzFkcjhPYUh3ODY4eFlmRGt0NERaOGUtS3kwaEF1azkydUp1bjI0b2NaOTA1c1BMZEJjQTF0VEYyNVdSTmFodVRHVHdIV1hVUkl1X2VVcWkwcjA0dDVXV25FdmVxOGYwSHlqOVh5NThVOUxEaF9LR1lsQ0ZjaU5YUQ?oc=5",
-      "fuente": "MiMorelia.com",
-      "fecha": "2026-12-04T22:01:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Epic 'GTA 6' scavenger hunt erupts after actor asks for help finding him in the game",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNEdoMExBM1AtOEtsbGozUnJubnNPX3RnQkh2Qy1WSldfa0tDWjlvVUFVTTY0WWF0UktVOXNWQTVyVnRNNFFpOEVNbkhQR2p3ZFFhSXVJX2ZRdWxPVnNzcmJ6UVZySHlwcmJZdTJhcHUxU2Q0a0t3bUg1QWRMYzdidUNKXzkwZVFY?oc=5",
-      "fuente": "Mashable",
-      "fecha": "2026-12-04T21:59:47.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI y las misiones que tenés que completar antes del capítulo 3 o se pierden para siempre",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaGVhQmE5VzZ4SjF0YU85Vy1UZDctOTV2VERzUXNneFF6OE1uTzlnY25jT0JEVmgyVWdiWXozck5pWWtyRmw4aGpPaTA0dHZybW92eGQ5a2haRmhTeERUUGFjWmlOREdlZlNVOTN6TmZ2Q1g1ZHBlMVdBUnhUcjBkaWtQZzB6dm1XTGZVVVpKZU5xVFFiWGdzUXo5VFJOZHd0ZzFHNjdNaTNNV0FQS3dmb0UyMkxHM25mNjBZRmt5SDRoZFlfc08xbUx3a0ltRE54N2RNczhwMUtKbldBSkVz?oc=5",
-      "fuente": "NewsDigitales",
-      "fecha": "2026-12-04T21:58:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
