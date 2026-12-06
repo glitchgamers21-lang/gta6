@@ -2,14 +2,77 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-06T07:28:16.416Z",
+  "actualizado": "2026-12-06T10:05:27.161Z",
   "items": [
+    {
+      "titulo": "Cómo encontrar el pueblo secreto de los gnomos en GTA 6 y conseguir uno de los tatuajes más raros del juego",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSE5FaXVoM3FDWXlDaUlfS0lVQnJsSndCaEN5UGZtc0Z2Rk03TVpPd3pyTlRCbkRFWll5TFdBMjJaZmZjaDJXazR3OVV1MGpsM29fTVY5RU5UbkdMZTIwOGZSZGZ2MWh6TGtRRWdKdEtJMnNiVWMyQktaTDZHQWduZkNFOHNGel90T01LU2c3cFBVU3ZNRXJacnFfcFlpQ09WSjhSN3ZRMmVMSWVucDFKa0xOMjBwck1yY0pJeUV5VFBDVVpoTXgtdGpLdTJ0VDN0TFJ4UFRvdFhXbUJLdEl3?oc=5",
+      "fuente": "Hobbyconsolas",
+      "fecha": "2026-12-06T10:00:00.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
+    },
+    {
+      "titulo": "Ya no hay caos gratis en GTA 6: Rockstar explica por qué tus crímenes y violencia ahora tienen consecuencias",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYTdnZkZaQ0VmRlVXTTBnNmNublVwTTZaaU1QTV80S0JKRGgxODJtRnpqendQMzlETzJoVHhPN0RKN2Y3c0lYN1ZCeGo1Rk8wY0tlQmJnWUJFTGFkS1pzajBLWTY5MmpzYXFCTjl4VC1KVkdzWXJtcTRjVVdtTUdRVHFab2lac01wTF9MTEV2VjRzZUN6RWlXWG52bTZJSllodDZIT01wTUtZbFNtV0FfcnZWeGdSRFhPNTJwMFhDaEt6VHRLeHMtTDRQd1JKTWh5Ui1QdXhCMWlRMGNVRlljdDlhc2R2Q1VGOFV0VNIB8gFBVV95cUxQQmRoVXVUWkVrcXA1bGVyVnlkRGU5N1lBNVVDRzhrc2U0ZmNYMFZMai1kNk5pajg4X3c3NTdfQXY5U2NrdDM0YnJoaUtPNHBWMm1sTnZXTWpLRWU4VFhLRGF6NTRBek9yRlFLY1ZCWE9IcGRjalRhYmc2MTdhMnNuZUJvUEhVZFNlaFY1NVlCOEFJOGRqOU04dklNNVBsWmtFM0NPei1fY0IzZWRPMWhNdks1SkRYMGc2MnBYUktOT1FGMW9WeUJnd2NfWXlCMWY2ZDZ1d050QmMzak11MU53Tl8zblhUVjZ4aUtfd21oTjQ5Zw?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-06T09:45:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Geek5D: GTA VI: mucho más que un videojuego | RNE Audio",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZzBvZGlTNDN1YmVDXzdyYmtTVklTT1l6ZHhtUFo3T0tydHVmc1VlMldPdFJVSGVYaWRrTm95ZUJzYXBqMzVVUWotcXRQMnBtaWZLRUd2cnNVcTlkV3FoVURqNmNIbTZ5TFpvR3pEMVpjTlZuVnB3NzBhQ0JvbWdKVXhncDZpZDJ0MEZTV05VT01HZUNiUVJmWA?oc=5",
+      "fuente": "RTVE.es",
+      "fecha": "2026-12-06T09:40:19.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Barbie Rewind: cuando la heroína de Mattel no tuvo miedo a GTA 6",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZVk3U3Y5OXljTEc5eWJ5cUwwa095VUQyUXhpNHY1RE1YbkZZVGUwdkRhUzU3ZjlZdTdwQWtIbWZwR1Z2RHdTOTJpUUc4UllUNWprRTl6Z3A2QklOdlpSeDZtOGV6TmlyMHIyaHRRS0hwaGZkMnZfY0NtQ3JvekJwc2NHQXd3SHRZVGl1bEpuQkpBaEl6SG1hZlBSSUFuRG91dFl6WmtqUEN0Q0ZTdDdZ0gHDAUFVX3lxTE5kVk9HVkhaakFINXdwMmRRVlp1SkU2NnRpWThCQ0ptZkctQldfa3NQT2ZsTTVXbUgzTklzWUhPWFJySmZDaXNvaW5WbFVfRHo1RVZOdTNCUjdZOXhUTUhibzU2UDNobmZzNFRlTEYxdnNwOVpkc1ZwRFk0UjU4WjJLaWR1aGtiSlg0ajBKd2xZa05kcXRfTmhzRkNmU0dpa0xSVUNZLXpPTFRGcUxsMGZ5ZjZobzNFMFNzZW0yQkJrVnpjaw?oc=5",
+      "fuente": "Diario AS",
+      "fecha": "2026-12-06T08:53:18.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Volar en GTA 6 es más difícil que nunca y Rockstar explica por qué: 'Lo hemos reescrito por completo'",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN1Y5Z2gxemJBb2kxZjQwMktWMGt4S1RZNDdDcWVUcC1HSGZLcUcxY3M0YVhKVG5BNzdMWXdKaFRvLWFjSHVNZURpYVRqbXZ1QldUQXJVUTlySkRRLTZOeEUtQlVoX0JhSWJBS3pwMGhPa3ZWWWhUOXlySm0wSnJDQzA4OExXTU9BNUNLc0M5dWgwWVdJSGs0ZXZjalNEMzc0Qi1OY3lHazllRDdPa256a1FnTWhRV1h4LTZBNWNBVWNRZWhTUy15RVRzWGtGOGV6UjBKLWxwWXg1RTBRWEFqY9IB5gFBVV95cUxQMUdTX0xGYlpOM1M0NjdGdW5hajRFdjlJZ0JaQktVWXlWZzRUay1IRWJpaEw2ZG1iTy04Q09pRVpLY2o5blJTM2ExamxpQXJlRWI4OF9KMmFabFBRRjFVUXFfRGlIc0NXMEZuV3pGSUtrQzczVjZPVEVJa2djVWpWa0ZnZmlHMWRiMHRVWEZxekFYVGU0VHBENGIyclBuRG1sUmttU3lXSVN5dktSU0RiTTBUSmZEdzJTamZiMWZ1ZGhFY0pUMDhJd1RucEhsR2RYZzFEV2E5NDJYUE9wOVhSRzd2LXktZw?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-06T08:45:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Discos Fuentes y la estrategia que llevó 'Rebelión' de Joe Arroyo a GTA VI",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOXNsOGNUYldLTHF4azNIOTVHRlhuZ0U0UFpnMTAwRy1LSlI2T3A2czhiTFhqZUEtRWJSWGZ0RFMtblJoZ3RyM25BVUYtU1pmTXhFVVBiMDZRZksxQjFfWnN3WUdZakxOeEkzMlMwdmRTRkJ2bnJtTU5mVTh0OEFQWkhOM3ZFZXdzNEZlSHNNVnA0YWJZaHlSWVhwNWFIa1JaYXE5YUdWczFVc3ZmS3FLdy1LYUYzbnNXbGJHbmxQNzlsYXFJM1l0T3BuaGRpNDRtVTkwTA?oc=5",
+      "fuente": "CAMBIO Colombia",
+      "fecha": "2026-12-06T08:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Un jugador de 'GTA VI' se niega a avanzar del capítulo 1: \"Me gusta apreciar la belleza del entorno del juego\"",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNEN0b2YtYjZqMFB6eW1qeEhyaHZjS213aWVEZktGUEtpWjIzNTQyRXNyOEl0Q3oyX0Uxa1Q1MGJTak9lbnRPaXhBcmEySmtiQXJhYXN5SGJIM1dlaTV4YU1ObXRnWm5VZkNXTDh6ejhxd2U5bUpOZ1RpTjJtdTlQclpKMVFCSXhLVHBsZzdJZFMxWG5nR0xLSzY4b3NrMU5BZExKb0V5eGVOUm1hZEE0VEZxRDJvLW9BM0xtUGJuQ0tTYUNiWFVIaHJJYXd0cEc1SWZR?oc=5",
+      "fuente": "20 Minutos",
+      "fecha": "2026-12-06T07:15:01.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "GTA 6 PC Release Confirmed in Take-Two Complaint",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUkwa181b0tOTHp1Mlg3QkJMRUpXcWR5Q3lOenFnbUlrbjFfUDlTQlRpTXZYa2Y5bV9tYUxNTWs4ZWdlT2hJNXNiN2JsT2pxVlRHYzlrUktUaUxid3ZHYllSb2RpRzIwaHhNajJlRUgtdWVQaHIxZzBfNHB2N1k2ZHQzVHozb0NqYi00ZlBsd29vbWlPRjJlUVBR?oc=5",
       "fuente": "shattered.io",
-      "fecha": "2026-12-06T06:22:28.000Z",
+      "fecha": "2026-12-06T06:49:08.000Z",
       "imagen": "",
       "categoria": "Lanzamiento"
     },
@@ -631,69 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeVdGMTNrMWpQSzVjdHRqLVdHUGlxMWd1YldWWG1VR25rcWhkOHV6ZVdDczhlRENzR2hGcXZjYWNRLS1IdFJuWG5nWXBieXBma3UzYUhRd0xEVzNmYnAxOVBkYk9kQW5NVHczTWh5S0tadmhZVUlXWG9kRkVub0dtb0d6SmlOVW5zdThlbXRnNNIBowFBVV95cUxPb0ZyNXBTSVpqUFRMXy1xUk5lX0p1VmxQaHI1ZXlCUG1XQUxSeTZKNnY2TlRaUmlNOEd2ZGdVWElJS2U0QWJzckJuMjFmUmNYajBYb2FqVFJSaUtwRGxjaDROamNtTm5wdDVzeEVzeHBBZ0RZMUUtYXlwbVVnUHZXel93YjlzWERabzJaR2QzYUcxMl9oSnZJOGYyWnJHdHhtVGU4?oc=5",
       "fuente": "EL PAÍS",
       "fecha": "2026-12-05T04:30:01.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Una pista sobre la fecha de lanzamiento de GTA 6 Online aparece en el mapa en un cartel de un edificio sin terminar",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNDZoNGlBTmpmTnhBalFqS3RqMUdzM0R2ai1YTWdZQWZJVnpoWnRPdHV2SlBSTkhMenhmaDhTdW1kUWw4bWR4RnJpUGtpaE5lZVNBZXcxVElRTVV5T2FkRXlTV2hyLXJNbjZFMGp2REkxR1hGYjNjUGtyM2dfNFowbFhPSzZYUlRUbVc1WHV1aVdXV1gzLW9kYW1LNlk0czYzNzFEVGpQZ0lZMjhESm03VmpvdXJ0eGhteGh6ZllIeXNtOTFBR0VTUTRxRGZDV3RpNW03eGNaVzF0V2d2OTNHSHUyUDNwTXdqNmlhVmhrb2ludw?oc=5",
-      "fuente": "Notebookcheck.org",
-      "fecha": "2026-12-05T03:33:10.000Z",
-      "imagen": "",
-      "categoria": "Online"
-    },
-    {
-      "titulo": "Este sitio web recopila todos los atuendos de GTA 6 para que puedas llevar a personajes icónicos al juego",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSXhfZWd4TXBST1JrenRkWFd4UEVDVVdXcy1Yb3VnR3k4dFRJWnRSMjQ0MlM3WFBIcHFYTG5WN1pTZHd2ZlFudFJGTE42T09oejZ0WTdoZUxYdmhDTE94MmhXdnlLUFRTZkMxMTBxcTdDSlE0VjduZnlwNnFfYjRBTGJfcWFXTEthamtoUWpvV3FUdE1OZFd6T0dlV2N0TERuUDVRX2ZWQzhTTVpGUkxyTG0ySHZmSlhxYkotbDU5dldoeC1aSnlkTndJZFFkeGtDWGgyYWVHbkdaYVcxbDdvbThWX2k?oc=5",
-      "fuente": "Notebookcheck.org",
-      "fecha": "2026-12-05T03:33:07.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Un proyecto no oficial de GTA 6 para PC busca solucionar los cierres inesperados en equipos con 16 GB de RAM, mientras mejora el rendimiento con la RTX 3050",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPcDJCWHdkSzVOWUxRUVJGd2piZnByLUNqcl8yOTZsSWlfdDNMTUpjT3hPY0ZqOTdGalVsS211MjZJM2RQLVZzMXpCenh0T1VYUlhlVk9ncEN1Y0kxanFtOGhlLXVBS2loX0Z2d1Q2b0JNRnJNb0V3SXJxS2Q4ZGNaU2szZVlBa0hETFJ1ODhNYk5ud0NtU3k0RnBwVEpsZDZ0T1lXOTVDWVpNczhjblZCaHdYQjdQNUJqTjdadDN0Vk81aXFnUkw5SkEzZGhocHQ4cU1wUS1lT190S0liV2psVFVRaEZOWDZjSXhEbUJfUVdqTFU0VVRka1d3ZUhqMVJpN3RzeUFxejVTRk1ycDFwZDNzM1R4RUJHblZTcnhKS283RDY2TnB3?oc=5",
-      "fuente": "Notebookcheck.org",
-      "fecha": "2026-12-05T03:32:56.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Forget the Heists: GTA 6 Is Secretly the Best Birdwatching Game Ever Made",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0NDZVZxS0V0Z2otMFR0RWlXS2toNUxNcUpReFRqUENCbUlpRHVQU1QyRE1fRDJxSE5hQlFMUDZaLTUzYlhpWmNFWXAzOG1UOWFNWjdHWDE2MW1nUEd5OG4xYmRBekVoejNsM3ZmQ1JkdGdwWWk5WmxhaFBzSGJybTBSM2FSTFFZcXV5N2lLZlhWelhKTjd5TXlSNWNlTTZURVQ1d1hxc2w?oc=5",
-      "fuente": "PCMag",
-      "fecha": "2026-12-05T03:07:17.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
-      "titulo": "GTA 6: el dinero tendría un objetivo narrativo",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbVI5anJpSk5JNjg3S2hoR0lnS3FnWHlUUkN0WkxwVk80bTVMZ3VJQ2ZfTGpDdXBpY2x5NFNqcUxRdHNzRDlwcV9sQ0NkcFRYV3M1Qlk4cFhuQnpqajlBSjNVWWNlM0FJOTdVdi1paGw4S29yOGdzSEh3X1FPWFpveXJR?oc=5",
-      "fuente": "NeoTeo",
-      "fecha": "2026-12-05T02:37:21.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Review de Grand Theft Auto VI",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BbzZNbEdzeDF1amdVdVJCWnhFZUtsWFJoWVFOX0xHNlpmbElWUGFlLVNmV0pvZU1Vcm41ZnFxSzJ0U1VET3d3Y2RSV2hwa0dySklPUXp4a0dZZ2tQZlFlQkxsYzJMa3d3T21kRUw4NHpxNHBGN0M4?oc=5",
-      "fuente": "Revista Gamer Style",
-      "fecha": "2026-12-05T02:35:09.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Vice City Dreamin’ llegará en marzo de 2027 con música de GTA VI",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONm5UWTFVNmd3ZmMwZEJZUnJhT1hxZ1ctYTZtdEJzUS1LMkExVHFhSVVReVhIN01DYlpySmFEWU5yMXRiMkxtbFN6U0dDQmI1NFhTMFlycUZoT0w4T0JpcFc4TS10UXZieW4wcEtDT2J2enFaNzkzSkpWMTdVN2dZcWxBeUdDZXRxOXdocm00a0pmWkxfOWFFYTk5VGs2WEE?oc=5",
-      "fuente": "TierraGamer",
-      "fecha": "2026-12-05T02:00:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
