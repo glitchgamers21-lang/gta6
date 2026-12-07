@@ -2,8 +2,17 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-06T21:59:39.129Z",
+  "actualizado": "2026-12-07T01:32:10.504Z",
   "items": [
+    {
+      "titulo": "Chinese gamers, state media melt down over Taiwanese flag in ‘GTA 6’",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb2pza0RjN09mNXJXWFVHd3gtdXo3TlFtNUlzY1FiZzliYmx5aElXUjBCVHB3eWowSzBpYWhMaDg5cU1vZEt2b3FGX2dYUlZhdUpZOTQ4VGN5dG9HX3U5V3JFUlA2dE1ZZUZaRHlSTl90RUF4UlFldXRGd0pCQ0l4dVV2YTdKbmlLRnNILWVCeVNKR1RzVUoyY2NHRW5waG8tdFRDVTVTazJ2YnNtY0tv?oc=5",
+      "fuente": "New York Post",
+      "fecha": "2026-12-06T23:42:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "GTA 6, un juego protagonizado por delincuentes, ha dado un respiro a la policía en una ciudad de Estados Unidos: \"Es tremendamente sospechoso\"",
       "resumen": "",
@@ -685,15 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZUlpKMUhxVkFtcURTd1lteDl3OXA0Wm1GaUV4emlCZFFDRW5GaEcxakh6Vlk2MDBZdlJ1SWdnajRDM1BlYnRqOTJxcVc4SVkyczFNQ0VOMHRWQlZsQzVxeGozb1cxZU5UbnR2anRoZXdDYnM?oc=5",
       "fuente": "Polygon.com",
       "fecha": "2026-12-05T15:53:48.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI versus Zelda: los 6 nominados a GOTY en The Game Awards 2026",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEtQVnRqSUg2bmNDazJfTk1zaExoVUlPaS00X0tySk1OOEoybFJpR3B1aXRrcjVrTE56WDdlSS02U0ttZE5JYTNEUUVHSmJuTlN6YUpXUGM4emxHa1NoRzFhdUVNSDN1ZXdIM1YxdWdaUUYxTjRnNjdyMkJEZHcxemZZaDY1S3ZsSlRiWW9pbThHek44eEk5NFRMZ2FKWFNtZjExWExxaXJ2d0p4RFdNME5B0gHTAUFVX3lxTE1MT2k0bklJNzduMHNnMTg3dkY0azZEVEc3UUIxajZBdWJQWGg1LVM2eEY0NGRqMUV3ZkZPOTJsMDBKS1JvVExxMzdKVWs0RmE0Z3RSdDhpT0lHZ1Zza0hBeGZTU25QbzE2TFNCUmJEMVJwN1daVV9kM1hYa2xHQ2Rmb3liOHNuRTJsa1NHSm1QeWJoN19GMnNiUjNkTGpBanZXZmxHLXZjV1lITjhxOVdUOFAxN0xJR0tBREctWkRqaVl3eGpKd3ZWYmxMN2hPM2JKdU0?oc=5",
-      "fuente": "La Tercera",
-      "fecha": "2026-12-05T15:37:57.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
