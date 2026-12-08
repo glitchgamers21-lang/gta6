@@ -2,16 +2,25 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-08T04:22:38.182Z",
+  "actualizado": "2026-12-08T07:36:59.823Z",
   "items": [
     {
       "titulo": "Everything We Know About GTA 6 Online: Expected Launch Date and Rumored Cost",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDV5T2JNN3d3bFpkZXFmV2xVeHpWV2VLMmVVVjR0emNPZTNoV2l4bi1jWndLazZ5Q3NKVmIzODZjY2U3VURmMXFGWFB4V2Y1OFhNWlNfUjEzTVN2c09jQlVnWEVYMWJaUWpxZm85aUdSLWtQcWw4bGdMc28xYmhfWjlUeXZwRmMzd3ZwaUhsOVJyZnRwVjB5N1VkNA?oc=5",
       "fuente": "PCMag",
-      "fecha": "2026-12-08T04:10:56.000Z",
+      "fecha": "2026-12-08T07:11:33.000Z",
       "imagen": "",
       "categoria": "Online"
+    },
+    {
+      "titulo": "El gasto británico pierde fuerza frente a la inflación pese al éxito de GTA 6",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeTM0R21GSmg0THcwdGJpcGZZblVobF8wc012VEJHSllvTjMtWUR6SHg1a3R1dTZ1Rmk1S0JPdlB4a25nRzVTRllOSDNLaVhvME9ua3Z6ZllPQ1dULU8xcGtlaGhVNFpfcl9qbldhREhBUndoOHNaVVdnT3ZVdW9NWlY3YzRxMGhpbWthUWVnblF0VGlMbVo2bkJNajI5X3BzT2FfV0tnR0dQYjA1Q1h2UFVualdmSVVY?oc=5",
+      "fuente": "DiarioBitcoin",
+      "fecha": "2026-12-08T04:21:04.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
     },
     {
       "titulo": "Rockstar dice que los momentos tranquilos y sin violencia de GTA 6 fueron los más difíciles de crear: «Son mis tipos de misiones favoritos",
@@ -48,15 +57,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-08T02:00:00.000Z",
       "imagen": "",
       "categoria": "Lanzamiento"
-    },
-    {
-      "titulo": "El gasto británico pierde fuerza frente a la inflación pese al éxito de GTA 6",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeTM0R21GSmg0THcwdGJpcGZZblVobF8wc012VEJHSllvTjMtWUR6SHg1a3R1dTZ1Rmk1S0JPdlB4a25nRzVTRllOSDNLaVhvME9ua3Z6ZllPQ1dULU8xcGtlaGhVNFpfcl9qbldhREhBUndoOHNaVVdnT3ZVdW9NWlY3YzRxMGhpbWthUWVnblF0VGlMbVo2bkJNajI5X3BzT2FfV0tnR0dQYjA1Q1h2UFVualdmSVVY?oc=5",
-      "fuente": "DiarioBitcoin",
-      "fecha": "2026-12-08T01:01:14.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
     },
     {
       "titulo": "This GTA 6 Voice Actor Recorded Over 15,000 Lines of Dialogue, and He Hasn't Even Played the Game Yet",
@@ -100,6 +100,15 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HYjR2emxBTTV4U21oY3MxU3BnNVBRMklGbVZfVVpfQTZCbHFHMzVfY1Noblgxd0ZYYmYySUktZkstZ0h5Yi1USVhMajVKVkx1cEhsemhvRUE3ZmZJbTJQWjJuUHVOMnAtU1l5RVVoc0gyZWtqZFE?oc=5",
       "fuente": "https://fomoera.com/",
       "fecha": "2026-12-07T23:49:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Blindar un universo virtual: la estrategia de marcas y derechos de autor detrás del estreno de GTA VI",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX01PRTY5R09QQndrWDhTcV9ZYmFCNUk1U3VFRTBodVB2WGotSmhjcjFuQXRObWhja20zZTVaY005cklSU2Q4ZVBWbndRemRvYlRrWXpjcERJZjlNMkxUeVhTRW5yYlQ2OHVEVnhLVGNnOEV4RTRyQlZ4a2NEcGlGaTIzT2Y3Q3I0SGVtNzFFWmV5eVNwU2Q4OXRpbnVPQzNtNHFSVU9Pc00tZ2JGYXJyUHhfUkZra1dnNi1odV9OQzhxUTRvaXhORVVJTGtMQUFTVk41SXk3RkhFT3FjLVhBbk1ycw?oc=5",
+      "fuente": "Law & Trends",
+      "fecha": "2026-12-07T23:18:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -208,6 +217,15 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb3B5OFp5cDh6RDlxVUtvNXhKVWVsTjR2T0lmMGh1Z3Excl9FdFdMLV8yY3o2RFE3Y00tMUFwVnJMWGh3MFRyLWxNekpLTTNDVHZlV21EVzQxUURYOTViS2s0RjhkbHVHeFJQRS1Kb3ZKdkk5RGNyVkZ2eWRsVXY4aQ?oc=5",
       "fuente": "JLMNoticias",
       "fecha": "2026-12-07T20:27:46.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Steph Curry jokes ‘GTA 6' helping Klay Thompson familiarize himself with Miami",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnk1Tm1odjR5N2N5YUdLZHBHOWlTMW5GamtmRFoxZHdxTXZYbG4tb2gzTEc2Q2NfMGN2R3N0cFZpblpScklUdlF4SU9JaEFvMERxV1B2WmNGczM0dUpBRG96WmRZUDk4RTEzOEZoYXYzLTNJbk5xRVppRXE3WXZjU2VzNDFvSi1KOHVYN2p3N1JvMDRjUU4zbkJTb08xWVZwY1HSAaoBQVVfeXFMTl9rcXFZUUJNMDI3RC0xcGJMUll4NmZneWEyUWJISnBjMmFLRTByX05ZR3BqVGV6NGNCa2MtODRZS1VEQXB1TFJ4aXJ4TFFSd1h5VEtvVHZHQl8wVnBTN2ptNDAzV0FWbzJleGFHQkl2eHpQS1BYblRyY0xETkZHZWpZR0RpSDlVZjNGYWVJYVFhS1hmN1ZTRi1kb094ZXFOR2kxdmdPZDl2QXc?oc=5",
+      "fuente": "NBC Sports Bay Area & California",
+      "fecha": "2026-12-07T20:15:45.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -563,6 +581,15 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "GTA 6: Todos los relojes de lujo - Localización",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdjNKSDNHSmlaY2VKbXZGZ2NKQkJNMVFTSWMxYlZmMEZ2UkJLbnluY0JpOGw3S3lsQk5SVkZLLXRSZTBPZ2hXYVdMcDY1a3k0SG9CXzZucGExVzBxeG1aRjZHNXk3Z19XOElndFlXT3Zvb1hETlBrbGlkckUyclRDZHd4cFg2ekMtZ2k0Ml92X0FvVWwxcGtqWUVzREVVWUVHM2xJUNIBqgFBVV95cUxPQWd0TkZuZHV0eG45XzJDZHpaTHVmNkoyVi1zcmV4UzBaWjdURFpsM2ZMZi1xM1ExRVo3bDN1azl4QUtWWnpYS21VLUwzdmtFQV9NVUhaNTg0dmQ3VnJwdEhQX2xmZU9abjBiVjdxczUtQjhEUG9GaFB2TXVjNnc5VUpIUEFRNjNsdzllMTZZbWRlWGlXSm92Ry10VkFla25fZXpNTkRsQldUUQ?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-07T15:15:27.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
       "titulo": "GTA 6: La vivienda en Leónida sur - Misión al 100%",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcnRnVW03WEhiamcyY0t0QjY3Y2ZTUFZWX0ZjNGVRb0hjV1RzQkVsaG0wYkhjWjI5d0YwVWlsWWpTMFZOZ2ZNek1mMXBWYm9iTi1FUWtuZEVWeEZjcndqU1lZbmJ3QjVSV3Q0OExEYWlfcVAzU2VOQWRBUU1tZUxBZnpkWUNZcVRnZ3VKZDRjWklTM2IxSDdmZXJ3UGx1X3Z2RXh6TzIxQTlkSU8yX0dOaFd2ONIBuAFBVV95cUxPaWdzb1BvYWdnSmx2YW1yNTdyQnVxaEJVWEc0dXpXSVFPa3dFZFo0WmRCRzIzYUZKemdaOUFiTHdBSjJld1dyU1RmT2hFVktLQnBwNmdZaWRGd3EtRlQ3SjU4NGVHd3B0WHF6aHM4UWt6dnByanozOWRXNnFBQUhENjAtaFJlVUtEbE90NGJ5Q0VZUlhxN2xmUkYwYl9ZTk1JOTR0dldMeDNjQllSOEctaVpTTjdCMkVK?oc=5",
@@ -667,33 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSmtvSzdmWDhEeU1wWWk5NUQxSmt3bXU1cVljck5VaWZSdm4zdlJocXVfcWkxbFBleDJnU29NZFg0YXM5R0NSOGlxTjJfSTJEcXl0WlhkVWoydk92cHpkWTQ4QlF4T2hZc200NjREX2l0RU1JQ1ZjVEdwVGpoWkhMZV9EZUtBTnlFNWpzNS13dmFITzBHRUdEV1JTQjJkRG1YMmowNzRGejJxRTBxLXVjZmxUc1I3VTZERUxzNDJIbGE5VnVaY2V1bFlwLURhYlJpWEVTeEhPWkp3TDdReGNpRTcyZDREalFY?oc=5",
       "fuente": "La Razón",
       "fecha": "2026-12-07T13:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Trucos de GTA 6 en PS5 y Xbox Series X/S para desbloquear armas, dinero, vehículos y más",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcTNUX3ViUTZTcFVYV2taVEdtQWVXSVQzZFdzbXlVU25UQ3hFdzlIamt5MEdBSVRXNElFdENWb3VkOGpjbGxYdmlIcU5DZ19OQ3oydzFQekxCcm1yejd1by1jbm1VQ2dBZEp1VXJOWHJEb3NLLVJjblJFWmV6dzR0REJxRFFTOXJjY2s2Q1JXbjFQQ21Bci1Zd0FkZFFpSlhwa0YtSUE0N0VwVktfMER0M3B0VTJjOHUtVjhndDNLaFgtMXBnekHSAeABQVVfeXFMT212S1UyRURRWEVFWlVoQXRhb1JJcXBBejYtZi1TWXBQVFVkUUZpT0RZN28wc3IwMzRpTVMxT2ZTSDVTMEtJX1RnT3kwZXRsVEx3OTVpTF9Bb19EbjlwNW1rUEtsUDBHSlVhMlp5ZW1BTzJQWVhvMmVNZ3ZZTjJ2WW5EVFU3N1ZmNGxPVVh2dlg2R2Q5UGFSbTlCeXR0VzNNdEhzVGlLMHdTMUJtRng4M3BXYm5hZkRoM3p2YldDRVYwNXJpWjNGY25jUVNxQ09Lc3NvNjJjaVNKLWNpSTJ4TlE?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-07T12:56:00.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
-      "titulo": "GTA VI Exposes the Limit of China’s Censorial Tantrums",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd28yR3hxRnJXcHlZNFdDT2pYbUtRV3Bkbmk0Nm1rRC1taU96NXU0ODZ2U3BXT01xUk44WXd5bGFvNzVSNHoyOU4yM19VSmhiSkhVaGh4YVpPM21MZlpwaG1Fb3k1dnpnTFBRd2ozaFFWcjVONVVwWkpfbDBOc1paVW9ELTNIWEdHNHFvZmNBWHo?oc=5",
-      "fuente": "Newsweek",
-      "fecha": "2026-12-07T12:52:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "LARP Enhanced es el mejor Port de GTA 6 para PC hasta ahora y funciona incluso en Handhelds – Descarga, Comparativa y Videos de Gameplay",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56cnFfUTRZb2EyUEk3OVpIX3ROeGNQeGZ4czZRNVlDeDNUbngxcUNpZTdkWExRb3o3djQ1MnA4X3JDZWhCdi1RUVprbkc1V25RSWk0dEJMWVFQV3pYczdtSEpIQXVVN0xlYjFucm5XeUdlb21CTDJtbF9PSkdOUQ?oc=5",
-      "fuente": "PC Master Race Latinoamérica",
-      "fecha": "2026-12-07T12:38:39.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
