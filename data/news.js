@@ -2,8 +2,80 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-11T19:41:42.018Z",
+  "actualizado": "2026-12-11T22:19:25.074Z",
   "items": [
+    {
+      "titulo": "The Weeknd lleva la estética de GTA VI a The Game Awards 2026",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRRkhOemFMOFRSbl9xLWZqbE9zTy0zR3Q1cllmcGhKVnhVdXBlQTZXY1ZqUnR6VVJZQUZDUVBPNWhva0JHdkc2X2pMY090MWNDWmEyX3lEcDBUbjZKLXp1YlFlZ3Blb1BEMTk1a0dfeFUxX00?oc=5",
+      "fuente": "Mercado Negro",
+      "fecha": "2026-12-11T21:20:38.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Gana GTA VI premio al videojuego del año",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV1ZzSkkza3JLeEhUUDZ4R2lVbTVMMGFRZkFpa3duRVI4WDdzcFJDYmZQNDVTZWtuZGdSU2tRazRRaWxqbk1tdGx2VXotOEJNOE9zSFhWLWp2MzNDMVJ2M2ZxX2JlN0ZiOVgxVW0yblBadlpBQmRUQ3NfQ2hwTDZJYzRiVU9nSDNF?oc=5",
+      "fuente": "El Norte",
+      "fecha": "2026-12-11T21:13:41.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "El motor gráfico de GTA VI fue creado desde cero por Rockstar: ha sido perfeccionado durante 20 años y cambio la forma de hacer mundos abiertos",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc01wVFJBYmthUUlHSHRsZlhONXdsTlFybGZmaUh5bXF5U2JzNWVoLXhRN05sd19uUUhKVkM0YmFTSHh4VDl0M1Z6eUVtRWhrb1drMndtWDFQRk5iQXpIc1paSzdJb2diMzBveWRVNFItdXNJYjVsOFRUMjFIVVNzc0JlUHFObmlPSXl2WFptY21PT0I0d1BqM2pKaXpLMVlFMVh3eVFFRGNWM0E4VkVMeThGY3dsM0hJNGpEX1VNX1RBRVFiQXFPYWFKeFJqbXJOZHk4VS1zVHg1SE9pc3ZoMzBRWjFzNHVPNTVZOdIB8gFBVV95cUxPQzNZWHRBMVlycnRIbko0aUJ0RkVxZ0pFTUJrOHhtajEwaHl6Y01OTGZ2Y1VVa3JiTTQ5c0lXNm5kcENtQXhYV2g4Vjd5QVlRZEUwR2ZCYUtkb29jcE1tNU5CM2tIS1V5bVFhclFFUS1CZEVIZlV3TmdKbWM0Mm0wdi1TZkZxNWM2ZVQyOUFzRnM1ZEstMU4tdjhMd3dOX180QjYtbEQ5ZHpYM2RPTVhWWElYZ3ZoRTJIZUpRWFVVSEFMOXJtbnNBb2o0ODRMb2ZFTnhiQmdQei1DU2twZmFMRGhXWnBYNmZPdmNZVlRDakdsZw?oc=5",
+      "fuente": "3DJuegos México",
+      "fecha": "2026-12-11T20:41:22.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Ni Zelda pudo con GTA VI: arrasa en The Game Awards y ya es el juego más premiado de la historia",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUGlHb3JSakJJTnk1a2ZCZzZRY2lock13TmZNazBibGtET1hvb05OZHF4UGpOZy1YUWR0bm45Z3FSTFpmdnRqS0ZkUU8ydEtJajVJSG9zLWVuajhsVjcyaGphTTVmakRRdDRKVk5pRmlDSW9zZVZsWjVJaUtlb1FLY0x5YmU1QmJ2blN3QkdhQnZwMERfNnV1alU1Z2FIb0Vxd04yeEpyWEw5V0ZkX2t3N1g3SWZ1eFRtQ0JablNLYm9RZWJOeHRrblY4aHFCODg?oc=5",
+      "fuente": "Grupo Marmor",
+      "fecha": "2026-12-11T20:19:52.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "‘GTA VI’ domina The Game Awards 2026 con ocho premios, incluido el GOTY",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNlJuaFdGbUpfdk1sSWQyaVJIbGVld2NrQkRla1FuMzVfS0UyeHhyeXl6TG5OYUdMY2pHekpCYl9NeWpnMGp5Nmp1bk40MXA3NFJQT1drWk1IVm9iTXFUZGh0c29SbGZoek5Lc19xc0dCdml2MS1LcTJVWEJXc1VxUjNjc1djUHdWa3RSMEpjMTFNaUpKRkVjQmVkUmVZT1FJT3pGRzVJdThDNjA?oc=5",
+      "fuente": "Potosinoticias.com",
+      "fecha": "2026-12-11T20:01:28.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI arrasa en The Game Awards 2026 y gana el premio a Juego del Año",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbHA0c0hBYlgxNkZRSlJ5Unp3bUJaY3Vxam9JMmtldV9KU3Q2a2FROXVSX3hpQUl3TzRDUlEwd0VGNnJua051TzVnNW54OG5TdzU1Z1hYQVc3SmprRF9BdDBFQjgzTHVsSlJocVg3UzFUZDVoSC1qQmZiNzJ6bHdvUjl5alR1V0g0N2NlYWE0RmJaYWN1c3ltYVV6eEM4WFZhT3fSAacBQVVfeXFMT2diMm1kS1h2NUdKQ05BYVlpRnl2VWVoUTRCa3BuTzB1QTlwdnpoZmxNLVJrOGEwNUxyZ01WNGlIazVQR01vNjg2S2tGclZqTmZDaHJ4bWRyLWNSbFRtdFFkaWhfM3FwNlltbE0tNks3c0hZN0c5a0pRcUpZczdmRzlXWHl2aGc2dFNNVk1WNVNXM3dmX2dKWTV5U01wYmJwelJjWXRDa0E?oc=5",
+      "fuente": "Diario de Morelos",
+      "fecha": "2026-12-11T19:54:38.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI arrasa en The Game Awards; estos son todos los ganadores",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjVhd3l0SlJ4N2JOS1QtUk94MXdadkNONndqWnVGYVd6b0dhNlpON2JyUFlwTFRUTDNDVkZSclhlbUdqRV9udnJWakdpYi1ZTnBvcF9xdF9VV2pQRnpfODh6cFMwQXoyejVFZ1BSWk8yZjFIc3JWdG5sRi1LMWdRbnhoVDZvVEdhek5zYVNn?oc=5",
+      "fuente": "Xpectro",
+      "fecha": "2026-12-11T19:49:13.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI gana el GOTY y se lleva ocho premios en The Game Awards 2026",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXVYN3dtV1lUUkVQeDdDOFBleF80RTdxLTQ0WDB3b2lJMi1PcVFCdlZ6cDUtMTladGhLaDlXUXFaaXc2SnRTS1ViNXhRMmZvMTN1VTZraTdCRlpaUXVjVjhwNjMweVdjZl90bXkzZEhkZm05TV9jZGhEdXRia2pWTWotc21WOHk4b01MRFR3?oc=5",
+      "fuente": "CriptoTendencia",
+      "fecha": "2026-12-11T19:44:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "GTA VI conquista The Game Awards 2026 con ocho premios",
       "resumen": "",
@@ -23,11 +95,38 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "Grand Theft Auto VI cumple la profecía y domina The Game Awards 2026: todos los premios, sorpresas y anuncios de la gran noche del gaming",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObWNjLUZUY3B6SHFSZi1vdTQzQnMzVXVfZ1NBQUFIZ3NlNTdGOW9KenV1dmd1OFhua1VrUlFSbU51c2tlNk0wN2FNWVZVcm41WGNuamQ0eVdpQ2VRUUdPc0ZnSThzbV9EdjBJVktWOGh4OGtHdTlMaXZXRHdqenNwUWFLcVcyTVVYbzJ6SF82ako5d2tBSU1BMy1ITjk1eUJnQzB1blhGUVNQVl9WVDhLbEgyZWlxT0FJOFAzeWhIQU5nNUNRMzJJYXJNOURkNmlQNWFKUHkyeXBQT0MwaGIwRktKRmp4Rk5XZ3lWU01PaHdObFhwdFZJZGJMVUs3R00?oc=5",
+      "fuente": "Roastbrief",
+      "fecha": "2026-12-11T19:05:15.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
       "titulo": "Metascore de GTA VI baja a 98 y Ocarina of Time queda primero",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BTlF0SWVCa1VKZ0VVemtCR0hvVmdBN202LTZwNmV3d1M0bzFBSk1mQW9MRVpHdDFOVWNQUXZfM2hBWS1pMm9QVEpiblY0bUdtUW9mb3A2NF9rN0Fhb1FPOTdjc05fTktjQUFNZtIBckFVX3lxTE9jcF9mXzVxaEN4R00wOHNnTjNraURPQVlZc28zZUhWZUhTWWpWQUxOQ2ZxRm5YdlJ0QThmLXU0ZFhoY18yMTRQTUNRS21YNXNyOUtYNUE1bWNZcS1HUGpHM1RYaHd0dDFpSGxIanBESjdoZw?oc=5",
       "fuente": "HD Tecnología",
       "fecha": "2026-12-11T19:00:09.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "I tried playing GTA 6 on the Xbox cloud gaming app on a Samsung TV — here’s how it went",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXN6NWhzTnVFbklGSXd6dXNtOFdxNFRaNlAzZUNaZWF3RnQxd0dKXzJjalE2VzBFTVNnOW11c2p0MlllWjZ6amdJbmVoNDBnZXlpdDFqaWdCY04tYUVpYmx2NldKR0ZtZ2hUZWc5NEEyLVEzMHhuSGtaa1I4VmpJMm84dVFFLWZBS0hwSEtRM0lfZ0ttMDFYVnVYd0I0ZU9GdUFRNlpydm5kNWNYZWFibzdrQS0yS0thTFNPZzRwcw?oc=5",
+      "fuente": "TechRadar",
+      "fecha": "2026-12-11T19:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "¡El juego del año! GTA VI arrasa en los Game Awards",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMWsxRGVEQ0hrNGxxWGEwbnZJbzR2NW5nd240NFFZWWwxbWIzSDdCb3hDWnJZSkRXOFpaUXM1TExVLWtBWGdTVXM3MDloYlNUZko0MFZFTjlQd2ZmOUZkblVhREs0ZjVfUVhVb1FqTVF2bTdUNkdPWk1zSXVQSDdoU3EyRzdodmpIYnU0YjlrTE1OQ2VHXy1yZFktQQ?oc=5",
+      "fuente": "La Nación",
+      "fecha": "2026-12-11T18:54:35.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -46,6 +145,15 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWo2cjBaOFZuOXBKTDdZdFItSTd2WklyZjZhUzBUOWo2SDk0bFlFQ1ZFbUpSY3p0Rl9mb2FpWVVFRC1vUW0ya0pVTzhMLU43N3ozNWhtSmwwcGxpSUxhd0UxbUkxYW5CZl84YTBIWm5GLU1iclJaS0UwNW5mNWl4ejlwNVFMTUVqREVv?oc=5",
       "fuente": "Quintana Roo Hoy",
       "fecha": "2026-12-11T18:48:27.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 gana el Juego del Año 2026 y obtiene ocho premios en The Game Awards",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBxcDVBZnNVYTNKUUY2WFEzTmMtUUNDSWZ6SXFSNlNyN3dmY1lrS3gtc01RSmYzNnVCWG9N?oc=5",
+      "fuente": "Howl.Link",
+      "fecha": "2026-12-11T18:34:52.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -113,6 +221,15 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "Market Jitters Ahead of GTA VI Release Pressured Take-Two Interactive Software (TTWO) in Q3",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDJ3d0JQZ0VUcEVqUnp2U3lINXRpSk4tXzh2cFZnZkpQWHh0UlIwSWlTNW1qcHFuNXMzLU0tTlg4Tnd2RXhzaHJvWVhPdlpSempPUmxIbkF3U0hJVDNaUGYzb3RncEZ6NFA5QVlNNmRxTURrVnpBUFNIYk5jQ2dlaHM0NDdSeVJWUndtXzhBSWlPSmNLNVVj?oc=5",
+      "fuente": "Yahoo Finance",
+      "fecha": "2026-12-11T17:53:31.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
+    {
       "titulo": "¿Cuantos GOTY ha ganado el GTA 6 tras la premiación de The Game Awards 2026?",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTWJvVlo4Y2V3RlZ4TDZCdlR5WVBUeEZXc1BTbzg5MzdiSFltQXVydDZpUVY2MWV2SUYybVdIUjU3Y1B2T1dMS2c0dW8xLXM5Uko3c21mQng1N0NUSXVaQlNXWjZtcEY5Rm53aktSZVpQSWFLTkIzdkJMekc1QkdQWnF6YWk1dExhTm54SGdrM1M0MGlOcHhoeDJIVHZKMlpRQ0wzdE1NUXZSZXN5anEwQjQtc241azc4QVB6WWVGR29xZGViWWY2aTFwNkM2OE5NVTAyUWVRTElpalR3MEJnOEREcGZQb2R0X2JIdmxwMkN3U3I4N2x3cEN6bmhhcVRtd0QzUWJCSDZKZGlGVkpj?oc=5",
@@ -165,6 +282,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-11T17:30:00.000Z",
       "imagen": "",
       "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "GTA 6 wins Game of the Year, breaks record with 10 trophies at The Game Awards",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNnB4TVVSVzJTb3dYWWZiR2g2eExDejBtYTFwaTJDeWh0VEdXOUdKbUhsWFVyaDRyTTVBQ3Nfa0RVNXdsNC1VbUJPZGtoNHBZREJmWkxTOV8xVTRNcjc5Zk9qZ3hhbkZmd1FfSGNUaEN0dEdfOElTRDdLcFFWSXhqb0VGN3d3d1gwYVVud25jRzZ3QzhsanhqZ0VUdExMM1ZIamJ4U0tTNFRhQ3l4NUpv?oc=5",
+      "fuente": "The American Bazaar",
+      "fecha": "2026-12-11T17:26:31.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
     },
     {
       "titulo": "GTA VI arrasa en The Game Awards 2026 y solo un clásico de Zelda le ganó un premio",
@@ -311,6 +437,15 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "Actriz de Lucía en GTA VI gana Mejor Interpretación en The Game Awards 2026",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeHAzOXlXYWZLYW9vbWhobnpzcmdVTE1IU1lsSUVMR0tWTjg2X2lJbGpHaXNVdXp5bHM3ZmRKUk9oR0hRMk42UmYwTy00bENMREZtYnMxbFg0ZU04OFE5TTVQSk16cXpyeFc0YldMWUtMbWw5algyVXhBTlNqbmJ3N1NtUlc0dDV5NERBZDJWcDBCMGJiU3gxUWVWTWRSQjgydXFCQWpfYzFtUGxxeTN0b01QQWgxNUROdk5aWG1BTWJuMW5hNXdNMjV0aGJOZTB6bWfSAdcBQVVfeXFMTzJKMnVSVkQ3TF92dnZZdmNPUmQ5VW8ybThOeUpremZzMUdWQmo0Qjd3QXk5YjBkc29kRnZrcUpDZlRobkZJcmZXU3dlNVppTi10X2JJM1UzbkdRMDJPbUxadEJFVnFSUldTTTBqODkwcld2MzU4QUVNc1RvRGt2N0Q3Sm8tUFBtNDZoNmFQWVo3Q0JwWlhkYk9hWlhjZWlZVDMwaEE3a3c1RzhFM2trTk5OTFhJYkhtQzZMRk5Ic2dXT1NJRzFRNHg4WER1SWY0QTVCVm5CRk0?oc=5",
+      "fuente": "El Informador",
+      "fecha": "2026-12-11T16:19:12.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
       "titulo": "GTA 6 ya no es el mejor juego de la historia, pese a ganar el GOTY y vencer a Zelda: Ocarina of Time en The Game Awards 2026",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONFRnYjlELWtXWkhzVDBMMlZJSWZ1cUZlLWdyUTdydXh1SnBoYmFhdjBkQmkwcU95OGlyT3lBQjhyQlJfN2IteHNhc1EyRkx6S2pPdGlwcjZ0N015NVJiSWNvX2F0aGY2M0pYdUswTUpSSXZRSVpsYXZPcTdyeHctWnpyZW0yajdoeTZsRzZreExmZFg3MFlvdEpuUlozSzM5QlVmMXVwdC05UWsyNDgtMDVPM0pUUTc5eTlGbE9XUVZOWE4yTXNMWTljX09aX2VuZlpNVk5paDEzTkNGc2ZESkJUS2w5M2gyOUFjZw?oc=5",
@@ -392,22 +527,13 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
-      "titulo": "GTA 6 captures Game of the Year less than a month after record-breaking launch - FOX 4 News Dallas-Fort Worth",
+      "titulo": "GTA 6 captures Game of the Year less than a month after record-breaking launch",
       "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLU5xUHUzQXJvTGNVUmlCdlRHc1JLUXdRckZ4OHhRNzRLSVpnYjhjbGs2ZnRoT3dzYmEzVFRZR2xzbE84dDI1ZUo5VVZmWG9DaldDbnRSeWN0TVRHM1hwNjhwdUd6RGRlN1ltRFRGNXUydEN2VnZIbUhucWxoU2laanFMd3huWkl0OWVHSGdTaXRMamJkeUhRZ0ZCcU1LOHk00gGmAUFVX3lxTE5HSUhvU1pGNWFqT0x3bXZWNEJMVk1WdnpWMVpkRGxZY2hXSy1RWFlDMktmdy1VTW53bXU1N3BhN09nSEJoOTEtQkZEV2RrdUxmdVFBVWtUU1dELTY5YzJ2Z0kwNlZkQ05TTTVSbUd1VjA1dTRreG4tOXR6R0hsT29HRTNtdUVJaGFpZzF5WVE5NDRrQlA1ckhCNGlxUzdqWklBUDk1cHc?oc=5",
-      "fuente": "FOX 4 News Dallas-Fort Worth",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmdhNnBtZVlHeTZ0LWUyblpyR3drd0MtWFFFYkxzeVVMRlFNN2ZJc01JQVJ2MU9jd19aUDA4bzM2SEhQaGYtRXduWlgtWkhZYkRwVW9VTDlWdHJPT1JuWGlHZWJGQnN1N1BpeU5FQU5sWGc1WE5wMGw0cFFtUjRtQzBQZ0hxYXg1WE1vTlpwbUJmQnVUQXAwdlNuUnZ0YUU3VGk40gGoAUFVX3lxTE80VjFfbWN1NjktYy02cXJUQloyOURaY2xRVWFtSFlVVEFKYlY4RjBiSi03NjVpbmtIU2UxUHFHNHNPOWxBX2lUSHJzQ1FuX3lVekZyeGc2V2JoeVZTcEdmU0c4OWJNLThsdk9wNGZRVU5sVmI0X3FzX1hGZkFpZ2JINm56VUtNNWVCemV5X3pXX2lKa3NDcjh0NE9BUnhzalp6Z0RleWNwVw?oc=5",
+      "fuente": "LiveNOW from FOX",
       "fecha": "2026-12-11T15:28:52.000Z",
       "imagen": "",
       "categoria": "Lanzamiento"
-    },
-    {
-      "titulo": "GTA VI gana el GOTY y se lleva ocho premios en The Game Awards 2026",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcnR0cFFubTVZMzRwNU9IcWZKbkZTN1BqUlNIQXEwalFueS04MTV5djJpMkc1aGlOa3BaSkNMdjZYdjZJZ3hXM0M3X09lV1hPYVRLdF9LRDZBVDNva20yVG00MmZTVko0TGhnTTIySXQ4U0hjNXFyd3dpMHlzdlFGaQ?oc=5",
-      "fuente": "Canarias en Pleno",
-      "fecha": "2026-12-11T15:22:22.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
     },
     {
       "titulo": "GTA 6 arrasa en los Game Awards",
@@ -446,6 +572,15 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "GTA 6: Todas las misiones de Dodos Rising",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPclU5dHhPdmhHb2ZObG5wUmtuMEdNaVJlZTRFTTR2dXMtX1ZEM2JUOEtyYXZnVDQxbzJDOFFLLVRMcG9zUE9OVk5zVXl3clBuQ0JjRlhaUWM2eVJ6NGhNNjFGa2xybzFOOENUdGJQV1ptVjMtUHdlcEZTal8yYUNfVEZvMTJXYTFvV1A0RmxFWFlGVzg2R2NOZzZBbG54R1JWX1dxTGVUUXg4RXdzZDNPT9IBtgFBVV95cUxOUFNRLThZZGFfb3Z5NndXWWJOblFRbnExMW11YTZXelpvNUhUc0MzMHJoN3Y5YWk3WlhFaFpsUzR5dFZqR3hCU0o2X1JWRkJUanF3ek84ekFJN3NhUnBxeTBLV2N6dE9SaHF5UEJ0MDZWQ19rUXRYV1RRUWpvNGRNSjMyTmlkamNDVXl3eVlBX3I1S2hDY3BpdXZnc0hMYkFFWlRtNWpOeG13Sjd2SjhIbW1EbmcyZw?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-11T15:02:26.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
       "titulo": "GTA VI ya parodiaba el iPhone, pero esto lo eleva al siguiente nivel: iOS corriendo en el móvil de Jason y Lucia",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcmc3amJhZXZndVd2MWRCTjBjSGw3Q0Y5akwzTUNsUF9fNmJMX29BODZzUzZJN0pCZDJFYU1yRDNHdWlEbDdDekNpMHZObHFoQXRPdV9qaFhRcl9JVFVnMGxRQTJPR1A3Y0N5c0hWTlNZZmpIb2xTM3RWYWh4TGQ3LXNQcWlYNHQwaUhaUHRpSlFDUmxsVlVieTRYbXUxZmxUWm5rZUNrMWxMV0NSbEtCMzd0SDhlb0JDd3VlRTljRWRTN0E?oc=5",
@@ -478,6 +613,24 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZVlLV3Z4b1Z5a1ZsMkNUVzlIUEFZWHVDX3dQQkRrNWlEQ1lRX0ROR0lxLTB2dHRsai1DRmVHNjgzLXFwS1RxYXB0cVZVeS12NmhGUVFDX3BBcjhQQ0I4c3d3OE5NZnJ4QlFtRDd6bWFkXzYwS3lvSlY3dEc3Q0xtcE1MaVp4dDdrc1VoVXFrY1lWN3k2czhUNTdfdEN2Z2g4MlBTRGZTWXA2cHNZdXg4?oc=5",
       "fuente": "VICE",
       "fecha": "2026-12-11T14:44:04.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Best Buy Discounts Samsung's 65-Inch GTA 6-Ready S84H OLED To $899.99",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQi15WDRRcERwd3o5Y0RrUjR1VlgzS2Jpdk1IeUxCb0JmMDl1T3M2dUdnSDNPVFpLNmppZ0VZTTRqTlU5RW9INjk4OHVqcXF2clFYT3EyWnlmYmFEbGNMR21BVU9xakF3QlNQZjNHN2lKa3k1WmF4LUJkdEYxeXY3N292QVRnaTl6ZHZaUXYyNVhfaWM?oc=5",
+      "fuente": "HotHardware",
+      "fecha": "2026-12-11T14:43:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Yacht Rock Legend Teams With The Weeknd for Performance of GTA 6 Opening Song",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdHBsNk43NWxTZGtjNFQzdnVTUFB4VnU2aTdzWktDQ3BkaDNoR2NiMGtuRkFTeTdXcHFWaDVQV0dScTZSWEtFSld1c3ZjbFJEYS00dTVPQUFpc2ZoODQyUWZrUTZ4ZzRqQ3RRMndOdXJqRW9oZUY5eGppUGU4dlZ6a0RsbXpQME1ERzJaOF82RDk3cEltamF6SjEtby1SSkRTVzBNcGhSenJvXzAwWXVB?oc=5",
+      "fuente": "VICE",
+      "fecha": "2026-12-11T14:42:50.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -543,159 +696,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-11T14:03:27.000Z",
       "imagen": "",
       "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 arrasa en los Game Awards 2026 y se lleva el premio del “Juego del Año”",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZGZKYm1nQ0NjUjItRGxSVnZ2MUxKLTF6RmFpRjVobUZYUEp4djZNMFFHUy1lemJnVVFlZ0ctWDV3Y0htRXFTMHk4dFpRd3h0VEd3WVpuS1JQRlNpazI4Z3JPSUVXcFc4RGlLYUJGXzNQbXdoQlZvZktVQlZaTXBRbHEwUnVST0xoTUhsNFdkWUlTYXVNOEtnYTltczluWk4wYjFxZnJySGk2UkZiNU56NktXZ3RaUXlhNW9GbUVyOHJMRC1Xdmc?oc=5",
-      "fuente": "La Nación",
-      "fecha": "2026-12-11T13:58:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI arrasó en The Game Awards: Juego del Año y ocho premios para Rockstar",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQa0xVQUJ5cHVBVjFtZmtpQldjSGNPbWFRdlh3ZXBPZzVfZDBiWnp2dW5wc2JUUWdpN1JYQk5ENE95aXdzbllITmc2MWIxd3dzMDdfUHBZR1ZhQmJfX2syYzJIbmRWMmFrZXcwNjlNcWFtcmFRaW5saFZaUS0xNEVPcUZMajYtQjF3NGl3Wi04NTBydXBHeWR5cldPZWpfSGFGZko4VDUwZENZc1lORUpkazBLeEtmNnJxUndiTXJTTXV5bjRwdGNMeHVDWk9xN1V6dFBRdGNON3lyb3VMVzU1TEFVOEhxbmRGZEl3aU5YckV6UGVVMUpFTnhlRHpBeVU?oc=5",
-      "fuente": "renegado",
-      "fecha": "2026-12-11T13:51:19.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI es el videojuego del año y arrasa en los Game Awards",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSENuUjR4UGY5ZzdxdFdBQ1RDVU14ZGphaFRUNkRCUzBfcVJIQVd1N1hHcGNHUUd5djMtclFJbUVPSE9jZlFlQ2YzeVRYWVhvdGhqUUwyMGtoLVJ6OXJqS3gxQXVwd2JGTVV2Z0dTb2RMZmtXZTN6anpENW5LRjFIZjlQaERyeWQzYmtZMS1aaEJVUkRwVGcyZURiWQ?oc=5",
-      "fuente": "El Nacional",
-      "fecha": "2026-12-11T13:42:17.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "‘GTA VI’ es el mejor videojuego del año: Hace historia en los Game Awards con ocho premios",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdnUxSXVJVDlEVExFOW1yTm1TN0JEcThfT2FLem1jWFdRaHFOemd4Wk4yUkFhQXg3eFZhY2tKRkJtaHNhQnFwOU82ZW00RE5xenluNTBYaWl1a0h5TnlpdnJ3Q3B6bVdHLTJMQXltTEhVSE5ZY1NYdGkyLXg3VGZ4UE50RWs0R2hOYVRPd2xJdnVNSzR2b1BuWFhIUGlfbkRFZW9QWTBSbDdEQllMRS0weWZkYmYwc0plNktnYzNmd004NlBmbkNlRWVnNHJDWXFkNXg0aENPSzY3cmJU0gHwAUFVX3lxTFBNTXlZS1ZiTFVoVFRDdUZ1UjlCZlNSVkRtRFUxNWR2X3l4V010aG1nUFZSWlhvamtfRVFHU3Y0bGtUMk5aTkMzRDVGM1h3Mi1FQVVDNzdiMHVuVy1IdEoyVFlzNjU4VXZWTXRBc2ZsTW40a3IwQ1ZydmdmbWpaeEgzS1dqamRHUE5OZ01iZUlvSG5ZY1R6aEIycG1hdXZrWjl6Zmd6eWhxa0NoOUZCNEVOSTE2YXd6ejZrVEQ0dWZHZUFLWDdQa2V6TWlwcEpEUnRXQXJwd0w5RVdCYUxpZU9HYXpxSmFpMU1YcE9Qd0lsZw?oc=5",
-      "fuente": "El Universo",
-      "fecha": "2026-12-11T13:42:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Estos son todos los ganadores de The Game Awards 2026 y GTA VI se llevó el Juego del Año",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5ZVFHVGlYMnVJTmdMX3M2S21XTXBRa3B3d2Y5UUZ6NnNOYXRNbElrekZzaFE1dDVHMHNEMV9GLTVKMmh6MGNjdnNTQzZ6dFltUnd6QVNtMG1Lb0xuTFhhTEdTVWk1MV9hRjlyc3g1ZTRBUdIBd0FVX3lxTFBGWkM5VWllU0NpeFhMUXhTTWllYVNhaklSVFFYa29qeksxMi1uZVlIaExKSTJRaWZxVWI0aU5YSElxdXduYktkajJGNURWYlNlbkRRdTU2cU4zSW4tQ2RIcXpSbUFnektBaHlfWDhzQkN3TWs3OWs0?oc=5",
-      "fuente": "HD Tecnología",
-      "fecha": "2026-12-11T13:40:45.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 gana Juego del Año y rompe récord en The Game Awards",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmgxMi1nQ2lFRHZHQWhoOHRpLXpTZG9hbU9zLVRza2dreGpRZHJRS3pRSGxBN0dFaGtwcDRKSWRrNUxpekUtaXFBMWNRYS1DQzNpakJQQ3FqMlN4N2FCRGp4ZXg3MndmUW1HaWJFSzdBclNwQlUyamoyZ0gyUGJ0bHRwZDZUUXFrR3hoWndZVGxaaTh1UXpmenRFRHRaeDk4R3dOS2xfQ05hMmxDbFE?oc=5",
-      "fuente": "El Horizonte",
-      "fecha": "2026-12-11T13:39:42.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "No, ‘GTA 6’ Breaking ‘Expedition 33’ Game Awards Record Doesn’t Count",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNENzTUJxN1VPUHBPelFyYzRYdFR1Y25aY3dCWVFjaFliSnFlZjkyZ05ndnlraWVkM2UwUG5iTFdldmU0RWo3bmFFMXNpbmg4NDYyX0FNWmxqQ3lNZlJfNUlRNHF4bmhGTmV0VkduRVd0Qk5pXzFXWHJ2ZklvMVJuamJnRm5VaVk4ZVJmcnBLZkJfTll5RXZVZzk3OG5OZVVGU0xCb0F3RGtENVBvWjlVQzIteEtadw?oc=5",
-      "fuente": "Forbes",
-      "fecha": "2026-12-11T13:35:06.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: Todas las misiones secundarias del Capítulo 3",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPckctUkJRWkc3b1l6emNHUWEwQXBibTRDWVdITFlnOXVOMGltc0tkRDFiUkttQ3R6STgySlpldUJKMnlyOTdfZ0c1LTRJNEtRUVp2WnQ2YXc3cDNiQk9rSmRQLTM3WVZ6SV9QYmhmczNSaXJ4cjFubTVCTkNHRVVoeUxnOUdtUldTU2xNS0NDUmZ0blBWek92WlR5RWNnWXZnN0ZlMnVMZmVsV0x3VDRzaV9DWVJlTEtkVmF2M29MSdIBxAFBVV95cUxOOG5WUURRYnNhWXVLenpCcHlVNTgzUmhBVzBXc1dDeDJWb2JJbjMtLVd4N01PcGVLSWJCMURwZUNWMFp4R2dzY3Y3RmZmQ19wSDRvOTQxUWhYT3RwZDB4Zlcxdm1NMk1UMG5iV3g1Y2hVdjJveFVBcGhJMFducTh6bXVrN0I4V1NoWVpTM1pJZnlieFhrY3I3WWdtT2tEVXJhMS05ZEhicmp5cVE4S1BYN2pKZkFLVk9DWG5JeU1BSm1zeUcz?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-11T13:30:17.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI fue elegido el mejor videojuego de 2026: ganó ocho premios y quedó a uno del récord histórico",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOEhYQUpuMm5NMkVCWTJCSlpnSHAwRV9SdWNNTXF3VDNtUUc0ZVpBaTQzYkh0dXBsS01ZTXNGSGc4elNUeDltcWtBb3VrTEdwbEhJY09LYXJCWTRDbnp2dXJOU0dKa2R4MUJseWdkQkowdmtyUnlGakZ2N1hhUTZRNzJqOV9ucnpBRXRmNU54SFRZbzQyOVdsTnpBZ2JZQjNDTkc5UkYzWVpZU0ZyY1czZDNzSFVsQmpaVHQwQXBjd0NTQdIBxwFBVV95cUxOdXN2WFJKRlRHUm1XYjQxMndRN1JUVjdLc2dKSEtRSTJhc1d2bGlScVJubEZCTmYzM1g5d3RhNGI4eWMtS2ZPZFozLU9kcjdUVnU3RGlPemJnWVBscmVFSkxSRlFDNnBqZTVHVHNJcm5mb29PTFVkQUtIY25ERzlFVW14T2t3TE5NcFU3VnpJTGgyMVdKc1p3WFB3cGRBekdCdGdKdDVPRjhXS1Mza0h5ODB2MlBlRXZyY0NHTlZ2Y0pHRlVIbnZv?oc=5",
-      "fuente": "Clarin.com",
-      "fecha": "2026-12-11T13:24:35.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Cómo conseguir el logro/trofeo Mala suerte, supongo en GTA 6 atracando con éxito el negocio donde arrestaron a",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQeUtidkE2RE11RF9fdHZ2NzdxS3E3b2ZOWktGQWxuYURmM2FDMGxyVElDekx1TWFoQ3JpQXptZ1p1Z2w1TVI3TmFVNW9lX2FIQlJLS1N3RDdmVTFJdU1iS0ZvVjZ0R2V5cVV5dkVWNDNycnFUN3lNWHV0ZmN4U081aDlkTFpQaVRGdERSaHJFclphOXFzWTNjTEZVc2ZrTGZmWkNaaUJ6N1gwU3N2STJuNWRoUV9yNzZyMDkxQnUwMWZyNkxiSFM0dGN6c0NxaktZT2VqSTBHVnNyc0lwbHdYRThWTnNtT3BxM2x2am81Q21RSTZVZmszLWdqWVVVaTBPNkxKc0RtRERwd9IBngJBVV95cUxQMTZ4TjVMTFdxVXB2c2FtN1VEX2U0T2tTb0tlM0drN1N6SjJyOW5DcWpxMjI2U2hTeDBOMUZaT0NMSFlIYkxrcEliTEV5QWxmdGxkYWpBS0ZsVEtVUjQwUlhRWkhObWdNc3pxLWJBOEhEdzlYVkZwaEgwVEhrY3VYZ2VkUmEzX3lIc3RLeHM2elVRd3RYUWVTYmhBTmNzNzJrdGdKeUd3bzB6Ny0zLU4waklWcU10VjlZTU81OXh0aU90MlhpTnpDWEpIYnFYTlhlLWtzUDlhX1NvZHBxU3NrYUhTS3B0NnJtanZ3bzd6aDZJa2F3bU5ZaEYzdWJjaFkyRm5vNDJZRGtMNVp5SkRTVE5uV3Rtc0paVHpVOEl3?oc=5",
-      "fuente": "Diario AS",
-      "fecha": "2026-12-11T13:23:34.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Zelda: Ocarina of Time se impone a GTA 6 y vuelve a coronarse como el mejor juego valorado de la historia... ¡y en solitario!",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcC1vTGlFNEhmZWJXaDFqRjItY0NYazRDWTlsdVBySWRaVDBJZEpLeks3dllCa2RUM0YtU0w3MjZLY3FXZ3NZeC1Vd3ROdVhkdDFpS2MtOTYwdTUtdlhtNmJMRjhUeFpYNE44NmU1OTRwY3QxbEZSNk1fRkJpYUh6dUwwdlczOWEyVXpPRHUzWXlfekpmaDJjMDdIS25qa29oWC1jcmk3VEVmc3NFQzJhMUVqWmN2NV9xUG9BeDBKamtjVGFDRlBNY1dZaDZsQUlDSmNxcm80TERNT3h1ZUhiRExLZGk?oc=5",
-      "fuente": "VidaExtra",
-      "fecha": "2026-12-11T13:17:12.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Con GTA VI a la cabeza: conoce a los ganadores de todas las categorías de The Game Awards 2026",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd2ZPTUFrY3lPZmRoZ3BQY0poNzRJYlU4V0JYcXk2WDhNUDRqcXllcHJlamxqYmkxbHpJWktMUjJFb05jR1ZidGJYWlFsVWthbW5HaUE5S19YWl9xR1RQT1V5OHA5R0toTlgzWTdSWUVmcGw0QVdpNnVldVFLaDZ4MF8yMXA0dzI4N0R0X2ZUbVlxMjRhX1p3OHJZVi1oUFJ6eW9wMHFfSmd4M2ttdVNzUXBERHdSUUNWVXlYdzUwaFozYVhkRTZsYWx2S3dWeXJ1WUpGT0JiRlRmRjE2WkE?oc=5",
-      "fuente": "RPP Noticias",
-      "fecha": "2026-12-11T13:15:17.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI gana el GOTY en The Game Awards 2026 y bate el récord histórico de premios",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFdQeXY2cDhkbXI5VjU3M3ZJbmlkN29HVW9iMk4xQ2M2ZDhacURqaDFSRXBoYWVlczVXVVViMGpZVXN5RjdjTy1EMkduQm5EeGJTaUhuejRKSVZjN3FoU0RXRk02NzFzZ2NaWm9QWHB4TmhjTHl2WlZIcXpzOV9RX0h1cS1EOHlDWXFMYmVoRTctalE3bld2WlFJUGtkOFJWVW53Vzltb1RpQTlpZU5CdFZ1dFdJdw?oc=5",
-      "fuente": "Fanáticos del Hardware",
-      "fecha": "2026-12-11T13:13:39.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Back On the Road With GTA VI",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OTklQcHF0NHROSl8wZG9VbGg1dTZMa1JaajJMLXVxUkx3d3lRQnhWN29DekNmZS1ReHp1dks5TFBfYTBuWWVkb1dRYjRLUlRCVWFJeDl4MnBxTHlVZFVTZVVvOWQ4QVRN?oc=5",
-      "fuente": "The Lovett OnLion",
-      "fecha": "2026-12-11T13:13:03.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 pierde su 99 en Metacritic y deja de ser el juego mejor valorado de la historia por culpa de un nuevo análisis",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSWFLNXFWWlZVbHFsUWd4c1VnWk85SVVMZFA1eWxEbE5VS0RXRXc1ZXotUmVLMU5ucEl0WkFqUjhVYnd0RnllU1dEZW9vc1ZHVHZMd2RoU1hBU0NLcHBPZ3FyVnY0OERzb0tSVmZPT3V3UXgxWlhfaE1ReHpVWVJFT0R1alRwTmp5VzRkRk1nWk1YQUFMVlVBRklRSVFUR2s2aU5LR0h5RFh2Ul83SkFqbWFXWDZ2UUMxNmJmRndqdzRhTjBlY3laOUJxT1BpejItbl9yV0Y4cmFoT0RiYVU5SVlhdDdobnpQaWZF0gHwAUFVX3lxTFBsWTBiUUZVMHNMUktRR3c3b2JiRk1OOUwwQlNKTXNvZnozbTJGanhhMTBhaUdRcWYwQloyRC1memJTblBIdk44b2gwU0V3clhfTk4yZUY2RHpWOWRndkhZdGxZc0FhdkdWTUoza01tRkNYS2kxWHhKcDhOQjFqQkxGRGJ3VVpkeUFhdXZQemJZNTVpbHVGU3dnazdFVWpzWFNrdWtqcEd4Z2dldVVvejh5NTNmSGt5Q3diaFZaT2ZZWUdCcGduTkJCcHZCbVJDS0RnSkpZckNwNGt5cG1sTi04bGgzNGVvRHR2Q2gzck5RUw?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-11T13:13:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI gana el GOTY 2026 y se convierte en el juego más premiado de The Game Awards",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORU9oNjFEOHN6NUZLZ3ZxdVBqR0lVVG9IT2Q4NDJLOHJDeWNOR0RNMlhSOGFabUl6b3c3OEIxdlVYazdObFZ5aFNzemNpNXZ0LUI0VC1sMUdGbFhsV2xUT3pNT281bl9VaWJvVDhJOU96SW9MaFhrOUZKdnVKR1ExYw?oc=5",
-      "fuente": "madboxpc",
-      "fecha": "2026-12-11T13:12:09.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Modo dios en GTA VI: el glitch que te hace invencible y deja atracar bancos sin policía",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaTFHTHZNMlJsSUd6VnVjSEZiQ1Z0MXpRV29PdDdLSFI5UWxxSGdSYmlrM2F1Wk90ZlVZdjNMRlMyWkZyaEJpa3VHRjNkM0pfaXVmbXlSbi14dGVSTE83SFRwdWpsNnZCc0RwektaYnFsS0lkWllXcHZFMng4LXc1MnNVOWJnaVBsMGNUS2FDdE52ak9nVHRnNkZIWkxjRndWWnVJV0NNZXlMX3MzODhlbGFFcDlGV01jc0wwWU03WVV3QS1MNFl30gHMAUFVX3lxTE9tV3M3ejFBVVd2cElaYm4wS1hWZjJQenNheERzMG9tYlJrUURBNUJpMUQyZEhZdWd5bWxVemFBNVhWb3djX3dIcHVsU2lEWW1NV2FXRUZmeHYzcU9MM1RDZG1pc0RKZXRIVnM2bmxMREhVMnRXY2UxRS1DZDdyamRpMm0yT0RrenZGRmxEZ2QxdDRPbVJ5bUIzNUpNUkxuN0I5bF9HMHZYc2FLaW9NLTBJcEx3dlhOcWNZRWhPRzN4cVNoX2RXdU1nemtUOA?oc=5",
-      "fuente": "Areajugones",
-      "fecha": "2026-12-11T13:11:58.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
     },
     {
       "titulo": "GTA VI llega el 19 de noviembre de 2026 a PS5 y Xbox Series X|S",
