@@ -2,8 +2,53 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-12T04:43:56.614Z",
+  "actualizado": "2026-12-12T07:51:41.464Z",
   "items": [
+    {
+      "titulo": "GTA 6 Leak Recap: 90 Videos, 1 Rockstar Statement",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXlXcG5UNDdTcVVGd1NpSGNYTm51ajg4b2J6U1otUXV5dHhZYVZ5bGVMM1l2YzRlelNGODU1RGQ5UkF6WEp3U2RPV0pQdHZxODBJSmpjVEh1VzFqNEpEXzY1SzcxVkxzNW5NNGY4d2l3NndpTlB2THNma096cjFHQ3VWVzVOek5wZ2haVU8tZnk2Zw?oc=5",
+      "fuente": "shattered.io",
+      "fecha": "2026-12-12T06:20:49.000Z",
+      "imagen": "",
+      "categoria": "Rumores"
+    },
+    {
+      "titulo": "GTA VI Online ya tendría una posible fecha de lanzamiento: esto es lo que se sabe",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMEc4TWdyQXU1NUJnNlBLbHIzNXg5OHZtM2dmQzhtTGExaEhxd0c4Wjg5c3VaLTg5aXdaRWVGMXJrVXdrVklKS2NSeGdGelRqSTNRY28wb09RNk9JMTFmdmZyZ1lzd3BCdTdiVlFIOU95T3ZZUXlyYlZOakxEMVJOZF9ScTFzcEZHbkM3ZEhZMkl0djNUVUprdFRmNC1kQkFKNkJUMl85U0VDZ0JzYkp3VXpRNi1EeFdyaTBnb3l0VQ?oc=5",
+      "fuente": "20 Minutos",
+      "fecha": "2026-12-12T06:19:00.000Z",
+      "imagen": "",
+      "categoria": "Online"
+    },
+    {
+      "titulo": "GTA 6 en PS5 y Xbox: una prueba técnica revela qué consola ofrece mejor rendimiento",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGVSMFhhQXNCcENVeTRTZkRkYkJFRjRBQnE4akFOanFLS1A0NWFnYmVCSTBZdmFRTE8yUkRoaEtaWkUwVVBoRF85OU1EX0FvNEJOR3F2amlUcF9nR3VXRGRJbHljTWJqajVuZTBKX1B6M0JURmtUbzNfMHZFbXQ0cGlWa1FjNDVCUlpReEZFNzVzQUJ3SWsyY3ZrS3l6aFVUZ3BOTmgwSjZqY1FQQmFLS1MzblTSAboBQVVfeXFMTVJzcjlDV1pkcDRZRzRPZXI4QUdpSnZ0aEpPc1Z2MWRxdFBFVGJNOXcweGl0QS1KZ3AxZTNnUlhOZXZPTkJfRUZrdGdrQjhKUkN4ZjJjclNLajRhWi01X1V4OTJfeTJrMHJxRVlOM1dfcDFyOEUzaXREbDVuOExSSnF5VFlkVnNSUnRYY21lQVpaaG1LdWs5U3R5V0ViRHcyVTVmVTZ1bWxqWS10dThFQjhIZFhyMDg4Sk9n?oc=5",
+      "fuente": "OkDiario",
+      "fecha": "2026-12-12T06:15:09.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Lucia de GTA VI conquistó The Game Awards 2026. Su discurso es calificado como el mejor momento de la noche",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX05kNFNhV0NLYnVyTXVxd0ZtN0xLZjNsX1huV2NQWlcyNGgzeGRxUzdzeVdZNTJVRWdmWGlScGllNFlmZkRtYTNXdVJnTXZmZndSczE5eWR6Ry1sVTZwVTc2emhqTWdfMXFFdFlKRm1mQkpiUGJXR214YWdsU29fcG5uMGZ2VkxRZ3o2XzhSYks2MkZmUklEbk1pYlR5N3huR0cyM1p5U3h2SWRFYUoyaTVRNHBYeTlvQk5VVUhrM1RYRjFTOHRycmlTc2NHU3dLbjVuRWdNZ3JEckxvSEwwZzMzVdIB6AFBVV95cUxOcUlzNzNfbW82TlFrTExPNHpCZklyemFSQlAtc0xvWjVCeWhWYnF2Q3VBQUIxcWJBay1ocEp6ejJxczFINWVGYmZfQmVzdUs0ckVUOU1aUTY1dUtSV19TNnZhRjREdERURGNaUFI0ZjhKLWRMdHpNbHphcUpzQ2x3UDkwV01nMkRhLXlTcU02dklfOFN5VmhlVE90S0RuN0tNUllFdVBpLU1Ib3I1RmNTOEhLSjlsNlhVMV9Pc200MmkxOGNfdFNOaVQ0cWhPa1NmU1p2cGgzUXNvQmdkcnAtUEJ0cWhvM3Jy?oc=5",
+      "fuente": "iXBT.games",
+      "fecha": "2026-12-12T04:53:00.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "'GTA 6' on PC update: What we know about when it releases",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TdXBVeWdzSDFQU1VJdDRtWk81ck9yOVV6U0dEMEMycDFjQ084V244QmNBcDRMcDBCcWRRMGd0UlBqUTc4TjNackQwS0EzVC0xVDNlN1hISlRRMldhcEZYZ0ZZT2c2X1pxVFA0bVZKY0l1TXZqWFVJ?oc=5",
+      "fuente": "Mashable",
+      "fecha": "2026-12-12T04:30:57.000Z",
+      "imagen": "",
+      "categoria": "Actualización"
+    },
     {
       "titulo": "Grand Theft Auto VI: Original Score by Justice ¡ya está disponible!",
       "resumen": "",
@@ -75,6 +120,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-11T23:34:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6: Los mejores easter eggs y recompensas",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVRHUmhHYlBkbndHSWp5SUFxaFVOQzBVNWZoX1BRY0UtR1d1bVJILWFnNF9aUlVURU12bHc4bFZtdVRERm5zUEN2SlNNcnVfZVNyVzdpajBZYW12cjVGMmFtM01zRTdUSy13bWlGN0E2cUpIVGhxNG5rWWtCaWZ0eUhZc0RnT1ZMSmJ6U25PeExBV3lfaF93OWoxeHh5V1nSAaQBQVVfeXFMTjhTN1BfdlZ0clJGYWFXS2RBbEZVVEw5Q0ZTaE04N0Y0ai1Rc0F0S05Oc3FhQnJ5UEl1Um11OWhsX2V1NTRTTmdBV011TENqVTdpVk5ETDBzbWItVlVwRjZZMXlxWlRyX2pCcXF6Q1owOHVmX0tGaTBLZ1RVb3g3ZWpJakxBcWNCRTVlUzllZmNZTmtxVndQUVdQaV9DeFlaMFB2bDI?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-11T23:28:00.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
     },
     {
       "titulo": "🔴🔵 🎮🏆💓 Manni L. Perez, quien interpreta a Lucía en GTA 6 ganó el premio a la 'Mejor interpretación\" en los Game Awards 2026. Durante su discurso dio un potente mensaje sobre l",
@@ -374,15 +428,6 @@ window.GTA_NEWS = {
       "categoria": "Lanzamiento"
     },
     {
-      "titulo": "GTA 6: Los mejores easter eggs y recompensas",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVRHUmhHYlBkbndHSWp5SUFxaFVOQzBVNWZoX1BRY0UtR1d1bVJILWFnNF9aUlVURU12bHc4bFZtdVRERm5zUEN2SlNNcnVfZVNyVzdpajBZYW12cjVGMmFtM01zRTdUSy13bWlGN0E2cUpIVGhxNG5rWWtCaWZ0eUhZc0RnT1ZMSmJ6U25PeExBV3lfaF93OWoxeHh5V1nSAaQBQVVfeXFMTjhTN1BfdlZ0clJGYWFXS2RBbEZVVEw5Q0ZTaE04N0Y0ai1Rc0F0S05Oc3FhQnJ5UEl1Um11OWhsX2V1NTRTTmdBV011TENqVTdpVk5ETDBzbWItVlVwRjZZMXlxWlRyX2pCcXF6Q1owOHVmX0tGaTBLZ1RVb3g3ZWpJakxBcWNCRTVlUzllZmNZTmtxVndQUVdQaV9DeFlaMFB2bDI?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-11T17:53:29.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
       "titulo": "¿Cuantos GOTY ha ganado el GTA 6 tras la premiación de The Game Awards 2026?",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTWJvVlo4Y2V3RlZ4TDZCdlR5WVBUeEZXc1BTbzg5MzdiSFltQXVydDZpUVY2MWV2SUYybVdIUjU3Y1B2T1dMS2c0dW8xLXM5Uko3c21mQng1N0NUSXVaQlNXWjZtcEY5Rm53aktSZVpQSWFLTkIzdkJMekc1QkdQWnF6YWk1dExhTm54SGdrM1M0MGlOcHhoeDJIVHZKMlpRQ0wzdE1NUXZSZXN5anEwQjQtc241azc4QVB6WWVGR29xZGViWWY2aTFwNkM2OE5NVTAyUWVRTElpalR3MEJnOEREcGZQb2R0X2JIdmxwMkN3U3I4N2x3cEN6bmhhcVRtd0QzUWJCSDZKZGlGVkpj?oc=5",
@@ -651,51 +696,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-11T15:54:00.000Z",
       "imagen": "",
       "categoria": "Guías"
-    },
-    {
-      "titulo": "Jugadores reclaman que GTA 6 ganó Mejor banda sonora gracias a canciones de radio y Mejor narrativa pese a que su historia es lo más criticado del juego",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYmI3cGdsZEN3amxra0tHNHdJSTR1Vld6bkIxd19YNDYzZndQX0U3amhSVGhYRzlTVDViNG9oR1lKUGlKbXg4UnI5SFZROHpxSW5jWnF1RHR1RUlhMXV4aWY5LWc4NjdaWmpMcmRyZ1EtUmRtTDdsajU0VXNBdVdPekliSzZiRF9ia0xSQWhDZFN1enNvNC1jdVhhakU5elhXNEFrREluVE4wU2VyQndVb2lR?oc=5",
-      "fuente": "Tarreo Gamer",
-      "fecha": "2026-12-11T15:49:58.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "The Weeknd and Michael McDonald Perform Their GTA 6 Songs at The Game Awards: Watch",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSkhrR3pVaFdTa19DQVR3dmNmaWNBbEtiMmxRcHVpUzhNLUhXcmdiUFZlbDcxaDkzQTA5UXlNWGFpOVBUWUtDeEgwWkRIUTVvTDFCdVZXSE9FSEgxQnM5VnZJakZ2RkZERWdxTTNXMTlTSGp6bTJCUzZjazdDeFRIbUdndDBLN29fOV9Gdk1KZ0hHNWh4OXN6YWZ3?oc=5",
-      "fuente": "Consequence of Sound",
-      "fecha": "2026-12-11T15:45:57.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 captures Game of the Year less than a month after record-breaking launch",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmdhNnBtZVlHeTZ0LWUyblpyR3drd0MtWFFFYkxzeVVMRlFNN2ZJc01JQVJ2MU9jd19aUDA4bzM2SEhQaGYtRXduWlgtWkhZYkRwVW9VTDlWdHJPT1JuWGlHZWJGQnN1N1BpeU5FQU5sWGc1WE5wMGw0cFFtUjRtQzBQZ0hxYXg1WE1vTlpwbUJmQnVUQXAwdlNuUnZ0YUU3VGk40gGoAUFVX3lxTE80VjFfbWN1NjktYy02cXJUQloyOURaY2xRVWFtSFlVVEFKYlY4RjBiSi03NjVpbmtIU2UxUHFHNHNPOWxBX2lUSHJzQ1FuX3lVekZyeGc2V2JoeVZTcEdmU0c4OWJNLThsdk9wNGZRVU5sVmI0X3FzX1hGZkFpZ2JINm56VUtNNWVCemV5X3pXX2lKa3NDcjh0NE9BUnhzalp6Z0RleWNwVw?oc=5",
-      "fuente": "LiveNOW from FOX",
-      "fecha": "2026-12-11T15:28:52.000Z",
-      "imagen": "",
-      "categoria": "Lanzamiento"
-    },
-    {
-      "titulo": "GTA 6 arrasa en los Game Awards",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3bTMzSVNseXBQeEdEUnQwZVdjSHlkSkxlNm1pUUJZdlNTQktpeENOOHRtaDhNVkRCYjZSMV96R3R1S0s3eXBMWUdwVHFyQ2pFeVlpX0VKcE5YZENmZzh4aUFUUVF3UXF0VkhtN1RZTFo?oc=5",
-      "fuente": "WIRED",
-      "fecha": "2026-12-11T15:16:13.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Final Fantasy VII Revelation supera a GTA 6: su enorme mundo batirá la cifra conseguida por el juego de Rockstar",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM0JuaWUta2MxU0tiNXVtV3dsQV9KZEpEU3JJTjBjdXpPVkVnendwaHpWWUxlUjdQbmF6UDljVjdUVVRKekhQOU5fcm9kaXRWMGpiMVdaTzJsdnBBREcwYkN0Y1A1S1NBYzQ3R1dFM05pT2tzbmhJNVc5djk0RnNzOWRFZVc5cU41Z2lZZHJURFFWTUsteDFFcmhGbWZscGZNclJteDAyTGs0b0dWVjRubDRlVWQtWWhqTVdBT05iWVlncjlNOERZMENTNnfSAdIBQVVfeXFMUDFzZkZScWJXRHNEeDNUcmlkRjFpcE04MlFzclA4YmZSSW5FRW5XUkh1R3JuUTUxeGFfQ2JjUVdMYmk2cXEwXzhjV3JpVURGSkc1c0gzLWtFSXpDc05BMmswdDZDdzI0S2VpTk5EQkNMY3RMSGlsUVY1UlEzODlHNFpST2hHYTRSbEdzMlVVZno0OFF0blI0VkloX3gzSUxCa3RmZTVvbk9LMFVCa29SbWhXNk8yVHB5OGxWZ0lacFdEX1Vid1FIaXJPaW96aWJhTGVB?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-11T15:11:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
     },
     {
       "titulo": "GTA VI llega el 19 de noviembre de 2026 a PS5 y Xbox Series X|S",
