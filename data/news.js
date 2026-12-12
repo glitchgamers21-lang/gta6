@@ -2,8 +2,35 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-12T01:54:18.231Z",
+  "actualizado": "2026-12-12T04:43:56.614Z",
   "items": [
+    {
+      "titulo": "Grand Theft Auto VI: Original Score by Justice ¡ya está disponible!",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUW05Y0pMbENUb3RKRzg2OUcwX1lsLXFjV1VwX0g1djZYZ0xGbWxScC1sZkJVajFuZGx0T0ZMZTc5Yi1QY3VHdjVINnEtRm5GOGpyc1hFTVhtbUFVczUzZk5USWEtYmJsblR0cFgtUnJhZWVwaG1iNDZNWGxRNXdOZld6bUQxdWdIV0JHMUoxZUlZVVk?oc=5",
+      "fuente": "Revista Yume",
+      "fecha": "2026-12-12T04:24:44.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Grand Theft Auto VI ganó el Juego del Año después de retrasos y una filtración.",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53MF83b2cxWHFJUExaUXhVWHMtbi1sSlZ2ZFhoUUhyNTh3SVFaTVg0VUVKTGU0TzhwZGMtRUlsU3Z0UEQtQ0JrM0xoSnZ1aUpEc0dyVnNqRlRqMkFrN2c?oc=5",
+      "fuente": "es.qz.com",
+      "fecha": "2026-12-12T03:58:09.000Z",
+      "imagen": "",
+      "categoria": "Rumores"
+    },
+    {
+      "titulo": "GTA VI ganó el Juego del Año, y los Game Awards tuvieron más grandes momentos.",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNSTZBUEhJU2tXQ0ttMUpRVnFLeS1lRTgybXBRVjhyNFlsNmV1TzlJeF90OFp6QkxiSTZ5MHZvZm1nZ0p3OHV0SzgtU0VUVG85NjNRYWRCMnFBTVRhaEtkMXQ1TDU2QQ?oc=5",
+      "fuente": "es.qz.com",
+      "fecha": "2026-12-12T03:50:24.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "Enterate || GTA VI se corona como el gran ganador de The Game Awards 2026 y conquista el premio al Juego del Año",
       "resumen": "",
@@ -19,6 +46,15 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWo2cjBaOFZuOXBKTDdZdFItSTd2WklyZjZhUzBUOWo2SDk0bFlFQ1ZFbUpSY3p0Rl9mb2FpWVVFRC1vUW0ya0pVTzhMLU43N3ozNWhtSmwwcGxpSUxhd0UxbUkxYW5CZl84YTBIWm5GLU1iclJaS0UwNW5mNWl4ejlwNVFMTUVqREVv?oc=5",
       "fuente": "Quintana Roo Hoy",
       "fecha": "2026-12-12T00:23:24.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Modder Puts Working iOS 27 on GTA VI's In-Game Phone",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzdVlMSFBOUVdud0xTdFMxSThGeG5YR0ZSdDZGVGJfYnRNTUpoOVpzQkNSU3plRDZtdlZGU1V0X2tlVF9DQ1dINmQ1MHVSUGJGN3hmbVphZ3hIQlZYLVphV2pydWk?oc=5",
+      "fuente": "MacRumors",
+      "fecha": "2026-12-12T00:17:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -68,6 +104,15 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "From Winter Hill to Vice City: The double life of a GTA VI voice actor",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hdk5lZjB1Y1kxUW5FZTVrQU1POUt2blphcXdUZTB3MGc0VkxYM0ljcDh0al9qNTA3cWpFOHpXeThjblo0a3pLTGFlUDljU0drVmt1VmFfTTRFX0h1cU1QQUowcF9NUEFUUVdLSUFqdmxMNGZD?oc=5",
+      "fuente": "Cambridge Day",
+      "fecha": "2026-12-11T23:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
       "titulo": "GTA VI conquista The Game Awards 2026 con ocho premios, incluido GOTY",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGxTcmNSN1lQRElLdTBtQnZYa0dPcXRVVWZORnFhMV9TWG5USlNfNnp2VXF0aFlDY3FZekVTUHNONGphYXFSQXZWcXAzMFhXN2ZtV2lsWHJwM0xnSVpRT1J1YmxWZzR1dnVURmtXNFA4Mi11Vzh1aFV4bl8yc3E3ZHJTYUpZcjRFVmtHcjgxd3NpWGlaYVEwenlZVko3R2t3VGNr?oc=5",
@@ -75,6 +120,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-11T22:54:22.000Z",
       "imagen": "",
       "categoria": "Noticias"
+    },
+    {
+      "titulo": "Call of Duty en GTA 6: Búnker del presidente, códigos y recompensas",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVNBdjZOU05FRUFlWWdFc1d4a1hxVFdmQkVUNUlKVVd1WnJxa2FBX2o3aEpVRUZCQ0w1WXIzUTVJUXVGT01NYUl6WkU3QXk2eHJhRkltNUdORFBtMGJQckRoZVBidVNkMFh2QmFrc2dZRUQyRG9FVk5TcnJ6QWFLVG9zV19ob0VSWUJSenNuZEw0azZ1N0pnVURhcVlkUGNWcUxsVTJUbEhfUdIBrwFBVV95cUxPVFA2RTU2Uy1SY3Ztek9DSUJkU3l1SjA0Nm5DVkk1ekt6NVNYcXVDcHhLX2RPaUhoOWJHb2lRMTVscXRZeWhWY1o5anMzLWxwLXhxLVQxdElaYjBxemkyMXEwU1FPX2g3eTdfUmRpVm1fZDRSaUJxYXFWdndEUjROdU1xTTVsTXU5NGtVU1FiamoyNzRvYmdKM0ZKcHJmeXRfcC1UaTJxRERWWV9iV3Bz?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-11T22:44:06.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
     },
     {
       "titulo": "'GTA VI': The Complex Review—120 Hours Deep",
@@ -401,15 +455,6 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
-      "titulo": "Grand Theft Auto VI: Original Score de Justice ya está disponible",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVlFDeFpNaXNwQXctTG5YR3dpOWEtVkdRcV9BclNTcmZxNVN4cHp0N0czbnJHREJJeWgtSnd0M1QwTmVzemJYWlFOek5nZGY5ZDhEVy1jcnVuYl9HZXk3NzhyeVdzY01WVG8zYmRUVlI2Y3FQWlItYU1jM0s0MEczZVc4SzhIUW5yV2tSakdJakR5V2p3YTk1Vk1LQ3QyazBvMTZtMldwdDBoZC1seFBj?oc=5",
-      "fuente": "Crunchyroll",
-      "fecha": "2026-12-11T17:20:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
       "titulo": "GTA VI: The Weeknd y Justice musicalizan el capítulo final del videojuego",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMDN2Wkg3WUpDTVJJS0dLeW5QRzl6VThlMnBTblpiY0Q5eHVoUDM3bjFMdHJJZldFVUJZSmdTbWVRcjE3V3RMcnRnVVVPQTRXVEFNMnNQUTFSVnE1VnpyajNsWDRJUmdLN0RoWklQMWVzajU5OXpvYTIyODhKdlFWa3ZDTzNFVWN1RFJoVGp4OHNHOW5fWkVyS1Q3VUwzR1hZOGM2d0NrcWkwTmFxRmItenRYQTFqR0s5ZFJYNVNzVV9MTi0wanhHLUphTzlpRlhzWXNQQ1c1U3k3QQ?oc=5",
@@ -649,51 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM0JuaWUta2MxU0tiNXVtV3dsQV9KZEpEU3JJTjBjdXpPVkVnendwaHpWWUxlUjdQbmF6UDljVjdUVVRKekhQOU5fcm9kaXRWMGpiMVdaTzJsdnBBREcwYkN0Y1A1S1NBYzQ3R1dFM05pT2tzbmhJNVc5djk0RnNzOWRFZVc5cU41Z2lZZHJURFFWTUsteDFFcmhGbWZscGZNclJteDAyTGs0b0dWVjRubDRlVWQtWWhqTVdBT05iWVlncjlNOERZMENTNnfSAdIBQVVfeXFMUDFzZkZScWJXRHNEeDNUcmlkRjFpcE04MlFzclA4YmZSSW5FRW5XUkh1R3JuUTUxeGFfQ2JjUVdMYmk2cXEwXzhjV3JpVURGSkc1c0gzLWtFSXpDc05BMmswdDZDdzI0S2VpTk5EQkNMY3RMSGlsUVY1UlEzODlHNFpST2hHYTRSbEdzMlVVZno0OFF0blI0VkloX3gzSUxCa3RmZTVvbk9LMFVCa29SbWhXNk8yVHB5OGxWZ0lacFdEX1Vid1FIaXJPaW96aWJhTGVB?oc=5",
       "fuente": "Vandal",
       "fecha": "2026-12-11T15:11:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI arrasa en The Game Awards: juego del año entre sus ocho premios, tres semanas después de salir a la ...",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMmllNUJSaHFMYWRiRjNNWURVM3phazdkd3ZqWExfeDZrNWNzUWJEOU1sbFRlMVluZUpZaVhyZ2NERkozc2FHQnJQWG90VEhSU2c2QmZKS1F3dHY0bTg3MVdTQUQyX2pHTHpScV83cWhzRW5yVEY2YVMtd3RBb3oyQUpmeWhRX0l1eXcw0gGQAUFVX3lxTFBwSjNDUTlGTzBNbXZnZEVnNDZvZTAtblQwUWV4anE5blVTc0Y2SHAxb3ptSnFPeFAtRE1uVFBUbmRSbWFPY0dfWGkweGNzOUZSSmpzMjhSd3ZIbUVwcUZrY2Y1MFhFT2NSRENqWEZBd09WNkRHajItYjhVNkVyV1NMMi1WSnNleWZwZlBJZjNfbA?oc=5",
-      "fuente": "OkDiario",
-      "fecha": "2026-12-11T15:10:05.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "‘GTA VI’ arrasó en la gala de los Game Awards 2026",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWpGeVBVZU93TWdFQU5FWFgzV2Z4aTdzajdwZXhaNjRHTlRXZlJjV0Jzd3l0QUl0TUJ0bGI4YmF5bDd1aFdoaUxzcUloc0JRSDRFenJNUzRMY1VMWnd5alo0bWp3a1NMN3V4RmZ0VXM0eWN6V2JUU1BfX0JTanRZemxSd0dWT1dhM3R4cGwzY1ctU05PTXlPdTBvTXpQMWI2RFRZV2NHdmFNWk5HakFr?oc=5",
-      "fuente": "La Nación Costa Rica",
-      "fecha": "2026-12-11T15:04:01.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: Todas las misiones de Dodos Rising",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPclU5dHhPdmhHb2ZObG5wUmtuMEdNaVJlZTRFTTR2dXMtX1ZEM2JUOEtyYXZnVDQxbzJDOFFLLVRMcG9zUE9OVk5zVXl3clBuQ0JjRlhaUWM2eVJ6NGhNNjFGa2xybzFOOENUdGJQV1ptVjMtUHdlcEZTal8yYUNfVEZvMTJXYTFvV1A0RmxFWFlGVzg2R2NOZzZBbG54R1JWX1dxTGVUUXg4RXdzZDNPT9IBtgFBVV95cUxOUFNRLThZZGFfb3Z5NndXWWJOblFRbnExMW11YTZXelpvNUhUc0MzMHJoN3Y5YWk3WlhFaFpsUzR5dFZqR3hCU0o2X1JWRkJUanF3ek84ekFJN3NhUnBxeTBLV2N6dE9SaHF5UEJ0MDZWQ19rUXRYV1RRUWpvNGRNSjMyTmlkamNDVXl3eVlBX3I1S2hDY3BpdXZnc0hMYkFFWlRtNWpOeG13Sjd2SjhIbW1EbmcyZw?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-11T15:02:26.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI ya parodiaba el iPhone, pero esto lo eleva al siguiente nivel: iOS corriendo en el móvil de Jason y Lucia",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcmc3amJhZXZndVd2MWRCTjBjSGw3Q0Y5akwzTUNsUF9fNmJMX29BODZzUzZJN0pCZDJFYU1yRDNHdWlEbDdDekNpMHZObHFoQXRPdV9qaFhRcl9JVFVnMGxRQTJPR1A3Y0N5c0hWTlNZZmpIb2xTM3RWYWh4TGQ3LXNQcWlYNHQwaUhaUHRpSlFDUmxsVlVieTRYbXUxZmxUWm5rZUNrMWxMV0NSbEtCMzd0SDhlb0JDd3VlRTljRWRTN0E?oc=5",
-      "fuente": "Applesfera",
-      "fecha": "2026-12-11T15:01:25.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Manni L. Perez gana por GTA VI y lanza mensaje sobre la IA",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ3hNRTlFcENMOUZya1ljNndMUGFzdnNaYjBGTEQwNTh2bnlIbl9CWTl1ZHpWdllsWWk5YThwNFdVTE1ocDFuVndrUmx5eFpEMXdBTmREUjF6LXRrdzEydU9JWC1mNjNwbmFZTmJhaUxCeFlHc21tSjJfYzlPMWRfem9rbjg5ZUVOakRZcC0xdGpUODl5TExZREpDNXBQeklfc3gwR0VBWTZJTmJmb2UxVUhBdkdyQ21zQUJLUElMZWg2R0U?oc=5",
-      "fuente": "USA Today",
-      "fecha": "2026-12-11T14:56:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
