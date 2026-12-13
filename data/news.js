@@ -2,14 +2,104 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-13T13:40:04.946Z",
+  "actualizado": "2026-12-13T16:19:17.382Z",
   "items": [
+    {
+      "titulo": "GTA 6 en PC corre más fluido con el Frame Generation de Intel que con el de NVIDIA, y duplica los FPS hasta en una GTX 1660",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSkdqd3ZUTUJ2M3ZwdXhLSTRZWDZwdExPdjNXVVlDVmpycnFHZm92cDJLV0E3SzloM2RYRWNvZnFfbEJYQnlHTlJhbWJCcllFVGRaWHNRZlQ2MTRJVnVVSEUycVMxdngwT3RHVTFXWkw2VzEzM3BSYzhwWjAxVkhhRld1ZnJzZ1VvWEhXOERSQ1RXZmtjcmVQeTVoUHl2UQ?oc=5",
+      "fuente": "Tarreo Gamer",
+      "fecha": "2026-12-13T16:15:26.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Tras la euforia del GTA VI, estos son los 3 VIDEOJUEGOS más esperados para el 2027",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUmcxX0t3cXl6UUVVb25mZndDVVVndEtyM2gyTi1GOEd3b0x2V2ktZ0gzX2NnUkh3ck5vNjQ5VmJ2TmhyakMtUnFPTmFwVmxEb2VHc3F5YlRYdUh4dmVWd0x6dGJ1Yzd1SlhSZzJxT2lvclh4dWYxLUpwQnIwUENtRlRrWjVMMlBoRk9ZSFdKb25FbHZWMC0zdlNQUDNjZmJWSGF6UkFUMUVjSkZiUEhWMjQ3TldDNERxQ0dudGVRSQ?oc=5",
+      "fuente": "TV Azteca",
+      "fecha": "2026-12-13T15:46:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "De Puerto Rico a Grand Theft Auto VI: la historia detrás de la inclusión de “Sin Dormir” de Slow Jamz",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTmdGOGFXQ3dVOFBsOG9jOXNTbGZSeFkxcEs1eUNaZ0dINktRTEpLVDBuSWp4TTZ4NGt2azRsNU44ZHhyZ2l4VXRObWdQZkFmZXBVX2NXNEZkNFhObXhFQnJoWERpLWxCYUVvbVhHNi1aeWNBajc2dENkbjZSRUg2akxoVS14VUJzamZBMmVXaXVvcVNFWXF1UW8xNGxMa1l5UFp1aTlBYTFBZHMzTTBCd0lac2VQRzE4ZkVMM0std1c0Wm1FZEZLS00xVEtGX3EzR1FSRjlJblhSeldFamlRZTZnYXExWlQ0WTI0?oc=5",
       "fuente": "El Nuevo Día",
-      "fecha": "2026-12-13T11:52:31.000Z",
+      "fecha": "2026-12-13T15:44:07.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 - All Kenton Quests and Treasure Locations",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91YmIzNXdhSUxCT3JZdWZaVU0yUVV0Wkd2TGJGYW84UnBxczZ1RGZ6YVF0b3htOFp3UnJGT2pwZnJqSG81djZDZ1RBakYtMEFIM0VWWU1YMmJmZ3hjMFFocTNXRFE1TmxLM3UweDV2OHMzSXRzQUl3d3FtcEpyUQ?oc=5",
+      "fuente": "IGN",
+      "fecha": "2026-12-13T15:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI Malware: Two Lures, One Backdoor",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JX2trM0NlQ2FPZUVuVFlMY2M2Z19TeV9oVnZnMXBmTlNrbnpqbEI2Wk1ycU84dm1XMEdkNEJnOGZ0elRFbXc1dUZhdXpHRFlNdGhBdzBsY1JEQQ?oc=5",
+      "fuente": "Huntress",
+      "fecha": "2026-12-13T14:41:42.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Jugadores terminan GTA 6 en PC antes de que el juego salga en PC, y uno lo hizo en un computador de gama media",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiZFVqRVp3Qnh1WFR1Z1oya2ZZcElpMUhDODA4Qk9BSXUySXl5cXRKeHZfdEVxNTZweFBzekNPWUdmcEZMaFY3dl9pazB3Nm1ELUlUR0tGUkhNTE15QTFhZ0FURDQ2RTlGOElTejhIdWdJX3phS2NQWg?oc=5",
+      "fuente": "Tarreo Gamer",
+      "fecha": "2026-12-13T14:12:17.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Esta nueva app es perfecta para las parejas que estén viciadas a GTA 6",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcUc3WTNHNG1JaUhGYVp1SkdQcldtR25lLW9xNGJKeE1NblY3TWRBcjhhVmdGaEpXQ3BDODJxOWVfOGpGRGJ4SzRsVHBYVXFDLWVQVEFySTlQdnFyN1J1cFcyX294OUtuZjAtX3BUQWdkVF9VT3F5V0hFNzNWVzJQUWNWZExyMl9KWndvRHhsUHhubWdUajlQWEd5TnBXS3cwNWd2ZFAyN1UxdkR0Yl9HeHc3c0tTSEU?oc=5",
+      "fuente": "IGN España",
+      "fecha": "2026-12-13T14:03:42.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Guía PASO a PASO para encontrar a Lionel Messi en el GTA VI",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHZzamVFNVBEN21TRkVHaFdSQVQ0Rl9ab25nWjBEMjY3bzFvS3EzR01hWVlsQ1pYZ2p2VlZabW5zWXBNY0NaR1NCS0lkT2Q1TkR4cmI0eEFWaXQxZkFheUtRcWtUbmNpSVVuREI3MmxXNlVucUFFV2VFTUdqNDdTQ1ZYYzBEX2g0WnpZcktyX3dxTloxVGI0NXR2LWQ2cWwwOFE?oc=5",
+      "fuente": "TV Azteca",
+      "fecha": "2026-12-13T13:55:00.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
+      "fuente": "Huntress",
+      "fecha": "2026-12-13T13:41:29.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "🔥 GTA 6 YA ESTÁ MUERTO: 🤮 LOS JUGADORES ABANDONAN EL \"GOTY\" POR GTA 5",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAxZ1hQcUNYbVpOcHV4cWpfVTRlUVNTMk9xdHdyTldvZjJSdkxTdUNGbkhyWlQ4OEYtWjNz?oc=5",
+      "fuente": "Howl.Link",
+      "fecha": "2026-12-13T13:37:44.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 hides a rare, free car you can completely miss in Chapter 3",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmFlVDZUd1pKeGVnU3N0VlUwYlZaZXpJWXpteWk3VE1PV01aVmR3NDZmal9EMzlUWnlKN05KcFl4Q0hVRm5HdUtjMWh0TWZ3Z3VqbkZEdEVDTXUwanlLNTRNVy11anJ5SmUzeV9FVVdCZi15b3M5THY0OXJHSVpJSWJyVjg2VXpFM1FhdExDWmxTSlFKaGNzaW53?oc=5",
+      "fuente": "Mashable",
+      "fecha": "2026-12-13T13:12:05.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -77,7 +167,7 @@ window.GTA_NEWS = {
       "categoria": "Trucos"
     },
     {
-      "titulo": "GTA Vice City funciona en el móvil de GTA VI gracias a un mod",
+      "titulo": "GTA Vice City funciona en el móvil de GTA VI con Pocket-iOS",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdklpLXczdEMyMFQxS0M5X1U3TnpPS29XcExaLVdTeFdMVHNYNkZmVVhwWGZvdVdzUVB0LU1tcGlxVllKWlJwclIwTG1zbThjbVR0QWl3Wk9Sai1JWHJhUUNaMzNPV2ZYNHZKWklETV9MVFc1R05MdW9fYmhmZDNXMkdLaW52Nm9rT3lWMlNUbHA1OTJQMFI3eA?oc=5",
       "fuente": "Fanáticos del Hardware",
@@ -91,15 +181,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV05WeXprZmVVbHFTMXRQTTUwMk1LRERXYTJhdUNIak5IbHA4S1BJTVZkR1phZTU0NXhNbDBKdFZEU3FETndaMmFLRlZ6VXFkR3VCZnFLdzRrZktScVhPcU8zVWpoZHh4YzVEOU1CN1haOWNJWkFrZ2dENEZMYUFZZXlmT25fNWRrcmt0bk9oYmtaa1FYWVQzYTNwNG42ek1sbVRYN1lfTUM0MjdCMWtYVUNXeHpkQ25FOUwtdm1tSE45YllfaTVfQ1ZZZzdoQjhnQVJVRDlFOUJXcmZObW9DWmh2N00xdW_SAewBQVVfeXFMUE5WMHNRUUk5SmhFejBVY3BqRHZxOHExOXgwbVhLMzR6TUhCWDZWZnhyV1pOaklSelU0S1NkR05IOXFBaVNrZno4bHVMN0FMdUpUcUg3bjhvVlZCV2RPeHVwREtNY0syU1FESS1zaEVYSXlQT3BFdUxKN0RwUmN4amZFaTg2ejdmUmxZQWZuRmszUDBVdTRfNmxxLVFxb05ZaUIzYU1BQUVVQ2Jkd05Kc2F6S3JiNWRyVTQyMjJDOEphNGhZNDgtVFJVZXhZalBNN19FUlZpVDRXY3U1VHBMVW5OSHZZb3RPckVvM0g?oc=5",
       "fuente": "Vandal",
       "fecha": "2026-12-13T08:15:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
-      "fuente": "Huntress",
-      "fecha": "2026-12-13T07:28:49.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -615,87 +696,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-12T10:00:00.000Z",
       "imagen": "",
       "categoria": "Guías"
-    },
-    {
-      "titulo": "El jefe de Rockstar estaba harto de que al cine le permitieran mucho más que a los videojuegos, según un ex-GTA",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbGI1VVVobm81SHNaVlpmWGUyMS10ZVBqcUNhenhoUXU2X1ZTTXNaRFJHbV9Zei15ckNEd0hHRmVCM1ZDZC02UE9QMmNlVXp5eEJhdVJRQ3NyRmhFaHdhUUpJd3l3dFU2WmxPX2xtYXFuTGVJWFB1MnVwSmFXVzlxMUlPMGJ3MEJ5a0lfbTFBemY5OUpKMmNFSE82ZXZtTUtWd2ZIcEJ0ZkgwME10SDRlbi1SS3YtU3pHa0tuOFRXZDdWRlNKcWRPb3Z6dzE4Q21CbnpwTGxHV1BSVk95WWZ4N3BiSmp5OFZxOHFUS1QxMA?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-12T09:45:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI sin consola: algunos televisores de Samsung permiten jugarlo desde la nube",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbU40bWNFS3YyZXR1QWtWRXpnTXA2bDhvNFp0Q1ZmSmJaZkp4bVJnRTJyQnFYQmtqRE5WUEd6N1RTWk8yWDAwX3RvSGFneS1yTDd1WG1WNVRweFNxVkpyaTFtZHdQSzllLWhjUDJoWHJlQ19aSlBUZDQ5Si13VmNWUFR3dUhoa2FLUDUtbWxtWlhGTWxiSmpnSmpHaHhVVDlEYlhrZ9IBuAFBVV95cUxQRHZ6V2M3dzhWblFWS053dzZNaEk1dTVBRkJVX1FUUTFia1luQ092cUNoRFR2dVk1ZnhmZTlQUi1fMUoyNVpuSEJzSWxfak44UUZ4cGJ0RW1jemcwZHdiZURzYldEWDdxZlB0S1JmVGJscW96SXdRQWU2dnBLd1lxYVlNZ0V0cTQ3aWJyNi11RU5mQ1BKZDlfTVJBMUZWU1pNOFZoWDl6NWUwZUpZd2Z2eHpqdjhUeVFj?oc=5",
-      "fuente": "Cinco Días",
-      "fecha": "2026-12-12T09:30:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI: el error insólito que descubrieron con Lucía Caminos y los scooters",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcXJCTWRUSUlCUHphMEozVGFnY2l1cGJfa0JQZEZjYnl1Nk53bGowYVpGcnRBaUN1clQyaTQtMUZEdk9BY3hVUXgwVlA0WWZUMllfYUJtcGhGYmYzWmQ4dURsM0dERm5BQ1BrNTN2TVBQaWxSbUs4aVdMOFA5SWM5Unl0dmd1RU9sVnJZWkZZeUNXVWhRSWo1NXRoQW9xVmROckVzSXI0SDhZSzNBaWdfekpYc0lZc1RLdGF3R2lUQllMUnVNMTBr?oc=5",
-      "fuente": "NewsDigitales",
-      "fecha": "2026-12-12T09:19:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "La primera crítica mixta de GTA 6 aleja aún más su puntuación en Metacritic de la de Ocarina of Time",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNajN4Umh1UHJtR1JVRHBpcXZOWmJVVkFwOWxWYlpyLVQ5VnQ2VENvTXlmSjZwa0hxLWtmSDhEOWpLczBucjJqOWpHTjdHS29pUWZ5aGIyZEhGRWNSZm9XbHVLMnM5a2ZISlBjNDE4aHpYSHMycFljZEYtYlJMTjNvQjFhdVNiQ2djcmJOMHNKd0xIenVnUVRHeTdzd1YwRXFDdnBwcHRKclhUQUJjTmhwM1h0dTQ1SGRFOTU0dldNV1kybDZMLVVHanpRcV9vU1laU21TQUFhaFdUVlFpeEE?oc=5",
-      "fuente": "Notebookcheck.org",
-      "fecha": "2026-12-12T09:18:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 ha hecho justicia ganando el GOTY: Arthur Morgan y Red Dead Redemption 2 por fin tienen su redención",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeDNzYVZRRXZZaFhEX3BSNEowNUJKbVd1WlpYWFFSVXJoRDBDZDBsemxRZDBfYk9HcVRsRmRWd2YzSUt3cnFzM2VieHhDaXczNUpKY3JiSGUtQzFvNUh3Ykp0aEZkdEc0MU5iWUxpOEVCM05UV19sS3Jsb0hYUEI5UlRlTEdrOUNXVjQwTVR0WVBUU0VVZlUxZVF3Z1llVDV3eUN5eFdlWG1CNlpDUzRYQ3JlZnFFdElNR3FyNGRSZXBQTGY5eUo2bGF4c0VDX3lRdEVRdUtzY0pFa3JNUHNyN3B4ZUtvNDB3eWNVLVhB?oc=5",
-      "fuente": "Hobbyconsolas",
-      "fecha": "2026-12-12T09:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 te deja arruinar por completo uno de los momentos más esperados y épicos de todo el juego",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbU4tbW5XaDBoU2NBYU90UGFWT2dQZnh6ajQ3dXhZQTQwa3IzNFF5QkNTYjhyUi1FS3VWeWZ1TE1na19qSHZibFBfZktNRkh0WDlJaGNDcEJaTEEtVTVpQmtRNWRmQXVhM0otSWlmWjJ5SzlZVXVnMFhRSHJPMEZGVThFLTdwTkV2clAtM2tUT1NhbUx0QXRnNU5ya2hYWVllUk80aVdfdS1FbXhXUk8yVVBkdzI1NVQxS0gxeGVjQmFtU25IOGdBUFdIOGlfVXVHQlJpLVRmQjFsSEU00gHiAUFVX3lxTE1yaWU5V0c2OUp2WTRSMTFXRTR1YmI2ejhQMy1ZOFVFaDJBNjBIWnpQOHJIbkVlVnpyajNOeXMzV3hNUUFWZ2ktYlVSVEN2Wk03TmMyTlloQ2RsNnpLU1FscGFPLVlrQ1pMb2pfekl2aUNoRWRhUUtTLUdPNjRpZ1hYaklPemoyWXB2R0NidTBCV1o3bTBPQmtBSEl1VVhpRnREVXZDZzFqOFJZVmE2bkhKOXRTRXpnNVZmQjlUTFpnbGZ6Z2l5UUlVbGRvYlhqcWwxby1samdOLTdVNGVzUFI1RXc?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-12T08:15:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "“GTA VI” obtiene nueve galardones en Game Awards",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR2JDUDAybUVnOXRpXzFwYVp0eEJ0ZFZrTFMyRFpmcFQ2Qm5MeURiSk9rWnVnYjZBRmh1MHA2Uk9GdFdEOVlNZEJOcFpja245TE12Nm8walQtam5XTHlsTllhUnZpQzJJUTFjR3A2VlVENWc5ZGk3bFk3SUswUi1WbDFDZEhlR0htTV9pc3hhbWNmZTkzSEpzZWdJM08?oc=5",
-      "fuente": "Diario de Yucatán",
-      "fecha": "2026-12-12T08:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI tiene trampa: Rockstar usa el tráfico para que no corras y evitar que tu consola sufra",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EN1hILXdJRGs2UEpBUm84N3lkSDdpclhJVnZlaXdhOXkwSjl1RmR5LXNadjVwLS1mRTJsdW5aX1dyclUyU0ZLS29RWV83aEFtT3l5YUd3R3k2QjlfUDZQakNFcmpDOUJHdTNGSl9Hb2pNd2tQeWlnbXJGYzc?oc=5",
-      "fuente": "HardZone",
-      "fecha": "2026-12-12T07:57:29.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 Leak Recap: 90 Videos, 1 Statement",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXlXcG5UNDdTcVVGd1NpSGNYTm51ajg4b2J6U1otUXV5dHhZYVZ5bGVMM1l2YzRlelNGODU1RGQ5UkF6WEp3U2RPV0pQdHZxODBJSmpjVEh1VzFqNEpEXzY1SzcxVkxzNW5NNGY4d2l3NndpTlB2THNma096cjFHQ3VWVzVOek5wZ2haVU8tZnk2Zw?oc=5",
-      "fuente": "shattered.io",
-      "fecha": "2026-12-12T06:20:49.000Z",
-      "imagen": "",
-      "categoria": "Rumores"
     },
     {
       "titulo": "GTA VI llega el 19 de noviembre de 2026 a PS5 y Xbox Series X|S",
