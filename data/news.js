@@ -2,8 +2,62 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-13T08:13:59.667Z",
+  "actualizado": "2026-12-13T10:40:39.682Z",
   "items": [
+    {
+      "titulo": "Cómo activar la misión secreta de la policía corrupta en GTA 6 y encontrar una escopeta exclusiva",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb0o5Ynl5b282VDdvSUI2U095Rksxd1htUkFUd2VDWDFiSDROeHVlQWJCVEhpUE03R2pWc3pQZ2QtWXlYSU9LSFduMnVSRjU3a1gtWlBjMjhYZjhEQlRhRFdWYTlJUFZKMmp4VTM3Y1RpWHpxWHRUTmd4UDk5R21pM3RObVJteUxWSHZKRl9vRXljSThRZlhJb2ljM3BxcVB1U2t0UVdxbkI2bFlTUHpuNUtJSUd0Y2ZVa0ZiRTZuMUxfMHVleVlleENjNUI0Rll6WXJUWTBzMA?oc=5",
+      "fuente": "Hobbyconsolas",
+      "fecha": "2026-12-13T10:00:00.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
+    },
+    {
+      "titulo": "Un actor de GTA 6 graba el momento en que le cuenta a su hijo que sale en el juego tras 5 años de secreto",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUFYwT1JuRVQtTHZTNFo0RHZtQ1NLRU9xVTJZemNiYVA0ZFA0Y0EyZE1Qa1JULXM4UUl5T0VfY2QyY1NGc2R2WjBRU0lzQUdQQksxZ3liRmxKUWYzWHgzd1RlUXdsZHVPNnVuN1BtdVFuRjNXdTVtZlVUWlNEdjV3TGFPVTFlTWc0eHZhdTdvVmwzRnRsWnFKVDNmOGgtay05RklyUUVGTUFpU01XMVl2dTRYb1hvTEF5ak40SjR5NjV3dDJCX3VDQkNMN0dUYi16ZnZTd09SeEZ0bkJkaUN4TkRuNDJFZ1FadXfSAe8BQVVfeXFMT1pzdXBwUG5LbDl1cGxmVmlfakI2QkU4NVdoQ05RR3R1a0xGMkFBbzdpaXdlS3JfVS0zQXhyMTRCVEJSTzdlMUc4NFJLY3FYYm12LTlabzNOV2ozMDFkZ0h4d3F2NU9HN21rQkdSMUIxZ0s3eEgwWFRfUWRnaHp3WVU5NUJQdjduMWlsZnZQbUNYemZIYXJuMFdiMnBqY0haaVZvUUoyYlhmNUdmRmNKMl8tLVUtSm1VWFdEOWxXeXI3aWxVUkVDVGJxY1FwSVJNY0FnOXFCQWhnMTBmMmxuOF9zNDJpRmE4V2RJN1JNVUU?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-13T09:45:00.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
+    },
+    {
+      "titulo": "GTA Vice City funciona en el móvil de GTA VI gracias a un mod",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdklpLXczdEMyMFQxS0M5X1U3TnpPS29XcExaLVdTeFdMVHNYNkZmVVhwWGZvdVdzUVB0LU1tcGlxVllKWlJwclIwTG1zbThjbVR0QWl3Wk9Sai1JWHJhUUNaMzNPV2ZYNHZKWklETV9MVFc1R05MdW9fYmhmZDNXMkdLaW52Nm9rT3lWMlNUbHA1OTJQMFI3eA?oc=5",
+      "fuente": "Fanáticos del Hardware",
+      "fecha": "2026-12-13T09:23:13.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "De Puerto Rico a Grand Theft Auto VI: la historia detrás de la inclusión de “Sin Dormir” de Slow Jamz",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTmdGOGFXQ3dVOFBsOG9jOXNTbGZSeFkxcEs1eUNaZ0dINktRTEpLVDBuSWp4TTZ4NGt2azRsNU44ZHhyZ2l4VXRObWdQZkFmZXBVX2NXNEZkNFhObXhFQnJoWERpLWxCYUVvbVhHNi1aeWNBajc2dENkbjZSRUg2akxoVS14VUJzamZBMmVXaXVvcVNFWXF1UW8xNGxMa1l5UFp1aTlBYTFBZHMzTTBCd0lac2VQRzE4ZkVMM0std1c0Wm1FZEZLS00xVEtGX3EzR1FSRjlJblhSeldFamlRZTZnYXExWlQ0WTI0?oc=5",
+      "fuente": "El Nuevo Día",
+      "fecha": "2026-12-13T09:16:30.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Rockstar dice que GTA 6 parece casi infinito, pero que cada encuentro se percibe hecho a mano y con alma",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV05WeXprZmVVbHFTMXRQTTUwMk1LRERXYTJhdUNIak5IbHA4S1BJTVZkR1phZTU0NXhNbDBKdFZEU3FETndaMmFLRlZ6VXFkR3VCZnFLdzRrZktScVhPcU8zVWpoZHh4YzVEOU1CN1haOWNJWkFrZ2dENEZMYUFZZXlmT25fNWRrcmt0bk9oYmtaa1FYWVQzYTNwNG42ek1sbVRYN1lfTUM0MjdCMWtYVUNXeHpkQ25FOUwtdm1tSE45YllfaTVfQ1ZZZzdoQjhnQVJVRDlFOUJXcmZObW9DWmh2N00xdW_SAewBQVVfeXFMUE5WMHNRUUk5SmhFejBVY3BqRHZxOHExOXgwbVhLMzR6TUhCWDZWZnhyV1pOaklSelU0S1NkR05IOXFBaVNrZno4bHVMN0FMdUpUcUg3bjhvVlZCV2RPeHVwREtNY0syU1FESS1zaEVYSXlQT3BFdUxKN0RwUmN4amZFaTg2ejdmUmxZQWZuRmszUDBVdTRfNmxxLVFxb05ZaUIzYU1BQUVVQ2Jkd05Kc2F6S3JiNWRyVTQyMjJDOEphNGhZNDgtVFJVZXhZalBNN19FUlZpVDRXY3U1VHBMVW5OSHZZb3RPckVvM0g?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-13T08:15:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
+      "fuente": "Huntress",
+      "fecha": "2026-12-13T07:28:49.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "Grand Theft Auto VI: las mujeres que encontraron su libertad en el caos de un videojuego",
       "resumen": "",
@@ -12,6 +66,24 @@ window.GTA_NEWS = {
       "fecha": "2026-12-13T07:24:14.000Z",
       "imagen": "",
       "categoria": "Noticias"
+    },
+    {
+      "titulo": "I spend all my free time playing GTA 6, but I don’t neglect real-life chores thanks to this one hidden feature",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSzVHTUNNdVVud1R4cTJPTnAxZzQwX2g1bXd2eFphSU9IMU5hTUdkcnpsVGpwSGtuYmsxd1IzYmRyVXFYSERqUDhubWU1Z216TGlYaUxndmY4bGNQdlVPRHIzOFNtbnlmbW5jb3pIdGFGRWJWRkZNSDdkcUwzb1hLRko3YWZpRUtkWWZtVmZfc2otMTNXYWNZT25UVEpSZU91QkF0Q2hBN2tkclk5Yml5Ny15Z1hSclFzb0JreWpucWwzYUlsYVNsYjlSY01YbGFGWnY3ZHJrQVI?oc=5",
+      "fuente": "Tom's Guide",
+      "fecha": "2026-12-13T07:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xMmZwU19wQjFMUG9oMEhGZzZ4OWZOT0stcWhRd3dyWU9jbmtDY1M1MnJBS1R2N3VaRVh3aEtnMnhtVGtRSjN3SVVNdy1acS0tMEJYUTR2SzN6Y2RsM2dqaHBCWldvQ2haSkE1WQ?oc=5",
+      "fuente": "infoq.com",
+      "fecha": "2026-12-13T06:31:29.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
     },
     {
       "titulo": "Están suspendiendo cuentas de Xbox de jugadores de GTA 6 por un logro de la historia con un nombre vulgar",
@@ -32,15 +104,6 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
-      "titulo": "De Puerto Rico a Grand Theft Auto VI: la historia detrás de la inclusión de “Sin Dormir” de Slow Jamz",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTmdGOGFXQ3dVOFBsOG9jOXNTbGZSeFkxcEs1eUNaZ0dINktRTEpLVDBuSWp4TTZ4NGt2azRsNU44ZHhyZ2l4VXRObWdQZkFmZXBVX2NXNEZkNFhObXhFQnJoWERpLWxCYUVvbVhHNi1aeWNBajc2dENkbjZSRUg2akxoVS14VUJzamZBMmVXaXVvcVNFWXF1UW8xNGxMa1l5UFp1aTlBYTFBZHMzTTBCd0lac2VQRzE4ZkVMM0std1c0Wm1FZEZLS00xVEtGX3EzR1FSRjlJblhSeldFamlRZTZnYXExWlQ0WTI0?oc=5",
-      "fuente": "El Nuevo Día",
-      "fecha": "2026-12-13T03:16:30.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
       "titulo": "GTA 6 Online May Be 6+ Months Away, Expansions First",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWlXMncwa3JVZl9ILXZydXg5SmxjTFpCNFd2Z3RaQmxYaVZVTGFXSXIySVJuNklHRk5uRlkzOE9CXy10S0dzZV96RklJUm5jYk5zSFVlY2JlVndYb1BtWWF2eXdRYUg1ekNva0pHWkhlaHE0RnB0S19RNktyTUNzQ0thUlVUOW90UnVMbUVWYmp0QQ?oc=5",
@@ -48,6 +111,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-13T02:36:14.000Z",
       "imagen": "",
       "categoria": "Online"
+    },
+    {
+      "titulo": "GTA 6 en Argentina: precios Standard y Ultimate en PS5 y Xbox",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUWpaejlGZVVUejFzT1JpRVlvNW1ia3djM0JRc2t6LWZya1pydjNXaDRIZ2JPbnI2aF9kdEFGZ2licVc1NzdmcWJMVmVvMVZmaWVBbHlwS2pJa2ZEU2k1UXM3UTN3YTlteXp5eFRXbzZFMWlSX3VEVXppR2diU1ZiOFFWZ3hvRkg4YzRJRW1CYnVuUTRMZExTSnVkZjgxOWdPSHA1YzMwbHd5YTNkSWFwdw?oc=5",
+      "fuente": "» Cholila Online",
+      "fecha": "2026-12-13T02:19:56.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
     },
     {
       "titulo": "iOS 27 Runs Inside GTA VI’s Phone: 3 Games, 1 Browser",
@@ -622,78 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CWm4tNWlUamxON09jbmRHeGI0N0JtYkR6aDVQM2dPUzMwRjEwMk1YaE43eDVqSldmUVgyMlFpMm1wNEl0WU5oMk1IU3QxU2xiU1l3RTI4UmZlMmh4cHg2Q3dxbzlYb0pIZWc?oc=5",
       "fuente": "Vietnam.vn",
       "fecha": "2026-12-12T04:22:30.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI gana ocho premios en The Game Awards 2026",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE82YUVwMHpLc1VUYTB0QTRXNFVlZUdNOVgtLXBuRjJmVWRlOVMwSGJTbFZKZ2xYZ29FQXJz?oc=5",
-      "fuente": "Howl.Link",
-      "fecha": "2026-12-12T04:22:29.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Grand Theft Auto VI ganó el Juego del Año después de retrasos y una filtración.",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53MF83b2cxWHFJUExaUXhVWHMtbi1sSlZ2ZFhoUUhyNTh3SVFaTVg0VUVKTGU0TzhwZGMtRUlsU3Z0UEQtQ0JrM0xoSnZ1aUpEc0dyVnNqRlRqMkFrN2c?oc=5",
-      "fuente": "es.qz.com",
-      "fecha": "2026-12-12T03:58:09.000Z",
-      "imagen": "",
-      "categoria": "Rumores"
-    },
-    {
-      "titulo": "GTA VI ganó el Juego del Año, y los Game Awards tuvieron más grandes momentos.",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNSTZBUEhJU2tXQ0ttMUpRVnFLeS1lRTgybXBRVjhyNFlsNmV1TzlJeF90OFp6QkxiSTZ5MHZvZm1nZ0p3OHV0SzgtU0VUVG85NjNRYWRCMnFBTVRhaEtkMXQ1TDU2QQ?oc=5",
-      "fuente": "es.qz.com",
-      "fecha": "2026-12-12T03:50:24.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 has already started teasing what comes after the main story",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qd24xZUFXN2lRb3hXcXRPdXRnNFdrMF9PR3JlQTVhQVZKb2cyR3Z0ZFo1VHBJTlkzUWtZQkdFdFlzaGR4Z0lsaWZWcnFmQzV2SS1CNU1wbTl3T2FucDJtQWpnSFRXbnQ4S1M0dE43clhOaVls?oc=5",
-      "fuente": "GAMINGbible",
-      "fecha": "2026-12-12T03:00:01.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "[VIDEO] GTA 6 Players Are Finding and Restoring Abandoned Corvettes, Including the 1964 Coquette",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMVRvT3h6OWRYUWZqZWVNMUtJYVhkU2ZaOThxWFNxMjZlOUJCU3VrN1dLN19hdEcxeEVvQm5iZXVKaHhhSzdWZnpjbmZoVHhTS1JBNW5iNWdMeGg0b05UdkFLU3VIbjkteDNOX2dWVFN6cV9TQ1poN2VCZ000SmRkOXBpWkV1RkdzZ0NDVmN1ekZmMFAtQVNOek1kYmVQaGNFdllFTFBPU3RQRFpDNnhIQ3J6OHF2dkM0S3F2bTBKYkJ1QmdFVWFVNkZXQTZvajhBd0VZ?oc=5",
-      "fuente": "CorvetteBlogger",
-      "fecha": "2026-12-12T01:39:32.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Enterate || GTA VI se corona como el gran ganador de The Game Awards 2026 y conquista el premio al Juego del Año",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZEJLelNHdktMNGNjcF84cjlzd2ttM2pOeDR4cUNhOF9XemJzQXNkQnRJaGtIdWJyZ3ZTVEhsT29pUzZfVGtkQ0hUdk9tLVR4ZGxqc0M2T3JfM1ZmZFIwaWtKUlNCQTUwSUx1VUJodnQ5bGFHWks2QmprbGRSR3c5NTM4UUZzWDFVa25ncWVwWDJrWW5wN3ozZnRraTJ4WTBRYmJZYmh1Q3ltUGtRQUFnQnN0Y0RBTEFHTS1PT3h2Q1h5clEwTVJHYXROTkdCU0p0VDJCcnh1TTBXTWx2S2locTBR?oc=5",
-      "fuente": "Grupo Marmor",
-      "fecha": "2026-12-12T00:54:28.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Grand Theft Auto VI arrasa en The Game Awards 2026",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWo2cjBaOFZuOXBKTDdZdFItSTd2WklyZjZhUzBUOWo2SDk0bFlFQ1ZFbUpSY3p0Rl9mb2FpWVVFRC1vUW0ya0pVTzhMLU43N3ozNWhtSmwwcGxpSUxhd0UxbUkxYW5CZl84YTBIWm5GLU1iclJaS0UwNW5mNWl4ejlwNVFMTUVqREVv?oc=5",
-      "fuente": "Quintana Roo Hoy",
-      "fecha": "2026-12-12T00:23:24.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Modder Puts Working iOS 27 on GTA VI's In-Game Phone",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzdVlMSFBOUVdud0xTdFMxSThGeG5YR0ZSdDZGVGJfYnRNTUpoOVpzQkNSU3plRDZtdlZGU1V0X2tlVF9DQ1dINmQ1MHVSUGJGN3hmbVphZ3hIQlZYLVphV2pydWk?oc=5",
-      "fuente": "MacRumors",
-      "fecha": "2026-12-12T00:17:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
