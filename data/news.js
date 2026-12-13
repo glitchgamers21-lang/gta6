@@ -2,14 +2,59 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-13T16:19:17.382Z",
+  "actualizado": "2026-12-13T19:27:08.980Z",
   "items": [
+    {
+      "titulo": "Jugar a un GTA dentro de otro GTA: consiguen hacer funcionar Vice City Stories dentro de GTA VI",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdkpMcGNmN0dObDFkdmtJbnQ3UTA0YmlZQVdocklxQUNBZUpacTZSQTVuWXV3SVRvRW93eEItZTR4YzVrZEltNEtxekVqNG0wT0NTYzZGU0pwb3dudWZCX2tMclNmbmJsWXVaUFpDam1xZEJvTnRtRHVpenNDUlh2T3R2NkV1OGJJMVlpbVJaWXR5VjNMVUlOVDFobDdwOWxUTENCdHBETVZvT1l4ZGdfZ2hGMXphYzJtVi15UWxFM21GZGtPNUZmZ2NPMGc4aTN1YnfSAdcBQVVfeXFMTkVrLW5BZWdiVC1oSHZDekxCWWNSZzZXSEJIX3E0bHRvdkRLRHA5RGt5LXpkODFHbnNjcEE4TnF3cDFBSk03OGpKRlVldE56Zl9WOWFfYnp5R1Y4VExtTVJoY0haNGRtZ1lINWhCNDBEcU5kV0lKNXlUcGM0Z2FWYVJXSHpnSjlNQXptb0dJMG1nQ2MxdXlnTGxiZ0hxbnpkRGtPQjRTdmZzVjEyRHRCZVVPbDh5emxRTTB4YzNuRHVYVUlucHU0VnNYcklnNXktUUQwTjc1U28?oc=5",
+      "fuente": "Areajugones",
+      "fecha": "2026-12-13T17:13:56.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Injustice 3 costará más que GTA 6 si quieres desbloquear a todos sus luchadores",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTlJYVk1nOVZqOTFBOEw5M21UU05ueG5TVS1jUV9jR2l1YVNMUFRkSnNwM3JpSGlOYjVGeUJsOVVzbkhEUThSTzcyLXE2bFA1REZ5NkZRbHFXOFg5MkVyeWYySEQ1MWxhM1puSkM0cVlPNW9PdXUxalB1VzlkOVI4b1BndlZNMVVieFF0NUpuX0xjNlFHZlNsOHlkdXJ1YW50eTg4alN2a1JWSHVYUDVTYndSYVNhc2lYQlhBdlIwY3VwZFZNdGhVMWs5bjE1UEhQVkJKRUNDNNIB3AFBVV95cUxQOFdnaE81QWg4dmd3WDVrTl9NX0NQUEQteGdBcmZuWjhvTzI0cU5QYllUdENaUTZDRFVyOHk5cFV1dG01VC1NdWFVLUM2SnFDdy1lOXNnSnVlVzF1RHB0R09GLWZQV0U1QlQyWktVQVpGSTlxUS05YXR6Q0QtamxReUNsdFE0bHVaa1g3bUVzWG5QSmlMZHFTSDhsLWZTYmhneTZJSGZETERXeEU5ZFVxRnN4V1kxVVRRWkVwaHkxZDZjZjhZUzlaT3RfOWFsQU9yYXBLd0pJQlMyc0Qz?oc=5",
+      "fuente": "El Informador",
+      "fecha": "2026-12-13T17:12:04.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "The Weeknd lleva la estética de GTA VI a The Game Awards 2026",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRRkhOemFMOFRSbl9xLWZqbE9zTy0zR3Q1cllmcGhKVnhVdXBlQTZXY1ZqUnR6VVJZQUZDUVBPNWhva0JHdkc2X2pMY090MWNDWmEyX3lEcDBUbjZKLXp1YlFlZ3Blb1BEMTk1a0dfeFUxX00?oc=5",
+      "fuente": "Mercado Negro",
+      "fecha": "2026-12-13T16:46:03.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "No ha pasado ni un mes desde el lanzamiento de GTA VI y ya lo están culpando de un tiroteo en Estados Unidos",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdzBTYkFoY3Z2bUR0OWlxX2s4R3lGX2FwQnRzZTJpN0ZuR2lmUUd6WGVObloyZFh0WHZYeVhJQkRISUtUUjh1WjZxS3RyOXprUEFwdXdhdkpsdlUwNzd2OVJaZ1QwMVBiS2x5SjVIX1VxWGpXYy1jQl9LdDhMdkI5bUtjcl91R08yeVBZSGExNjNMT1dvUi1ZTGRsYzk3bHpreDJhMHBoekRyWENVcUFGYkZBUEZwOERtbFBFQjVDMXFWQXRvZ2QteV9nZFJvNVM5cFN6QnFuZDdoM1g5YkdvcFptOW_SAeoBQVVfeXFMT3RPa2FDMldRc0NjR0FvVWlxRkFoRTBsYlVELVdjTW1LTVIwamZwSG5xdTRXaWJEMFBEYUR6YmFXS3dTM3JIMHpTamc3UWxLOEJqLVVOUzd1WkVhbGFTREhXaHlieXlaN2U0VVl6MW40d0VveXBmbU1tVGcyc0VkZXdhQ05iT2IwTjBGdW5fTnZmNnJDeFpVaVRxa1djTWFqZzJDa1lZempqV1M3bExQcFFkRjg3RnN2c0pVTWtwM1AtV3VPSDE4N2lXdXZUN0licnRITGRWS085QVp6TmdsTkpoOW5RQVFBR1dR?oc=5",
+      "fuente": "Areajugones",
+      "fecha": "2026-12-13T16:33:36.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
     {
       "titulo": "GTA 6 en PC corre más fluido con el Frame Generation de Intel que con el de NVIDIA, y duplica los FPS hasta en una GTX 1660",
       "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSkdqd3ZUTUJ2M3ZwdXhLSTRZWDZwdExPdjNXVVlDVmpycnFHZm92cDJLV0E3SzloM2RYRWNvZnFfbEJYQnlHTlJhbWJCcllFVGRaWHNRZlQ2MTRJVnVVSEUycVMxdngwT3RHVTFXWkw2VzEzM3BSYzhwWjAxVkhhRld1ZnJzZ1VvWEhXOERSQ1RXZmtjcmVQeTVoUHl2UQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTzZHVXRRNVJtX2cwZVV4ZzZ2NHI0VlhVUV92SGtRWFVmM1NQZ1QtcUNFSEprYTFEeGM1UzV6STR3WjNmNVZoSEhhTWFXTGgtbHhKeW1JZ1E5T0tzUnFLNG5Ddl9DSS1sMHdUSjB3bWRIaVpjU1dpOXFJd1ZXajR5d2FPYzBKZkxnTzhFMVIwcHlWQ3NWcVlPa05QSmZ4Zw?oc=5",
       "fuente": "Tarreo Gamer",
-      "fecha": "2026-12-13T16:15:26.000Z",
+      "fecha": "2026-12-13T16:21:06.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 hides a rare, free car you can completely miss in Chapter 3",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmFlVDZUd1pKeGVnU3N0VlUwYlZaZXpJWXpteWk3VE1PV01aVmR3NDZmal9EMzlUWnlKN05KcFl4Q0hVRm5HdUtjMWh0TWZ3Z3VqbkZEdEVDTXUwanlLNTRNVy11anJ5SmUzeV9FVVdCZi15b3M5THY0OXJHSVpJSWJyVjg2VXpFM1FhdExDWmxTSlFKaGNzaW53?oc=5",
+      "fuente": "Mashable",
+      "fecha": "2026-12-13T16:15:20.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -54,7 +99,7 @@ window.GTA_NEWS = {
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiZFVqRVp3Qnh1WFR1Z1oya2ZZcElpMUhDODA4Qk9BSXUySXl5cXRKeHZfdEVxNTZweFBzekNPWUdmcEZMaFY3dl9pazB3Nm1ELUlUR0tGUkhNTE15QTFhZ0FURDQ2RTlGOElTejhIdWdJX3phS2NQWg?oc=5",
       "fuente": "Tarreo Gamer",
-      "fecha": "2026-12-13T14:12:17.000Z",
+      "fecha": "2026-12-13T14:15:03.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -95,15 +140,6 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
-      "titulo": "GTA 6 hides a rare, free car you can completely miss in Chapter 3",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmFlVDZUd1pKeGVnU3N0VlUwYlZaZXpJWXpteWk3VE1PV01aVmR3NDZmal9EMzlUWnlKN05KcFl4Q0hVRm5HdUtjMWh0TWZ3Z3VqbkZEdEVDTXUwanlLNTRNVy11anJ5SmUzeV9FVVdCZi15b3M5THY0OXJHSVpJSWJyVjg2VXpFM1FhdExDWmxTSlFKaGNzaW53?oc=5",
-      "fuente": "Mashable",
-      "fecha": "2026-12-13T13:12:05.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
       "titulo": "Completa un Ironman en GTA 6 en más de 12 horas y se queja de que había poco público y no cortaron el tráfico",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMEZuQ2ZCRGtQWEptdmxxbWlmSmdweG5RakZlVmtiZ0NMZ2hIcnZ6VW5ydndyQW5CVzVQbXE5UUI1bDB0U3d3dHp0NXVMcEdZbmVHVjQtZnhCbUltRkdBcDFRZDZQSU5fMDdiMmFJX0htSFMydzdTbDktUERXRXFNelpLZ1NkMkFCeEFTWHRwMTVoQTlqR2I0Q0I4Uy04eFlodGVGNnZKekpuclE2ZFVfaWY4RzR3bFhHb2NBaHdwcm5NQ084bTJDUGZIZTltX1g5SjNhRjVuRkFkNDNSZlh5WTlzRFJpMXUxc0t1azZCTdIB9AFBVV95cUxNcjA2aFBtUEtRMkVWajJTVHA2Q2xJVGNvUVpuRThUZ2VTS2VhLWtrbHRMUTNGWTR2elZNZy1TMGJWZUg3d3RJY2VfTy1UdkxOdTdObkQ0UUw4THVzSmQwQWdFcTRtb0htUU84bWtDelpUSVlPZnllc3JmbEo2S0lEcktLbVNPQ0ZVdHhlMF9vR0xHbG1CUEdKRWo3WkFKcG5vMVFhMlNFckJxTDc2TW5fZF9FMGdvYmxQeG5ZVElfUWE0dE9LY1B4bU82M05rbE8zdDA3UU4ta2NFcFVmb1Q0Vi10eElhYUxFX1dwRGcyWERRazJN?oc=5",
@@ -140,7 +176,7 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
-      "titulo": "The Weirdest Part of GTA 6 Might Be What Happens When You Stop Playing",
+      "titulo": "GTA 6 Has Players Experiencing Something Bizarre. A Psychologist Weighs In.",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0Y2l0WWpDcUdjQXRGQUdhakRucUtMTy1za0dEc1hfQkdnMS1PQjVLLUNGaEgyX0JNYkVpTVU5LXRsbFdYb1ZOUGgtbk15VDZYb3JXZVpKRHRlS0prajZSRE9KdWdUM1lOMll3cFlzXzVjMjFOelNZ?oc=5",
       "fuente": "Slate",
@@ -165,6 +201,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-13T09:45:00.000Z",
       "imagen": "",
       "categoria": "Trucos"
+    },
+    {
+      "titulo": "GTA VI conquista The Game Awards 2026 con ocho premios",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JUlBPX2hUNVNWTXhNODhnUC1yNEstNEE2b18zZFJDTk5pOVlWMFFxMDVIS3I1cTI0UDRxQU1qdEFBWlozZ0FjUzhHOE1lQW1TakJXMXozcTBUT3BObzdHcDBzbmFMQ290SE5yYlhaT3Q0ZTMyallV?oc=5",
+      "fuente": "Mercado Negro",
+      "fecha": "2026-12-13T09:30:34.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
     },
     {
       "titulo": "GTA Vice City funciona en el móvil de GTA VI con Pocket-iOS",
@@ -651,51 +696,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-12T11:15:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
-    },
-    {
-      "titulo": "I added a GTA VI mini map to Android Auto; it feels like I'm driving around Vice City",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTVRUUjM5SW51YzViUWRNNlJSQjlZSnJZN0VFMVM4aGk3Zkw3OG1mX2JqQTRESHlZTzBPSGJyVlU5SXlGR19HeWdOcXZZb0Q0RmJ3MVpRczQ5eVpXdG9oLUZjaUhGUkNHVWpmTjVWOU1DMUJrVGc5NzlMS25xZUxoUWdVdHlSQQ?oc=5",
-      "fuente": "Android Police",
-      "fecha": "2026-12-12T11:00:10.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: Los mejores easter eggs y recompensas",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVRHUmhHYlBkbndHSWp5SUFxaFVOQzBVNWZoX1BRY0UtR1d1bVJILWFnNF9aUlVURU12bHc4bFZtdVRERm5zUEN2SlNNcnVfZVNyVzdpajBZYW12cjVGMmFtM01zRTdUSy13bWlGN0E2cUpIVGhxNG5rWWtCaWZ0eUhZc0RnT1ZMSmJ6U25PeExBV3lfaF93OWoxeHh5V1nSAaQBQVVfeXFMTjhTN1BfdlZ0clJGYWFXS2RBbEZVVEw5Q0ZTaE04N0Y0ai1Rc0F0S05Oc3FhQnJ5UEl1Um11OWhsX2V1NTRTTmdBV011TENqVTdpVk5ETDBzbWItVlVwRjZZMXlxWlRyX2pCcXF6Q1owOHVmX0tGaTBLZ1RVb3g3ZWpJakxBcWNCRTVlUzllZmNZTmtxVndQUVdQaV9DeFlaMFB2bDI?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-12T10:55:13.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
-      "titulo": "GTA 6 - Cómo encontrar el easter egg de Bonnie & Clyde y recompensas",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlFxUVNlMUU2NnVTVUdGeGw0dXBFaWpsalNiNGFsTkNtSG44dVJWV3BzREdQeFNTWHFyMThRRXRVQWRGenhrei1pRmJMc2U3Mzk2ekZ3RXZvNUJPSnJ2cEZ3bXBpZFJzdjVLbmI2bGNDcDJhSFQxemhiZ3VZS1VWd013ZGVnby1VRVRGTmlabFdwTGV0NDdJU0pxVmJLazRp0gGmAUFVX3lxTE9hTVZKLU9NZ1FjNFpyR3dZNkRSMHBWQUJxaGRuWGptVnV3d0c3RDhNWkttUXd4NWU1cy1HWTAxRDY1eUYwQXUxc3dtZXZwR1QxeEFkajN2VUc5TVVuUk9wbVp1WlRIZE9xTmhNR19fWGlvYVNRbEp6OTRRRUdHcGNfeFZwS1lmdmpEbWU2UXZFcmUtYXZDb0xTTWtNcHZDN1lNQldOTnc?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-12T10:54:29.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
-      "titulo": "GTA VI habría conseguido en solo 21 días lo que GTA V tardó casi dos años y medio en lograr",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUUdCZkl5RlZPZHZNQmNkQWswZWhxU3lCTWdrdjhEOTRiWVdPQ2pSQTh3YnZRWnU2bHFOMVJ2SWpOTW1fd3VMNUQ5bll6UDZtcFZ6QzRBeVMtN0NRb05NcG1XeE90WXhocmpmQTZ1M2ZWdG1Wb2szNHBqWk5kbDQ0Wm40Z0NXQXBaTmstVkJmWXQzZGpqN3hWYm5NZzRyWS11YXoxZ2NWUFp5WmJJZ2p6bXBWb01lallSa2d2UGJNQWthY0RMSzNPUGZCZkJUZ9IB0wFBVV95cUxQNHU4N3VoTXhlSnFjY0FoTnJWR0RJVDNyYTA5dmduZ1l3VWxOSlk4aDBaVjRoSHBYemhUOWtOVzBvdWRsamt3OFVKV3M4MWFvenVrREpxV3ptWFRzS2U3TVdfS0VYNTdJaVFQR2lGWGFDcUxibGJ4a3VzaTN4MEVLYms4TUEyNndrcXZ3NU05T0dpTk9Ra19CSzB0MWwyRHppV2F2cFBiUlIzak5PaTQtd0pPOEgzWXQ2WGpndlRHN3dfZ2JBVC1qLW1mQUFNWTJqaXR3?oc=5",
-      "fuente": "Areajugones",
-      "fecha": "2026-12-12T10:37:08.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Cómo conseguir una cámara de fotos en GTA 6, uno de los objetos más raros de todo el juego",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeGp0Zkxsc1lZRjl4a3cyM1p1RGlCR2VtY2tiVHhvOUM4cEd3T1ZFYTJEWjA4cDZUbjBsS01GblR6MXhoQi1kcjQ2alY5MnJJbmVaeWc5ZVgwdEYtbXIwMGpnQXA1eUlTcFRQdklZVHFaS1lDSV9PS1hWYlZPazhoV3VjYWF3YU04SE5PcGxfbWZobXNIVGg1M2VscHpweWo5U09MbEJCMzBrbmQtSFlPbG8yb0xrQnBhQ0ZFOUxqWWMwNW52YUxaYUFZWQ?oc=5",
-      "fuente": "Hobbyconsolas",
-      "fecha": "2026-12-12T10:00:00.000Z",
-      "imagen": "",
-      "categoria": "Guías"
     },
     {
       "titulo": "GTA VI llega el 19 de noviembre de 2026 a PS5 y Xbox Series X|S",
