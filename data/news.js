@@ -2,8 +2,125 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-12T22:27:02.146Z",
+  "actualizado": "2026-12-13T01:57:43.065Z",
   "items": [
+    {
+      "titulo": "iOS 27 in GTA VI: Pocket-iOS Runs Safari, 3 Games",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRXFjMFZLMnRrXzBSZUZtVU5MYWJTSjZXY1dEQnhLZEI0cGRCY0ZyTGRBeXJJTE1YSVVnVDBsdEZ6RjFSa1V0MEhoREZxckh3anYtY3ZrSkp3V0dOeWludjNYMDRhbnNUSkpRY2FTSzVUOXpRbVBrUTdIZUJNWVNYcnBMNmx0Z05iQ3VXN1RJOHk0SS1oNkMxUFd3?oc=5",
+      "fuente": "shattered.io",
+      "fecha": "2026-12-13T01:50:53.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Ejecutan iOS, un navegador y un emulador de PlayStation 2 en GTA VI: juegan a GTA: Vice City y más",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQWtvSkp2NFpZV1RYZFVzODBiUV9uaVVUbGF1VVlxeVBrU2Y5ZFNZdUt0czBJbkZVZjBYVkhzNTdrbkh0UUwtMEN4Wm5FY0lsREJHV3lraFdFODkweThhRkV4ZUVhTDFBZEVqYUkxd1lGb29mSkJTazFKLVRCWmlfakw1UV9NaVVxa2FwWGlPYjM1eWNuVUZibnA3QnctdE12ejBuME5uU0Ryc18wMGFYZFppUkFiZzdXeWViakJqbHE2T0pjanNWTWd1eEpEUEtUWTJ3OdIB2gFBVV95cUxOb2tuRUI3Yzc2MjNhY2lqVmZaa3Y5T3Y4cDh1MkpiTU9SaE5qUG52dGxibTNXS0Vrb2RZNkpPOUZ4dTFMbEUyWllpQUVqaFp1TnNDZGJ2ZldjVk50blRnR1lHWmVZbW9XXzN4SVdSU0tJSnJWYTBDSWZmdm5KNDhHNjJEX1g1a1gwdG9kR1J1bmpJSl9MaC1OUlRDQWkxYklvQjFaQTJOcjZxM0FKcUtlUDM2TVgxQjFFZUxXeFRaamRnc2dTQ0g1Nm9pZnZETjc1bGJMSlhDanpkdw?oc=5",
+      "fuente": "iXBT.games",
+      "fecha": "2026-12-13T00:52:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6: Todas las misiones del Capítulo 4 y cómo completarlas",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0ZMVjBHNDFRS3JJWFRTNDFzTGthY1B5bDNwUFBhTjJYLTRQN1IwWUlhUnNmVzVnVy1xenBDY0ZHY0xKWlRVQ25Ec3VTVFNxU2s2N2wwYzh3TjRGQmE1NmxHRE9jQ2t0WHhRYVZrSFV3RHNLVDROcm9OenJzSXdGZnZHRWRKeVdBZDZGS3NFcEVMNmZnSTNYcE1JbXZKQdIBowFBVV95cUxPdkxCdVd0X1E3UjM4V2hSa3dsSnh2VkZ6SGdjeENOZ0JldEROYkVra3dfOFA4RnJhbzRFT0NkNE9aZXZfY2twd21KcG85ZFZ0d01uZzZjaXFhS1QtLTR5T2tOSDdZTmJfcjlhWGRDNmZSbE5iMzFuTHBibXpfM0s1N216dzhSNU5Gb3Eya2dpdmpuNTV3cEtsWDZOQ29YaHBqX1dV?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-13T00:00:55.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "GTA 6: Otra vida - Misión al 100%",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGR5cUw1RTdNdjhVQ1lWVjlCZWxEMTFHNDJCZkRwVHBWVkVYaHVDalNNbG02U3JWRXczYXczWG1BMUh1OE41VjNaQktkNjZOck9xY09lUXdMUGR4RnNkUHVBd05qQjM0amhhNUlKTGZ1bTVKMV9hLUNZd3Z3bGpReTZ0X0NTWF8zNEl1VnZLT0sxZXZkdnFrSGV2YnnSAaIBQVVfeXFMTzJ6dF9GUXVzaVo5ek9wMWxaaGZneFZtc29iQUYtRzRwZTJvSC1TeGFfbHIzSTU4ZTBOSFhnY1Y1d0dSaXZETk9LQlFmbjNwZUx0a09JTFJhejlqUVM2Ri1ra2FoT3RocURtdFVWY0pXbXhOR0NBVnl3Tlg1c1lPZHRVTy1rYlhnTWo3ejBIUDItSjdULVBYeV9NXzZPV3pySnJ3?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-13T00:00:52.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Acuerdo | GTA 6 ya está disponible con descuento apenas unas semanas después de su lanzamiento",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQXzVpMlRodFdESlR3dTVza1J5UTVzb2ZPTi1wS0FjbXBLR2VtQWJTSkFRUk1kTzVaT09iUFYybXBHSGwwMzk0cWxvY0Z6dURMSEE5WGk1cENzMWhmVThDMGx2dzlsVXY0OWFfRUxKSGNIU0ZRUW40bjVwb3hhR3JjdWZndnM0T2U0SzUwTDB0ZjB0NVFpemVtOEY0ck54SHpJUC1CTThSQUJqQ1I3c1UxR1hUYzRrQV8yRHdDSUQ3azhaUVJkYUhOUg?oc=5",
+      "fuente": "Notebookcheck.org",
+      "fecha": "2026-12-12T23:44:00.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "Un personaje de GTA 6 habla del DLC de la historia mientras un informe señala que Rockstar no se apresurará con el modo en línea",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPem1FNVdpZ2VzWTdaaS0tbXh2c0xUb3otak1CeTlFejdKeTVGbTRTLUdsZWtlVWlZU2h0MW9HU1hwR2k0V1BwTXZWMmt0X2JGbTBFUlhnNnVrRUVBRVVpbklJa0kzd1VHTE9EMXNNV2xaWUt4TEQ4NGdBcHZXVS1VMDg0TGZvd0NneVlYa2lfbGk2Um1tQk1xSDJjamVrMGZXLXRmM05NcXZuSTJvQzVSVzJNMGtwUk14T0VkTmZoM0FBdzlqZjJoR1kzTDhfaEg0N3NBT3pYeGhWM1V4T0IwYjExOTFkbWlXSlFvY0x1cnpIWUJscEVQdWg5QUpzN0d6a2pr?oc=5",
+      "fuente": "Notebookcheck.org",
+      "fecha": "2026-12-12T23:44:00.000Z",
+      "imagen": "",
+      "categoria": "Actualización"
+    },
+    {
+      "titulo": "GTA 6 Online: lo que se sabe hasta ahora de esta esperada versión",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUjNDYk05VURDTUpieFY4OTFQZ1l0RVdiYzJDNGpHSmZXNlh4cTlwMXg3Tk80NzI2RVJzaDJGT01JdHFuUGZ0bnNsSDctbFN4YTR6SngxUmdCM1JIRXZYOHBKYVNCZDAzSVE5Z0FMb2tpWEhONWpMMTg5ZVI2V3k2eXpwU050Qk1TN1hHZDBpOWFsOG5aRGtYNGl2NF9seXRlUjg5QWFuOWV5QdIBxAFBVV95cUxPN3JqX0x6WGVqWGEyajhpVVVoVUhtR0NtUnY2MXFuSUJBZFNXazFoZU1iblptNGRWVG1odWpNX2w1Vkw2TkxzTDkyOVhTUmFBMzc5ckdxNlEzVnNad0VJc1BFcDRUeHh3MHdRMURuZ0NqQkwtb281S2I2REZLQ0RQWS1lay1YYnQxTzREYjJXd2ppaGxMN3o2X2lHMEZMWkRrTHFEM0w2dGJoXzN0ZEcyZE0tbzUtbi1hYnFpQ0V2NS0zUkpU?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-12T23:35:00.000Z",
+      "imagen": "",
+      "categoria": "Online"
+    },
+    {
+      "titulo": "Ocho premios para GTA VI: así quedó el listado de ganadores de los Games Awards 2026",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnNlVmZXUlhSSjNaVUxCTTRwaDNJMHgwaThpT0JwZ3BJVzJKdlBSV2J6azNFZ2JLaW44eVdiVC1sV0hURi1jZ3RrNmpLQ1Z5bVlXcTh3RlF4Y1VPd2hxeXBRLXlDOUkyUGYzZ2loY0NHMlFWOGtpUDlWeHI0YVNwR18ySU9zRGdENlRMQkIyLTFJRTJFekhqbmJrWEdyWE1mbkVFUWMxTmVhcExneHdKc2NEYzRGenItWW9J?oc=5",
+      "fuente": "Radionica",
+      "fecha": "2026-12-12T23:30:03.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Arrasa GTA 6 en The Game Awards 2026 con ocho premios",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTVUyNi1FSGIxSF92WjFrS1M0Vnpfams0Yk1VQ0l2U1M4YmNYYW83LVhFNEY4UHVVOWlRYzlaQTJhV2xPQmtVd2o4ck4zQlpra3BTbHNxNUpsYkpuTllXVU41bWFVV0dfdHVmTDR3WHdLaG92ZWZEbnZRLVJaSWpJSEdkOUM2eXQ5VXNHWjdUeVVSTnRLWkpzbGtJVklKblZHbTN3?oc=5",
+      "fuente": "HOY Tamaulipas",
+      "fecha": "2026-12-12T23:01:58.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "De Mario Bros. a GTA 6: ¿cómo serán los videojuegos dentro de 50 años?",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOU1ZNFotT2tHZFV6d090RlhjQi1qUVdNd0w1Vk9ldklGTkdDeml4U2M5MnhsMGFqb09iUGswc1BPOExQaWlxcGJ6RGI4N2RadWNXbUpOcmR2clM4bkxBWXdnd2pNQ1V5R3FiSVh4WXY0NGlaVURqYTBfSjRTbmpRR1RKZGlrSW9MQ1FLOUlpYzA2OGtiSktGS2YwbDgxNzM1V2gwSWM5N01yNER0eFZsM0p3TzJlaHc?oc=5",
+      "fuente": "HOY Tamaulipas",
+      "fecha": "2026-12-12T22:48:53.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "¡GTA VI arrasó! Estos fueron los ganadores de los Game Awards 2026",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2VsMW9MZ3BQZ1N2WkFobEVYVkxzVXg4dXVhOXJUdWFQQ3c1ak1RaGstOVhoSDYwVkNFZWNOTnpZMFNyd0c0LWtJRk4yOG81dk5yeWpjLS1CTlVKTjE5NG1zSFBMa3ExOG1sQ181TnlwclRFZEtVNU9xeF9ja3RFRFpQc3piTmh2VmJmYXpLakdaeVhlaTlEYXN5c1I4RGtCR1MxNWZmVlY?oc=5",
+      "fuente": "TV Azteca",
+      "fecha": "2026-12-12T22:47:19.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "¿Tienes una pantalla Samsung? Así puedes jugar GTA VI sin consola",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR3M4eVp0SVpCRTBiak5hcG1SaDdYZ1drcUFPbnBKX0VkQXhNU2szQzdqRkFrM3VqRF91dHRiTkQ3WUNXM0gydFhqdV9rRHQ1bGl5aExGaC1yX2w3TTl5Y3pIaC1vV0NfenRJaWtVckhBZFppazlnYWhKcjlXeVJlMU0wOXFDLVktYm0wSC02a09weXBfdEVHUA?oc=5",
+      "fuente": "La Jornada Hidalgo",
+      "fecha": "2026-12-12T22:35:18.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Manni L. Pérez gana premio por interpretar a Lucía en GTA VI",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0JacWpSLVRXNV9TZ3lFWGs0dkxLT0JJbDhwcWoxUVRsR3JScldxTWZIM2FfYm8ydFdjeUFUNks0ZWlUNnhuZm9wNGNvcFR2dVRsd1pfNkRIMXFhNF83NVdtQ0RBekQwcUVUMDVINVFmRDVHMEdFUVdWdC1WRmlwN2I4a1hEY3BzQjBZQzNWY2ZLM1VONlZhUVRUeU5HNnM?oc=5",
+      "fuente": "Potosinoticias.com",
+      "fecha": "2026-12-12T22:15:24.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "GTA 6 Is Just A Cozy Life Sim With Guns",
       "resumen": "",
@@ -19,15 +136,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CV0dOdnNFNVRDUE9RTThPZE1sUFhzX3BVLVZPY1NCRXBwSDgtZnAxdkpKR3J2TS1zdmMxYnRoVjhYOXZmZS0tZmg1WmJhMl9tVFFMbg?oc=5",
       "fuente": "Polygon.com",
       "fecha": "2026-12-12T22:00:17.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "¡GTA VI arrasó! Estos fueron los ganadores de los Game Awards 2026",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2VsMW9MZ3BQZ1N2WkFobEVYVkxzVXg4dXVhOXJUdWFQQ3c1ak1RaGstOVhoSDYwVkNFZWNOTnpZMFNyd0c0LWtJRk4yOG81dk5yeWpjLS1CTlVKTjE5NG1zSFBMa3ExOG1sQ181TnlwclRFZEtVNU9xeF9ja3RFRFpQc3piTmh2VmJmYXpLakdaeVhlaTlEYXN5c1I4RGtCR1MxNWZmVlY?oc=5",
-      "fuente": "TV Azteca",
-      "fecha": "2026-12-12T21:13:13.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -84,15 +192,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-12T17:03:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: Todas las misiones del Capítulo 4 y cómo completarlas",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0ZMVjBHNDFRS3JJWFRTNDFzTGthY1B5bDNwUFBhTjJYLTRQN1IwWUlhUnNmVzVnVy1xenBDY0ZHY0xKWlRVQ25Ec3VTVFNxU2s2N2wwYzh3TjRGQmE1NmxHRE9jQ2t0WHhRYVZrSFV3RHNLVDROcm9OenJzSXdGZnZHRWRKeVdBZDZGS3NFcEVMNmZnSTNYcE1JbXZKQdIBowFBVV95cUxPdkxCdVd0X1E3UjM4V2hSa3dsSnh2VkZ6SGdjeENOZ0JldEROYkVra3dfOFA4RnJhbzRFT0NkNE9aZXZfY2twd21KcG85ZFZ0d01uZzZjaXFhS1QtLTR5T2tOSDdZTmJfcjlhWGRDNmZSbE5iMzFuTHBibXpfM0s1N216dzhSNU5Gb3Eya2dpdmpuNTV3cEtsWDZOQ29YaHBqX1dV?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-12T16:36:51.000Z",
-      "imagen": "",
-      "categoria": "Guías"
     },
     {
       "titulo": "Después de jugar a GTA VI, me he dado cuenta de que no puede superar a Red Dead Redemption 2 en una cosa",
@@ -230,6 +329,15 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "GTA 6: Todas las misiones de Vanessa",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObFI5ZlB4N2J0c0pOeGVqTWtTVEpLS3NBdGMyY3MyOEdHNjFUNlJhelZJVy0wbEFzT1g4dVhVbllWTWNabXNwNk1hcjZyVjA1ZkJ1dzE0aXZQTHdFWWpMd1ZlcmVvZjFVNjFjZTJUR2Z2WjhBRVpuN2NXbUh3XzB3Y3Vydlk3aUFPc1JlTFhOcTM3djFwZGtxRVNqYXhWcFI1QURERklNSE82Z9IBrwFBVV95cUxNQ2pxa1pLNzhVYjJjUFpLRUg2SEJZM0JkbmIyeVctcGFIcXRVcnRuM3I4bnFrZXRMYjlfcHNnMXhzSFhUSHpkSUl6RHkzajEwektLOXZ4UjlsWUJPYmpwRTMtaS1RRUdRM2tLTThXMXVlc3lQQThVaXdQdVVKcDZFV25ZaUN5am03WjJFY0p4NGllNzNiTTY3QnBHZEVzR21IOU5mbnhkbVNiSzM4c2gw?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-12T12:02:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
       "titulo": "Las mejores motos de GTA 6: cuáles son y cómo puedes conseguir la más rápida",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcnRSbWVUMFFmZjJCNzBYTUZYYm40UTJ4aUdTbG9aNjVrdXRaV0JMTzZteXBQaWdXYTVpbnFNbUFtOXZ6XzlwQVVqWFFXZUNfa19kMGcxcGlTSy1oN29talNRcWFXay1wUDM2MTlTLW54Ti1QS1BjY3lDRnJJLU5zdWQ5R0NNLXFwN2ZmSnpmay1paUR1ZWZoMk95T3VBWTVHdG43N2RBY3VLaFlRRjdSMkFNakgySFUxSUdMLVZQQUd2UQ?oc=5",
@@ -271,6 +379,15 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVRHUmhHYlBkbndHSWp5SUFxaFVOQzBVNWZoX1BRY0UtR1d1bVJILWFnNF9aUlVURU12bHc4bFZtdVRERm5zUEN2SlNNcnVfZVNyVzdpajBZYW12cjVGMmFtM01zRTdUSy13bWlGN0E2cUpIVGhxNG5rWWtCaWZ0eUhZc0RnT1ZMSmJ6U25PeExBV3lfaF93OWoxeHh5V1nSAaQBQVVfeXFMTjhTN1BfdlZ0clJGYWFXS2RBbEZVVEw5Q0ZTaE04N0Y0ai1Rc0F0S05Oc3FhQnJ5UEl1Um11OWhsX2V1NTRTTmdBV011TENqVTdpVk5ETDBzbWItVlVwRjZZMXlxWlRyX2pCcXF6Q1owOHVmX0tGaTBLZ1RVb3g3ZWpJakxBcWNCRTVlUzllZmNZTmtxVndQUVdQaV9DeFlaMFB2bDI?oc=5",
       "fuente": "Vandal",
       "fecha": "2026-12-12T10:55:13.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
+    },
+    {
+      "titulo": "GTA 6 - Cómo encontrar el easter egg de Bonnie & Clyde y recompensas",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlFxUVNlMUU2NnVTVUdGeGw0dXBFaWpsalNiNGFsTkNtSG44dVJWV3BzREdQeFNTWHFyMThRRXRVQWRGenhrei1pRmJMc2U3Mzk2ekZ3RXZvNUJPSnJ2cEZ3bXBpZFJzdjVLbmI2bGNDcDJhSFQxemhiZ3VZS1VWd013ZGVnby1VRVRGTmlabFdwTGV0NDdJU0pxVmJLazRp0gGmAUFVX3lxTE9hTVZKLU9NZ1FjNFpyR3dZNkRSMHBWQUJxaGRuWGptVnV3d0c3RDhNWkttUXd4NWU1cy1HWTAxRDY1eUYwQXUxc3dtZXZwR1QxeEFkajN2VUc5TVVuUk9wbVp1WlRIZE9xTmhNR19fWGlvYVNRbEp6OTRRRUdHcGNfeFZwS1lmdmpEbWU2UXZFcmUtYXZDb0xTTWtNcHZDN1lNQldOTnc?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-12T10:54:29.000Z",
       "imagen": "",
       "categoria": "Trucos"
     },
@@ -500,15 +617,6 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
-      "titulo": "GTA VI arrasa en The Game Awards 2026 con ocho premios",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52V1M2VHZ4SnktZjJ4WEpWS3ZiWHNjZmp3M2xkWWcyZnhaMTJlbURYUkwyYm5abDRjYm5KaTFTLTFWQ2NKWWs2U0VJN1p4b1ZfUnpnWUlxOTA4Q3c?oc=5",
-      "fuente": "Tribuna de México",
-      "fecha": "2026-12-12T00:00:34.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
       "titulo": "GTA 6: tiendas mexicanas ofrecen el juego con descuento",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZUDlTb2xsSGl2M05tc29Pbk9ZYnZBMXVmWllYVnJkNTdweFU2bnJ1WFpTNWd6cjFFbTlsV0llMXFrOE1jVW5uWGNTN3VYXzEyNG53b0JOTXI4U2NYZXJlVVN3TmM5ckpPQTkwbFBULW82UHgxdmNB?oc=5",
@@ -586,114 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGxTcmNSN1lQRElLdTBtQnZYa0dPcXRVVWZORnFhMV9TWG5USlNfNnp2VXF0aFlDY3FZekVTUHNONGphYXFSQXZWcXAzMFhXN2ZtV2lsWHJwM0xnSVpRT1J1YmxWZzR1dnVURmtXNFA4Mi11Vzh1aFV4bl8yc3E3ZHJTYUpZcjRFVmtHcjgxd3NpWGlaYVEwenlZVko3R2t3VGNr?oc=5",
       "fuente": "Maya Comunicación",
       "fecha": "2026-12-11T22:54:22.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Call of Duty en GTA 6: Búnker del presidente, códigos y recompensas",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVNBdjZOU05FRUFlWWdFc1d4a1hxVFdmQkVUNUlKVVd1WnJxa2FBX2o3aEpVRUZCQ0w1WXIzUTVJUXVGT01NYUl6WkU3QXk2eHJhRkltNUdORFBtMGJQckRoZVBidVNkMFh2QmFrc2dZRUQyRG9FVk5TcnJ6QWFLVG9zV19ob0VSWUJSenNuZEw0azZ1N0pnVURhcVlkUGNWcUxsVTJUbEhfUdIBrwFBVV95cUxPVFA2RTU2Uy1SY3Ztek9DSUJkU3l1SjA0Nm5DVkk1ekt6NVNYcXVDcHhLX2RPaUhoOWJHb2lRMTVscXRZeWhWY1o5anMzLWxwLXhxLVQxdElaYjBxemkyMXEwU1FPX2g3eTdfUmRpVm1fZDRSaUJxYXFWdndEUjROdU1xTTVsTXU5NGtVU1FiamoyNzRvYmdKM0ZKcHJmeXRfcC1UaTJxRERWWV9iV3Bz?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-11T22:44:06.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
-      "titulo": "'GTA VI': The Complex Review—120 Hours Deep",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTDdBYl9hTERsaFl2OHo4UWtvc2hHaS1TQV9qODZsSGQxRHBUY2F4M2F4S05neWJYYmRRODNBU21pWl9NMGFSUHdDWlhjNUh2Yk5XSUhqV1dOQTViN3BXalF3Y05HNjVWY0ZYTVQtaDVUYThxc1ppUmN4Rm9nak4yWVdyU3VKcW9KUG1NRXBn?oc=5",
-      "fuente": "Complex",
-      "fecha": "2026-12-11T22:43:41.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI conquista The Game Awards 2026",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBReUxIMkNIX05qYUxWOXVWY1ZXTkZLRHI5VXBKYnp2dmtrTzY5ZTZtbWJfQTJxUVpJTi1kYVkzbjNFOUJqbmh0dlJ1SmtGNk83NzdVN0Y3azNRMEZDTjRxSXk3UUdWcEttTHdZbVV0ams2Zw?oc=5",
-      "fuente": "Código San Luis",
-      "fecha": "2026-12-11T22:19:52.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "The Weeknd lleva la estética de GTA VI a The Game Awards 2026",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRRkhOemFMOFRSbl9xLWZqbE9zTy0zR3Q1cllmcGhKVnhVdXBlQTZXY1ZqUnR6VVJZQUZDUVBPNWhva0JHdkc2X2pMY090MWNDWmEyX3lEcDBUbjZKLXp1YlFlZ3Blb1BEMTk1a0dfeFUxX00?oc=5",
-      "fuente": "Mercado Negro",
-      "fecha": "2026-12-11T21:20:38.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI gana juego del año en The Game Awards 2026 en Los Ángeles",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWVqdDBURDlSOEs4ZXlqTDYwZ3RZQkZ0SFpGVVNOVzRHaGs5ZWVQTkhaWERHMU5DVW9qYWlmemdZai1KUzlZR1hpcThCTnZ1ZmtSNWpWbWY1N29HRVgzX3RjN0VneHMzOEpiVHc4QTVGSFV1WjEwN2ZOejVkUjktTl9zVXIxeFdGZzRKYVFSNDdhZ9IBlwFBVV95cUxQNmUyeFZuMUZtYTFKeGJzSkpEVF9TeFhTTDRXdnc3Q0lZcnlnT3lFMHFwNmNzeHFKbHhIVmt2Ml9lV0NGanl5X0FNbFFSSUtwYV9FaWZhTUMyc0hZaXQxdnNBWTd2enFqeUFHbFJQT1pQUkFhSlN2SnBHeEh5aHhyZ1RiZlFSZmN1azY5V1FfbFp1ZkZMWE84?oc=5",
-      "fuente": "Pulso Diario San Luis",
-      "fecha": "2026-12-11T21:14:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Gana GTA VI premio al videojuego del año",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV1ZzSkkza3JLeEhUUDZ4R2lVbTVMMGFRZkFpa3duRVI4WDdzcFJDYmZQNDVTZWtuZGdSU2tRazRRaWxqbk1tdGx2VXotOEJNOE9zSFhWLWp2MzNDMVJ2M2ZxX2JlN0ZiOVgxVW0yblBadlpBQmRUQ3NfQ2hwTDZJYzRiVU9nSDNF?oc=5",
-      "fuente": "El Norte",
-      "fecha": "2026-12-11T21:13:41.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Take-Two Stock Fell 6% Before GTA 6 Won GOTY: Will It Rebound?",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1EcURQdzFXb0pTN3lyd2tMSUlVMExWSHRBdXg0NzF6eExPY25UNVpSdzBDdW52LXl5X1RwYnNSUy1vLW9RYi1ZajZLakdOOE1DcWFzSTRDM0l0ZklhekE?oc=5",
-      "fuente": "BeInCrypto",
-      "fecha": "2026-12-11T21:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 conquista el GOTY 2026 y suma ocho premios en The Game Awards",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbFVYUVREZ21pR2pwUHpEcC1xTU51bEF6NHhVdGdTS0pJWEkxWThRV2FUWHlHdWt4ZXNGM3NGQXpWTzlGaUxxdmZPc3N6Z3V2TDUwdjRZa2JHWmxndU4xNGZCVFl3WkJ6QjQzbmRKY2NMX0taUnkxUFlRUHpkbWlFNVFFd0thamtDbnRZUjl4Mm52SndWaWtzd0NlVjZTZTlh?oc=5",
-      "fuente": "Hipócrita Lector",
-      "fecha": "2026-12-11T20:44:41.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "El motor gráfico de GTA VI fue creado desde cero por Rockstar: ha sido perfeccionado durante 20 años y cambio la forma de hacer mundos abiertos",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc01wVFJBYmthUUlHSHRsZlhONXdsTlFybGZmaUh5bXF5U2JzNWVoLXhRN05sd19uUUhKVkM0YmFTSHh4VDl0M1Z6eUVtRWhrb1drMndtWDFQRk5iQXpIc1paSzdJb2diMzBveWRVNFItdXNJYjVsOFRUMjFIVVNzc0JlUHFObmlPSXl2WFptY21PT0I0d1BqM2pKaXpLMVlFMVh3eVFFRGNWM0E4VkVMeThGY3dsM0hJNGpEX1VNX1RBRVFiQXFPYWFKeFJqbXJOZHk4VS1zVHg1SE9pc3ZoMzBRWjFzNHVPNTVZOdIB8gFBVV95cUxPQzNZWHRBMVlycnRIbko0aUJ0RkVxZ0pFTUJrOHhtajEwaHl6Y01OTGZ2Y1VVa3JiTTQ5c0lXNm5kcENtQXhYV2g4Vjd5QVlRZEUwR2ZCYUtkb29jcE1tNU5CM2tIS1V5bVFhclFFUS1CZEVIZlV3TmdKbWM0Mm0wdi1TZkZxNWM2ZVQyOUFzRnM1ZEstMU4tdjhMd3dOX180QjYtbEQ5ZHpYM2RPTVhWWElYZ3ZoRTJIZUpRWFVVSEFMOXJtbnNBb2o0ODRMb2ZFTnhiQmdQei1DU2twZmFMRGhXWnBYNmZPdmNZVlRDakdsZw?oc=5",
-      "fuente": "3DJuegos México",
-      "fecha": "2026-12-11T20:41:22.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Grand Theft Auto VI won Game of the Year after delays and a leak",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YOWk1YzRqUm1xRUR2R09ZSnNsaWVibC1ka2hqakJPUlNuaEV3Q1RhSjdPXzVFTVpkTXMxTHpOdmp6VVhXQ3VvQW1CLW5XTm93TDRZWlZkb2E3dw?oc=5",
-      "fuente": "qz.com",
-      "fecha": "2026-12-11T20:40:19.000Z",
-      "imagen": "",
-      "categoria": "Rumores"
-    },
-    {
-      "titulo": "GTA VI won Game of the Year, and the Game Awards had more big moments",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDRjdDRnBwb0huZ0g5eTUwY204T2lzcTZvWFdLT2lCX1RRdzBGV001VmdmQ1NoWTVITzljOUhrNGRJYjFwTm0wOVdOcERZTW9GU2pHOXZhVWdIT3hUUlRNN2hB?oc=5",
-      "fuente": "qz.com",
-      "fecha": "2026-12-11T20:36:19.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Ni Zelda pudo con GTA VI: arrasa en The Game Awards y ya es el juego más premiado de la historia",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUGlHb3JSakJJTnk1a2ZCZzZRY2lock13TmZNazBibGtET1hvb05OZHF4UGpOZy1YUWR0bm45Z3FSTFpmdnRqS0ZkUU8ydEtJajVJSG9zLWVuajhsVjcyaGphTTVmakRRdDRKVk5pRmlDSW9zZVZsWjVJaUtlb1FLY0x5YmU1QmJ2blN3QkdhQnZwMERfNnV1alU1Z2FIb0Vxd04yeEpyWEw5V0ZkX2t3N1g3SWZ1eFRtQ0JablNLYm9RZWJOeHRrblY4aHFCODg?oc=5",
-      "fuente": "Grupo Marmor",
-      "fecha": "2026-12-11T20:19:52.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
