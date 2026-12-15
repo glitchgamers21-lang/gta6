@@ -2,8 +2,170 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-15T16:51:42.964Z",
+  "actualizado": "2026-12-15T19:40:26.953Z",
   "items": [
+    {
+      "titulo": "Directivo de Epic Games asegura que la IA podría crear un juego como GTA 6 en pocos meses",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYnc1bzVyQUdhMXQ0d3pzaV8xVV9jN0hacl91bDNzYWhIcXdBNFl1alB3MTl3MzgzMDBuSFBqd2wwSmFkQmw1aG15VkFlWG80NlVNbDF5eFktOGx4Y0o4ZnEwS0hpZkt0Y3pGQ0g3OTdWRWNzNm5sR3UwQ2NkbEQwQkJEM09kWXV5LTNUeE56MEZRMzUxdnREWEFoT3hCVXVaT1U0UUNIMVpyUFRjbWp2cUdkWXRDemNfR3ZHMUM4emNHSGxOaXlxcENRUFZfaWVfX3l4Tg?oc=5",
+      "fuente": "IGN Latinoamérica",
+      "fecha": "2026-12-15T19:28:32.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "GTA VI y la arrogancia del directivo de Epic Games",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFZrQS1wWUtpcU4xOVVGNUhCN0luYnJEU3BDb2VMS0RuTmRfdE53Q0h4aExJa0VFOTZDckt0V0R2dFBWXzBrVk9pb3lwVE5CcHhHeGN3WFg3bGI0bU1Ccm9lQ2FmMi05cTh0Y3JJOWtKQ1I0eC1PTF9FazdTdks1bFM5TmZ5WjZHcGJnY2paZGdqZjl0U2lhbTJjcl94ZkNoLV9BT1hsbw?oc=5",
+      "fuente": "MuyComputer",
+      "fecha": "2026-12-15T18:49:14.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "La app Waink de GTA 6 se hace realidad con esta web interactiva de coleccionismo de coches a lo Pokémon Go",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORFdqTnlhSG5HR05rNHdRb3B2M0FVdldBYWNQSDRhM2JFTnhZMjFGYWVJNmRyYUJkZHJnTjJ1djBWaUFtVXBrSjZQLTNpaDRsSzNIbmt4cFN5OHlVTGRmSDhKQVBITktDWWhHUWlnMGt0NnhTMGVZOTNxbGpIZHRYTE9rNXRXSkJXUmVXT3dweWFTUENJNWJ5SmlrbjZUYmx5SzU1Y2V4Vk5TTFJoQWo1VFYybGgwWkxVMjJLSTFIZnE3LUxKdDZ6ak85UFFDQmh3RTVESUlCSjk0V2podTU0?oc=5",
+      "fuente": "Hobbyconsolas",
+      "fecha": "2026-12-15T18:40:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 en PC: cuándo podría llegar y qué falta por confirmar Rockstar Games",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUElwWWI1eDg0RWtnXzZYNWhlWEdFM2hOcm5wbjlpMndSMnBDaDlRSVhKaWxpbHU1WEJ1UUNVcHlSZmRsbEtzU09yX3Y5Nl9iaEtIazdsMGsyZW1QMTRNUEFKX3BkeXAyNkdYS3l0dGZiSkprRDdnQU5iQTNsai05NDhNZTB1ek5iVm1veEZoY2xIMTAzQW1TRkpoZ25VdTFhblBHZDJCOWZySkZzQzJ0V1NiS1NYQdIB0AFBVV95cUxNckgwbWxfQzRicUVVT2tYOEotNDg3ajBQQ0RaZGdfeXRKRHFuSWZTNDd3UnV4NEpiTUI4RjdSRTNOUUlDS1d4YTg5cGNZMDg0LVR5NHZPRGJDSUdEdzQtdFpIZ3F2VTk1azZPVEQwWjJIQ1NuOGFOZHd4NHhGc1JSWmxiV3hlNzJDQlZ0U3Y1UFFpQ2pYalhnM05NeGZqWVBCOHpqQTRLOUFFNFl6VG5EZ2RXcm9xempFamhtVWdyNVFBRkZkWFpfMjEtUFFoTGRP?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-15T18:31:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Xbox's AI mod banned 'GTA 6' players who earned an achievement",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZnphemN6R2VhalQyX1ZxYWswNTZKTW4wZGd1dVZFWF9ZeEZ5MV9KTG4wUXgtWVhkd05vNVBIQ3lnRHZUbDAxVENSUFpESXlxVnlweXpOQ3RWb3hxNmlzMUpnOW5rRHF6RmtnZDFB?oc=5",
+      "fuente": "Mashable",
+      "fecha": "2026-12-15T18:10:37.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI pierde el puesto como juego mejor valorado de la histora y deja el trono a The Legend of Zelda: Ocarina of Time",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOa3NGOGtfYTBneUlubnBLcHQ0RUpmVlhRMXY0aXBNOGdlSS14WmJDTjBqcWFPWldJYm1kSnJacjRZS1lHMGZfSE9ybnZSdTF1VFFaWUtQU0gzNDlQcWpfY1ZoWThhYTcwVTRLTjJlUWFyeWlsUFVINHJPZk9yZzZTQzhITkN1c19PbTNBMWlINE83ZVhKdEUtenpzZTlZOWctWEJ6bmVNUDB1LURQM2Q3Q1QyV2pSTTNUME8yQkY0aXVLT0xQazRnaGJUdnljYXdTbzZtUU9obUM4MDNUckwxZncwUlNRc1hKX3ZGX1kzTGhpRkJqT2dKekFDSS16bVRpb3Ztam9Ta0R0UmJYTmFqXw?oc=5",
+      "fuente": "La Razón",
+      "fecha": "2026-12-15T18:00:00.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
+      "fuente": "Huntress",
+      "fecha": "2026-12-15T17:47:54.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 recibe un Emulador de PS2 en PS5 que permite jugar GTA: Vice City Stories dentro del propio juego",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LNmQyNzZsTkJZZGw2WFVpUHFhMlZxWXRJMW5qNEtTamN2N0Y1eHdRR0owYjZYbXZpUDk3Y2JZU0YybUgxaTljT3dBNnZ3bXBYUmpRd0JuRVdvZWwybGRoQi1ZNE5VR1JLNGZ6V2xSV2MteTJvdU9ISlRiYw?oc=5",
+      "fuente": "PC Master Race Latinoamérica",
+      "fecha": "2026-12-15T17:44:08.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "After 60 Hours in GTA 6, I Hit a Wall. These 6 Settings Rekindled the Spark",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONi1oZUl6eFZkRnhzNmRZcE5WSE1XVU1KSUFMbTJBNnNuREloM1VvM0x6enZSWGdUbmRKb01YRVJJMkZ1RzBCRlBNaC04dnVpbFdySDJydzl0dDl0OW0tMGJuYnh4YkRaQWs1X214LUdCbXA5RUZuOHFVMFVYaTRVRlhCamJOcVZSWFBBaldoYi12blZkbHNNdjh2UGRZSGhkcVE?oc=5",
+      "fuente": "PCMag",
+      "fecha": "2026-12-15T17:42:10.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI da el salto a la vida real al más puro estilo Pokémon GO: ya puedes escanear y coleccionar coches",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZzFVWWtvSGtzNTZ2YjhYLVh6a195SFFiTzNER1c0VnVUQkkxc0hIMDZtaGxYb0ZicElkc2tyd1pGZ2pNcVpZZkxOVXg3OFdxZmZjTGI0Vk5kUGI4X2I0MXFlYnBUQlgweDRZcUVER09Fdk5pclF5VmVCQWpyTTIwNm9hVTZNY2FITUtsWkJjZWhEeFJwak92NW8xbHFRYXJIUW84Q1Zwa25NQ3hLOW5lY2pGeTlOLXJwaFRhM0xiSmJSMGtvc0FmS2VvdE5YSUhTOWNRUUJvdU8wWEhLa3fSAeMBQVVfeXFMTk12ejh4bUtQemZzTW1zU3ZLaS1md3A2Vjc5aVpBRXA2aDRzOHJIZEtMdklQNWd3QnFoS3R4bFlNdW5Well6Qm9ybmZ6M0FCY21ydjVFV2NZdHB6Tm5nVV9JTUFKcmZDX1RTcGRZNTJIeDhQLUp5Q2pEQWJBYVRvekRjRHVXWnFjY0QwWFRwQXJRZEtjMjNzSHdUNGtGTmtIV3pteGF0QlNkTkw1SnB1elF4WC1yX0xiSUtoWldEblh3MDFoY3VYTGZQTXBDR1VnYU9YRkU4WVBKTFM3RXhoQ1Vjek0?oc=5",
+      "fuente": "Areajugones",
+      "fecha": "2026-12-15T17:26:30.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Cómo usar el “código del caos” de GTA VI para poner patas arriba Vice City y no terminar arruinado",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOXVhVGh6REpBamgwS1d5c0R2MG1vNDRMVnBUN1Y2cDRZdHgtVGhuMnl1WE1FLWZ2YmhKRHNJcDJKZnNNTUgwUmxINUZyemJKb1VXSWtmLTg3RHVxU2N5OFY5RFRjTHFUMm15NDdlTVdqQ25uTnlKdmd0WlZkVl9BcE5uWnNiNmRlZFYtTWtwYUFoTWVrNWV3NW9TeDdwc3NLVUd4dU54QU5sNEVSYkw2MUFpVEM3SDA0SG9JTF92dU5zRzNXVFlUbXdhTWh5Vk1HUUxPeTFWUEc3bENicElPQzlJemc1Zw?oc=5",
+      "fuente": "www.elsotanoperdido.com",
+      "fecha": "2026-12-15T17:20:09.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
+    },
+    {
+      "titulo": "Un jugador intentó imitar GTA VI y terminó en una persecusión policíaca: “Quería dejar de ser pobre”",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ0JTUjk1UmNCVUlvOGxrSVFjUURDQlV6c3g2YUJnWkRYX3VfUnREV3Yzc05HM1lyVU05d1IxcmNaN3IzUmN3NTRvajIyQVJ1V1JxSUNqNHBsbHBZQzMxRjhrNVlQa1R4ZG5OQW5EU01BX3pxdlMtWWpBYjViX19zSXdWUVN1QzVLMzZKRF9sYW5LZ21qQ1VXQUJlYlVkb3VvZ1FTbGo4eVRlcUx6aGlFbFd5bXRlUXJocjFyRW5hSmVKc2pfTWVVRWI4WUxQWDRoSzZpMXN2bmZPMERxU201RTZMd9IB_gFBVV95cUxNd1hDZDhUdllkX0pfTDBpZzh6VmlMRnpqUTQtM0JNZl9FNzduVDRWSDdiT09leXAyRVlSbnBuZlRBRXVKckZvcFdLaGwwX2Q5SW1GTkRpaFc1c251bFBBc19UbFFCQTZzS21OS1V1RFJRRjI4RW4wSWpmVEFRU3pxVTN1aUxtYmJuNi1IeGRnZ2pzanJVaHVpSks0NEExaGZHYWNaMmNvMXlJWGo3Uk92T2RGcF9qc3RnMmtfQTJWb2RmT3NTeVYyWGZ5RlZNRFFoMmRiQWE0MVNoSUo0NExOUXdNSl9fVTgxa2FoMWptcDliX2R6VGpJM0RLb1FVdw?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-15T17:13:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI mejora hasta un 20% su rendimiento con el port no oficial VODKA en una RTX 5080",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlhuRE5nQWt4YndNUjJwd3FWQ2xkS1R1THZQNjgxMkZSNlQxb1JQNmtwOWZ2RVNKSF9IWXBOV2llNDNpRkU2M1d2QlFtRklFX2x5ekpoaU9RSlF4bTU0M1JmUkwyRGFWeEx1WnNLMFFMVEVDYjYtZUZXS1lnZXpZbkdXWHFXa19CdEpNeUZHWWhPdi1oUjV0dUNBY3dJN3hzenA2aWtsZVlidnJSYzY4Wml6U0Q4dzRjSmFv?oc=5",
+      "fuente": "Fanáticos del Hardware",
+      "fecha": "2026-12-15T17:07:04.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "¿Es posible hacer un juego como GTA 6 usando IA? El COO de Epic Games cree que \"no está fuera de su alcance\"",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUi1oLXdxRF9vcjhrZTBNZi0xOHdvajZlcmhrcmtzeW14X01ZSDM3eXN3aV81MlBrdDZtd2JNYnlESWxZTm5XRkNJUnoxaHlfOUhBSVlmMXN3bjNTbDBOVkc3SjNnSENJUFg2Nl9VcHo0MmRJbnd1em1lZTlBb1MzSjN1UDk0TzRzTVR3WTlQcHlyd3I5WmNZay1UVmY4RGpHdkZoU1JnazRQZERpMjQwRXN0Q1FDQW84OFhBUnN1OXhHYUsybEk3Y1pYdTVZLTdPQ0pvOG9saEdTTWNRQk1r?oc=5",
+      "fuente": "IGN España",
+      "fecha": "2026-12-15T17:01:20.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "Este port no oficial de GTA VI para PC gana un 20% de rendimiento y ya supera los 30 FPS de consola con ray tracing activado",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FbkN0bFRGZ2J0N3V3aDJVai1odl8tRFctYnVHd2dNMmd0Z0MybDc2dTFWd2YwRkxKSkxHMFVYOHpFSVpZVEZ4REc2VE90OW1kdlZBSXdiSjBROTZTZUJzSFpkVmV1dVJZalRB0gFwQVVfeXFMUFhtRjNWUnpyQzUxNHVJeFdCMXFtVzBvMjF4eEt1ZHNPQWpGLV84bklzUnVPRGtXR0xaM3l2Y3RfUFVGV2lSTW1vX0pMUGZRdm1KU0licXZuVjF2d09KQlZJN3JXdWgtSmtOZC1kQVZJZA?oc=5",
+      "fuente": "HD Tecnología",
+      "fecha": "2026-12-15T17:00:21.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Descarga gratis el launcher de GTA 6 para PC que instala todos los ports con un clic y deja cambiar de uno a otro sin perder tu partida",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPODk3enA0cGxKbGJZQlZJdG9uZVNjRXFTQlRhN0VvOFBNMWwxZEdJVU1aX2t0V2UtNGhXVFlxUlFjamJRWlJQXzQxdDZLX1VPbEVzTTZfcGxGcHI2cUJHZUlWUmFROE9zdFdSTDJseU5QdG5RNTVkRkV0eUR2UzJMMjVDSElHQkozRXlkd1hrbXhqUQ?oc=5",
+      "fuente": "Tarreo Gamer",
+      "fecha": "2026-12-15T16:59:32.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "Reseña | 'Grand Theft Auto VI': Una revolución para la industria de los videojuegos",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWW1PUlFVSm94S2tjQWJIRnRZN0pfaGFDNmx5SDg2RlFneUVTNWxtLUdBUnROWHNJZm81MUF3Ykw4NHB0amV5cERTZDdlSGpuRk5YaWN5QnpVc0FjYlMtZklJUkg0b2ZEbGIzLXc5RFNDSXFUTW92SnluVDNXMGZwSFpXM1hFUXV3dklyZEZPcUhJWHFkWU5sZVpMQ0I3d9IBowFBVV95cUxPYlZWQm9CMDVCVGxFeFFKRFoyNFNBQ0oyNjVVS01tUE5waDVDdHVyNDRDZl9JUHlvZXNLOU9zNldHa2lYVVBJSmJEeDgwbkl6RU9pclZnaWpneG1OMG5Pc05HRDVPSkwyb0Vmck5VajRBVjNBekl4ZWtROGlyRk95N2U4LWZWcUlWeHcwVWJZQzZLWEdrdk9wTVI3OHVXYW9RVGx3?oc=5",
+      "fuente": "Diario de México",
+      "fecha": "2026-12-15T16:52:32.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6: Exceso de equipaje - Misión al 100%",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSXJXemhJWndMU202cWItY3lvVlhQaU5WTjNOZDJ3SGhmM3h2c3RQZHlqeEhkU210WUdXOU10dHEtZHJIQXMtNFJrY1k1UTg1R2VjVTkzN29sYjFzN2hNVDlNUUxPRk81UHlPWnRrYXVSQ1phRV9xQTc2SWxWWkFaMWNjVDdsYVZSYXhsWjJyV3hLSUZOb2V2eFIweXFUMW5sT2otdnhYNGnSAa4BQVVfeXFMT3J4dEdDRlVkMFhwUVlhaEFzMDFkZzVXUXRsNlROWjIydHlpWXltTTh3ZHp5WnlYbU1UT3A1Z1R1M3hob3pIZnNWSXY2YmZQQXhMY2lPMHp5VHBrWkJELTJ0MDFQd2ZfNVFodmZnV1VsX2tnRDJoQjhBbl9WY2V5OEJtVFhtQUNFaHo0N18wb1pQbDdrUXB5NUhVLWtyVzNDUU10a2E1QVdOb0g5TFNR?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-15T16:42:01.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "Jugador descubre que una planta estaba creciendo dentro de su PS5, y su novia celebra que no pueda disfrutar GTA 6 por un rato",
       "resumen": "",
@@ -104,15 +266,6 @@ window.GTA_NEWS = {
       "categoria": "Trucos"
     },
     {
-      "titulo": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
-      "fuente": "Huntress",
-      "fecha": "2026-12-15T14:47:02.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
       "titulo": "Is GTA 6 Getting More Chapters? What Rockstar Has Said About DLC",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObzZ5YTBRNmV5WXIzMmNyQWU4V3RPYURoRGVYc1pfajB2UnRjeEZHc3p5dWxzYWU0RzlYZ1ZISGt1MFVERzVyR2JPblNJV2lMZDU2QTZNQUxLUEtxUGJaVWNEOXVKTlJrZWh2MjhoaU1ZV1I0VTNLZE9Yd3NrMG10Vk9R?oc=5",
@@ -153,7 +306,7 @@ window.GTA_NEWS = {
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkVJcS1Xbm96bzdGQ09MR0xGUGYyTkZyVVl3Q2x3OUNSQ3VuUFVhU3A2Zk9SYWQwNmF4OFUtX0ROakd2Tm56cnN2MDkza3ZYcVA0Y0g2dUdyMUxNTC1rYS1jdENGTHNSd3U0MGtla05sdGVnQ1pWZ1RBc0V0R1NZb2NkeHRjbzd0cWRrMjJERTk?oc=5",
       "fuente": "Noticias 3D",
-      "fecha": "2026-12-15T13:36:54.000Z",
+      "fecha": "2026-12-15T13:41:33.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -163,6 +316,15 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZkEzQjlxWWIyVm5sZVJXOTA2NEdaV19OWE54T1Z0UFhydmx5dXc4OWFXa01ORENXdDJMbmw5QXV3MW1wSVItQ0J6a2RraEpQbHlVMENRMjZqMEVjMlF3ODhtNmxZMHZYNWxBMkJBVm1JazJmZnN5djlIbUg1YUhoQXh2RTlCSlgzQkMtWjlTNE9YeGV3MHJMWnN4Qnd0U3c3akg1NHNSWjc5YUxBSXloN1NCM251NU5RZ3ZNMEdKREVrMEI2WHpta3NPSDBJZDBPZ1NPNnNOWjM3TVUw0gHiAUFVX3lxTE9Vcm9DSVc1VkdTSldEd0FDcWJUeFd1a2RpX0xkdWk3OHhxdTZLU3E4MnQ2dzJLejdEbzJSY3p3NUUxVXJ3UzI3RjBjOEJOVDBhVmMtMFRCU2hZMUVjZ2s5N1FlUWcwZjlEYVZSTGZXNlVoc3R3blI0LUlwWEhkNE51Q250Nzc1eElGazJyMVp1OTlyRFhkY2Y4UWY1aWRTcUg5aWJ0MzNnWml1RlVCNGlBMjg0alBNNDdRRTVCNE9qdUI4Mm9XMlRLN1VKaXVrSE9nUG84bDh3ZDVZMzMwelM5V2c?oc=5",
       "fuente": "Perfil",
       "fecha": "2026-12-15T13:36:50.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "El fenómeno GTA VI en Argentina y su dominio de la conversación digital",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYnEwMk55NlFZR0hKd0hrUGtjenMweVhjRHpJNExsa1BBa3FsUE10M0dySWxaT1dSNWxfLUlVcTkxelVTZHM0dXdKQ1Y4UGtDOGpCR09xVjl1SF9mX2tWUm5Bb3lBZzNEdldFS05ZaEVsTkVZYkdURzdFdjZNNElBbUtlNXVuVHZCVkhCVDgteFNZeWlxLTlaelU5YVNvb0xJcFBvN1hXOWdWeXB2M2c?oc=5",
+      "fuente": "DossierNet",
+      "fecha": "2026-12-15T13:28:34.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -181,15 +343,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObXp6SjZFNFFJT3Nuc2NyblJJT1JYTnZFdXpRVkE3VnRtMEhXWURNektGbllIUHFIX2cydy12N1ZIYkUxTVZJclZNdlFneU8ycm5Td2JzSTVPbWtNNHktQWxyckdsVVZSbHBraDlQamdaWGUyLTNHcngyZXFjbVNQV3l1alM3V0htS3phSUlTMFlCMUc5RzVWRVVhWGNTMlkxR1NOYXh1NWR5WkVnMzd5UTdNTFpMMG9EZi1xaDJZOC0tY1FNTXpmLVNYUnRTNTFDbGNwVkpEQnN3WFVLdjN4NzJ6Vm95X1paRE5UMFcwMTTSAfYBQVVfeXFMUGtMbXoyODZFZW9iR3Jjc0tUSllJU2w3OFVKR09ZU2hyUjlCMGNoQ29zcC1lXzdaOERjME5kY1BFTGZvcFZzQ2pIWkVSaUxkZHN6M3FLVFdVMV96RFZkQ0ZITXBYVVBkcWVoaEVtSjNxdE9XSWktbUlMTHBUbnVuRjhaMmxhUmpQV2dqMnJUN25IdHhjT25aYWx6YzZGWmFSUFU4SThiWFB0YVplQ0dnaW1mV1djQVJsSk9uZ080N0xhMmhscV9NZG5acXFwT3RmbWxKZi04dHhLM0U3TnR3TDhJOVdCN3A5bU8xemJ3ZnNsLUpXV2RR?oc=5",
       "fuente": "Vandal",
       "fecha": "2026-12-15T13:07:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "El fenómeno GTA VI en Argentina y su dominio de la conversación digital",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYnEwMk55NlFZR0hKd0hrUGtjenMweVhjRHpJNExsa1BBa3FsUE10M0dySWxaT1dSNWxfLUlVcTkxelVTZHM0dXdKQ1Y4UGtDOGpCR09xVjl1SF9mX2tWUm5Bb3lBZzNEdldFS05ZaEVsTkVZYkdURzdFdjZNNElBbUtlNXVuVHZCVkhCVDgteFNZeWlxLTlaelU5YVNvb0xJcFBvN1hXOWdWeXB2M2c?oc=5",
-      "fuente": "DossierNet",
-      "fecha": "2026-12-15T12:51:52.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -361,15 +514,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONmpkbUJ4b2t5NjhPOTB5X1QzRndsM2VaOU9DUUxqN19pQjhQYng0NldVRmtQZzhDZWw1bU50LUMtaXFxaWlCSjUyOXdjYzVfaGt6MXdhcGZPU3pLVW5sbk45R1c1eVY4RnVQTFMxRkJUR25KUGhhWFUxRlJpSXRSbUx6ZndxNDk5WU5CQmFkM3FIMDQxbUxpSWFJSUFiS0NJaEQzeGVlcDhmcGZ0?oc=5",
       "fuente": "VidaExtra",
       "fecha": "2026-12-15T10:02:14.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Xbox's AI mod banned 'GTA 6' players who earned an achievement",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZnphemN6R2VhalQyX1ZxYWswNTZKTW4wZGd1dVZFWF9ZeEZ5MV9KTG4wUXgtWVhkd05vNVBIQ3lnRHZUbDAxVENSUFpESXlxVnlweXpOQ3RWb3hxNmlzMUpnOW5rRHF6RmtnZDFB?oc=5",
-      "fuente": "Mashable",
-      "fecha": "2026-12-15T09:59:21.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -550,150 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQb1JOSGZ2d3NUNjNrdGs0MHB3eURsMy1CX2hPUVJmdTNOdnJwbmswQ2FsOXJibTdVRWRvN3BSVDIzc19sdUlEUXFWdVo1Q0laWTN6b29rRjVueThVdnlHUTYxWmZiZGZRUFhsWmd3aUI3ZG1KT0hneXNTTWRJS1hWMFpFSmg4NWpQbXh1LVQ1dXhXeml4RnBtQTJjUDhfSkZteUk5Wk5jcEJjalNUOGpOc1NhVm9MU3dVbUdHTE1PQmk4bGd4UEx5NTI2ei1RNjc1bjJDTGg1QnFrOGREeWZkcXZnY0xaS3JoQzg1eEN4N2F0clVFR0VSdExn?oc=5",
       "fuente": "Sortir à Paris",
       "fecha": "2026-12-15T01:03:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 5 Activities Missing From GTA 6 (For Now)",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GOFZrUlduZHlPTjJGek01YkZKU05WeUk2cTJkbDlyaDBVdW1ocTNfMHFPVTJha2Z5bmZfMzFEd0pMWEpNNkNSTkJIVGxYdVZzVkNNSXRrMXFxWTYwdmg3dE1sTTNfM3Uz?oc=5",
-      "fuente": "SVG",
-      "fecha": "2026-12-15T01:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 5 Steam Peak Hits 239,102 as GTA 6 PC Date Stays Open",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORWFLQWt0N25OMVhxU3NXckllRFZiOHBPNDQ1SmxMbmlCdDJzcjhwdUFiNlp6TXAxdFNpRWJkR3ZxZDRUNjNsdy1wT2oxWG85a1NCVkxYWS1zNlZ4cFgtNmxBaTE5cXdpOWo2LU5kRFRsNzdtMmZGZXNHdGFBU01FNzhwSDZwYjRRZmFQSg?oc=5",
-      "fuente": "shattered.io",
-      "fecha": "2026-12-15T00:56:44.000Z",
-      "imagen": "",
-      "categoria": "Lanzamiento"
-    },
-    {
-      "titulo": "GTA 6: todos los temas de The Chamber 106.6, la lista completa de canciones de la emisora",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPamZtaTcxOWU3akowR3dkblZvRUktRjh0MC12VjBlVV9jSk5fSWtBenBwRUdnYTg2Qk5GRmZzZjUyXzdzUGZINmttRk1xZDBtMzk4UVB0Um1sSERDY3F6ejE1M0NtN3BNdEhrckxjUjNTdnVhTE1uSjk5MldVeHU1c0Y1N1dOWEtfbVI1NzNHRVZtNFhudDFMNDZ3R0U0cW9BTDFlTUFxMEk0c0hvMk5HN1JkSFlpeXFwblNKblVBaGRKODloOXgxTVNsWUFpbEw1bTJ4emt6cmtYbnhTNzN2WFRqRFVXMHpENjJ6M2NPMlR5RHBYaGhvQU5HSGQ?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-15T00:55:51.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: todas las canciones de Symphony FM, la lista de reproducción completa de la emisora",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQk5pZVhKVUc1b182YWtKUXZmRFdKZ2xNczgtX0d3M1BTN1RpdXJfZkE2X0p4NF9JM29kNFNlbTVLcHduRVQ2dmF1c1psNS0xVi1zeHJ2MzFHaDNTWkFvUzVSVE1fSHBvQUQ0ZGVBd2x6bGI5c0VTc213bjdSUy1YTmNjenllbC0xZG0wbGZBdTgtVmpsVVNncTJ0Z18tMW95VFVCc0tPSzlxQWNSOWp5dDVqUF9yU2pxaHgzZkJGdmVhR01NWGtZUmlkbVJxLVJEN2VGSkxaZlNvQmRQNHRGcXRQU3F2UXk2UHQ2dWN1REVfcEh3?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-15T00:50:29.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: Todas las canciones de Stockyard FM, la lista de reproducción completa de la emisora de radio",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVC1MZmNvd051WVNlZUJfUmZpUUROcmdLLVV3RXpxV1FJZm9PVkNZdEVSMzE3SXpQcVFKT2NjMnFmd25oMlp1Tlh1cll6cjRhTDdody1iYWJsSHljd1JjY3NNcDY5VUlZWG9iRWxSbVZiU3RRaGMyYjE4OWpucTNTcUoyX0lwYkczYXdoYnhSTGV2a0tZeEtxVS1GQ0FDVjBGZk50NzdLT3dBOGdfM0lWNGJBeV9pajRmRTN1ZVp0RmxieGFnbk5naHBTVEMyc0RxM0J1UzJWWnlqTE5HX3I5S2JzSjliRVZvTkxROHVwNmVpa0FYamxWVnJWbEctSnM?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-15T00:43:58.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: Todos los temas de Radio On-U, la lista completa de reproducción de la emisora",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOalVuX0lQVTd6c1BYX1FNYXUxV3g5OEh6WXVCX1puZmpGV3VBWk1JY0t2NkJVeXdUWDdmblFZbUdNNG54RGtpSGNIak5uRkRQbTFOWF9sSkx5SG5NTUxhRXhzclJ1Z0VRa0c0WHdZdklBQjFPSGRpaFdxYVZTVkFETjlPYUlGbG1pY09za3JFaUtXbHVqeHI0Yy1iSTRfbHZwcnVPai1xZ3E5QWR4b3ZZLThHazlwNDMzSVZKRDEySE1WTWpNNFVzbnBmWWJWWmV6V1d0bkhqX0F6Z093c2o5cncxcTJHdE9TRS1iTUg0NDh2Zw?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-15T00:36:45.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: todas las canciones de Radio La Ola, la lista de reproducción completa de la emisora",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRDBsVW50eDhlbzBDc1NZMXc4Mk94ZmFuMThvZWxvcnVQSUtBSW9HSl94ZTUxcE9PM1RxQ2hKZTZ2UWpzV3ZqLVFTZ2hNeUlqLWg3NjBkLURnbDUzZ0U0OTZzZ3pDUUxJMkx3bjRLNUhlYmk4c3R5Q3lSZUNCdnlKZDJtaHdNNlNiZFBydjVSX2JEVFRxam1LeERESFpJUENTbzcyLVVLSXBTRllIbTMxUm9ObnZoN3lWNElWS0dTMV92Rnd3S3k3VVo1ckpIRHpKczhJd3NhM2ZpWWpYV2JvdlM0djRDWGJTd2RDaHV4T0QtREtHWWIzZzFR?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-15T00:30:30.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Port de GTA 6 para PC lleva DLSS 5 a las RTX 20, 30 y 40, con iluminación más realista que en consola",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5aXFwcW1CRmJpZVhUQ1lwdkNmNk1DaXU1RG9lR1dYQ3RiTU5qd1lER0wzZ1lOTzRub256eElYeGQ2WVB3TzJhaDhSNElmSVNfcVk0NVlFd2UwRTVCdnBNY0Y5bWZfVXdhUXY1MQ?oc=5",
-      "fuente": "Tarreo Gamer",
-      "fecha": "2026-12-15T00:22:34.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: Todas las canciones de Leonida Jazz Radio, la lista de reproducción completa de la emisora",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdjVRRWNUa05TUnVNamlKQmFSUFI3UXpvWkpjNGY2WGFhUUtJSmRidkxhcU1Sd3A1Z1VkNlRwRGJNLXBCc0xPV0xjb0diYnlmY2k5YjFRS1NJVklVVUVWZXoyY0tqOG8tT05rUDN0VzZTS2lnVWpxbUZJRnBva2I4TU96X0M4UHJWalNYMHlQRHozc3F3VzBkT1dDN3BxdTBnSVRQTkg3dUpKNkRlRFhuT3E5Nks1U3ViX2JyM3BZcmctNFhBdDVpWFpKRE5iQWlJWUlBUFR5d3ROUEFyWFRjNUpuVjZoaUN4NC1SN1VYbm1vU25ibDRYQUw1YUt1cTZTYi1iV2tKaHFEbEd2QWc?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-15T00:21:07.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: todos los temas de Kaleidoscope FM, la lista completa de reproducción de la radio",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd1VwQWJpbHFzTm9QcUNSQVBoV3RXYUNhYnJ6OVJ1OEhRYk80eGlLa241akdDQjNUZWc0Q2RWVkFEWlhLdnN4WmJ1R0RZbUk3WWZqTUVkTjFKU0FzanBvdnNydGtveFRrSGZwY1pFanNPS2VZalpWYXlWbnNQOGZuQXhMNUFzejJvellta182TUJ2ZmxHQTh4SUxNTFZ2WGVfaHFfSFZWX2c2Q3llUjdNMmtDYVE1LVlkNmdhUV9Xc0xRMEZOVE4xNGs4Y0tQQkVFLXZsUDFXRDhrLXRPR0trakFGOVVDWjRP?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-15T00:14:30.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: todos los temas de Honey FM, la lista de reproducción completa de la emisora",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdUx4WlZvcFhYNThJbGRxdHA0T3NnZzE2M2RRRnlLWm5sS1E4bTdfOEJXNXgyMnk1TWI5bEtLT01DNWtCcWVpclhKeFV2V0xxVkp6UEtudUNINWlIOVhlbVhXZnZnMlV0R3N3QUlyMVZnREE3bWRmYVJodlcwUmczV0dGSTk5M1g3OGtkMVNCX0N0TnVQV2FwazJSdjBFZWtEUHgzTnJmTHJMSUhoY1hkWXZDZ0hEdFA1MUFyNVh6QU5XcVE5ZldoNzNORkxMOWRXaWNsNDdzWi01VnpxbzNJeWJsVkVsOGM0RXNKSUR3?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-15T00:01:15.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: todos los temas de Flash FM, la lista completa de reproducción de la radio",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOS3o5NG1BcG43SDZFMzJuMDF3UnY3eF9nUmtGNDVIbHRfTlFOOGtVNFFueG5GYVdmSXI5TzNqYm9NeHlCT1dXYndYcTJlV3pCeEJRdldPdElyVFl4OVAxbnRsTkpMc04zbGNlQWE1NHRjNENfNmx6NFFpVlZWandtby02M21JY1phNkVhTXNuRm0xU0dOMS01SGI2RDNud1loMW9pV25XYS0yaW5nWklXSkltQVdfRU42OElIbkZuT1M4aDVuSTk4N3hUM3BEYTBWZkxRM0hUNEVMb09NTkE0YnR5a0c1M0toc0ExYnBB?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-14T23:49:20.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: Todas las canciones de Emotion 98.3, la lista de reproducción completa de la emisora",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYkptRGp4OVU5RHQ3b1lfR3dhVlh2WGotQXBTR291MGVFVkhEaEtDbXI4UGZNT3cyZ2llWjlQUkRiQ0tmYWVPQUo5Wkt6RGM5VkxXMlpGMkdhb1E4enVzNlc0QTI2TjNqUWhPMC1WV0RLVWNkOVVMaDdZb2hwSUZTSVViMFFrcTF3V01vMWs3elJOS3h3TXZaaF85c05OVzl1bmc0dDJUanRJSERmNWFDNlJVXzJCTHhxaXEzbU1MRmdLWjdKRU5BOGNSLTA2bWdGTWUxeFJxOTJNQk83b082YXVmbTRnTl9yX1N5OEpCTFY0Y0ZDYTJxeWt0WHJENHM?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-14T23:44:09.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: todas las canciones de Dirty South Classics, la lista de reproducción completa de la emisora de radio",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPM1duXzZ5VnYxMEtWbm5XMmdTQWVsQmp0YktkTEpJd291R0RGeHV2aUJnc0FreFBpRW9mSUFhOExTVG4yWElxcE5kNWM2TnRsLXE5WmFpaTBSb1RqbDh4WEN2N2RyWDVVQ3J6em1UQXRiT05LRVNkelZyWGtVVHZ1WW5jd3M2Z0JMN09mdmt1bDRHWXlieTVzZkpjXy0wQ0dhcElqZTJQX3FEM0ktbWdLMHRoOEpsTjNXajExclUtcWJxZmJGbkxNYVo4TjVUV1lnT1g3M212YkpmSDlaNktfZHdkZlBNVlN6YVNzbmp0cnA2Vkt5WkVpWF95Vk5feGdmanhSVw?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-14T23:36:30.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: Todos los temas de Cocoteo FM, la playlist completa de la emisora",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUHhmTkhLVTlOVU5UZThrampnNHhyWFJxNVhuaWh0dG5BTW1QdlJfZExEVUs2MTBGYVlRVVZPekJIdDh2OXFaUDlnMHhsTFBDUy1Uc0pOTTR3ZzRjM0VQVnVpQ0RoSEJQLXBJeDR6NV9rRnlWRkFZYnowRm1DNWJaMEVGZkhrUnBaR2tOQ0VlZWxRWG8xTUsxSGU4ZGxvS2t2QklNeWNaSDM5aDl3eDZBMXdkWndNX1hULUFSenRodU5aTnQzQzI3TlFRWm5Md1JWeW54VUs1Vkw5eWRYZGlCam9laktvTjNzM3ZPVWN4VGxpUDhITFVSblFsT1I?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-14T23:27:24.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: todos los temas de CircoLoco Records Radio, la lista completa de reproducción de la emisora",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUXo3VEZ3cEFIMTNad3hJZldEWTJUemJkRjB0T2xUbzNnT2hHQTVucU93UTBuVjJNLWxvVXU4bG1TY0lfWUJYaXBROS1rajkySzZkd3dGYUdVWVRPZGZXaWVfSEprXzhIR0tTaWxwT3diMXgwalZZZFNEU3lkVWRyNFZ3Tjd1RDAxWDhxc0NBcEE0bDFVM0FvNl9GNU1hZXF1UmF4MjE5UXpocHRZSWVSWXZJcTM5NFRCVWpnU2VoaVVxQUdDa2VBeDlYN1FKSlVTcTY4eFhhaWMwTjY0dEVOSE9GWWE1WWxYXzdtcWlRdjgxSVV6X1RON243TG9nMjZCdUo5eTlJSXpnam1mRlE?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-14T23:20:13.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
