@@ -2,8 +2,44 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-15T01:55:43.023Z",
+  "actualizado": "2026-12-15T04:52:57.251Z",
   "items": [
+    {
+      "titulo": "Rhea Ripley dice que no cree ser el personaje de GTA 6 que comparan con ella",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pYnp5Ty02MnRMZmR3eHhMMXNUMEp6TEhPNHdJYThNNTVWTHpHb190QVRxTkx0MTAxRkZwYXRRX3Vfdll3UnA5Y21ieGN1eG9ncWFOM0M1MzBvWTg?oc=5",
+      "fuente": "https://fomoera.com/",
+      "fecha": "2026-12-15T02:28:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "El multijugador de GTA 6 apunta al verano de 2027 o después, según un reporte",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KX2U1YjRyTWFFZFRidlo4ZGtGdmJqZ2VCMjB2UjZ0bHlaeGRkMHh4XzdNT3dpcTRyTGxmcjNnMkRzRTBnVU1HdFlvSnNuQkh5eE1CZUg5alQ0WDl1ZzlqajZhQQ?oc=5",
+      "fuente": "https://fomoera.com/",
+      "fecha": "2026-12-15T02:13:00.000Z",
+      "imagen": "",
+      "categoria": "Online"
+    },
+    {
+      "titulo": "Travis Scott rueda un videoclip con la actriz de Lucia en GTA VI, según TMZ",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3RjRSNEpkWi0ycWUxYWdTNTB3b0Rmak9VeUVMZFR4Tnl5R2Z2eHg4aVl0RnNQWWM4UEhzRkpwVGw5bFM4WS1NaFkwSTI3ZTNKTDNBd0h2VV9VUC1pOTlUUTVPRHJ6QQ?oc=5",
+      "fuente": "https://fomoera.com/",
+      "fecha": "2026-12-15T02:10:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "The best games I played in 2026, and no, GTA VI isn’t one of them",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ2N3LTV1T2t1T2xVWnE2VVRQQ0tnZHRyWVNrLWcwRld6X2NjTHJFWkRadFh3V3BaOWNvSGtRaEN5bGFpeE5rdWJULVpLb29sWmFsZnV6YkVpYm84NnVIdHVPS0pyMVlRRWpTbDByNW12dnhOUEl3dy0yOHRTdU96dUU0QjlVSmJFeWd6c3FKb0ZnalRDM3NFdm5yaVNwdkJTTzFqbzhqakJyOGx0elI4bQ?oc=5",
+      "fuente": "Digitally Downloaded",
+      "fecha": "2026-12-15T01:58:32.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "GTA 6: Todas las canciones de The Vault Radio, la lista de reproducción completa de la radio secreta",
       "resumen": "",
@@ -167,6 +203,15 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "GTA 6 hides a rare, free car you can completely miss in Chapter 3",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmFlVDZUd1pKeGVnU3N0VlUwYlZaZXpJWXpteWk3VE1PV01aVmR3NDZmal9EMzlUWnlKN05KcFl4Q0hVRm5HdUtjMWh0TWZ3Z3VqbkZEdEVDTXUwanlLNTRNVy11anJ5SmUzeV9FVVdCZi15b3M5THY0OXJHSVpJSWJyVjg2VXpFM1FhdExDWmxTSlFKaGNzaW53?oc=5",
+      "fuente": "Mashable",
+      "fecha": "2026-12-14T23:33:27.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
       "titulo": "GTA 6: Todos los temas de Cocoteo FM, la playlist completa de la emisora",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUHhmTkhLVTlOVU5UZThrampnNHhyWFJxNVhuaWh0dG5BTW1QdlJfZExEVUs2MTBGYVlRVVZPekJIdDh2OXFaUDlnMHhsTFBDUy1Uc0pOTTR3ZzRjM0VQVnVpQ0RoSEJQLXBJeDR6NV9rRnlWRkFZYnowRm1DNWJaMEVGZkhrUnBaR2tOQ0VlZWxRWG8xTUsxSGU4ZGxvS2t2QklNeWNaSDM5aDl3eDZBMXdkWndNX1hULUFSenRodU5aTnQzQzI3TlFRWm5Md1JWeW54VUs1Vkw5eWRYZGlCam9laktvTjNzM3ZPVWN4VGxpUDhITFVSblFsT1I?oc=5",
@@ -237,6 +282,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-14T21:37:17.000Z",
       "imagen": "",
       "categoria": "Noticias"
+    },
+    {
+      "titulo": "Cómo conseguir el coche más rápido de GTA VI: un cupé corriente y el kit del taller de hot rods",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTnNUdVdfeTBNb1pGNnlQSnN5blVtNVZ2V245b0JzeVZkQzR1d1JzdkFaZkd0TVRlTUx2UFBiTFhmMEJoelMtcS1NMl9PeExxTTU4TWk3YWI1YXltTWE3WGp4VmtfMmFrOXQ4MExuNTVxRDVTaXlJUUVHQzIzSEFrZ2JMMXRJYl9lcmsxUnE1T0Y1cURZZ1Nwbmo1MnJqUmMxLWRKeHJqY3hrdEdBeGVYYWhmUk1TVW1vbzBBMkN1SUNFNFgzeFkwOEl2WTdiMGRCa1HSAdcBQVVfeXFMT2gwaXNMU2d5MnhaNUJVcnV0TEphQ1ItZ0J2OVFqU0xPYy1QOG54SUtyNEt2VE01dHlKalkwLXlPelYwQmdhVkV4Z0ZvNmlkUE13Z256eUlyNDhPYmVtRkNBdjdYWFYtNXRCZEZKSVE5Q2Q3dXEzdmRRc2p4WWlEdjl1NUlHMWc0endpdk9qSXRPWjlzeWxsYUswdWo5RXRBcWJxbUxwOW9UTTM1UTR4aHM2ajlFRUpteTNpUmpqU1JMVUtKVzFyTGM2U3lISVJQOUpFTU1lMHM?oc=5",
+      "fuente": "Areajugones",
+      "fecha": "2026-12-14T21:29:36.000Z",
+      "imagen": "",
+      "categoria": "Guías"
     },
     {
       "titulo": "Take-Two Interactive Software loses 9% amid mixed views on GTA VI monetization (TTWO)",
@@ -455,15 +509,6 @@ window.GTA_NEWS = {
       "categoria": "Lanzamiento"
     },
     {
-      "titulo": "GTA 6 hides a rare, free car you can completely miss in Chapter 3",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmFlVDZUd1pKeGVnU3N0VlUwYlZaZXpJWXpteWk3VE1PV01aVmR3NDZmal9EMzlUWnlKN05KcFl4Q0hVRm5HdUtjMWh0TWZ3Z3VqbkZEdEVDTXUwanlLNTRNVy11anJ5SmUzeV9FVVdCZi15b3M5THY0OXJHSVpJSWJyVjg2VXpFM1FhdExDWmxTSlFKaGNzaW53?oc=5",
-      "fuente": "Mashable",
-      "fecha": "2026-12-14T18:08:29.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
       "titulo": "Banda sonora original de GTA 6: Justice dice que el jugador medio solo oye un cuarto",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRnZ1UGpEQTllbEZ0enB3UUpfSjBvMVNjZGhSNktwLTY5MVZoNVhGRlMzZmtpN08xNGpRY2x5S3BDTEdpaG5oTXRzTk4zclVtYl8zVGNESmRPaTNhaWxhcUt0UE8waU5vYWJDUVVLZnFtbW9PQzRuVFozaGFsSjVUX2RZaGtCVVlrUlYwUzdsdHV2ZV8xSWNuNnpiSE5wdUllUVMwa0sxVlFUWDVmMmRwWVlJRnhFMzA?oc=5",
@@ -538,7 +583,7 @@ window.GTA_NEWS = {
     {
       "titulo": "GTA 6 supera a Clair Obscur: Expedition 33 con 10 estatuillas, pero el récord tiene trampa",
       "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT09GbWdGU2tLcC04Yk9UbFk4dkl2N2JUcjBFUlF5Y3ZQSFM1Z0RxMTJCbWtqdkdCZ3h6UU43NTEyMVV2OGVkbC1FY1JGNjVWNmVPRUhmSnRiMmhxSW9sU2xQX1B1OVVhaGlJemN4Z0RZQnJ4LVVNUU9pU0tnNTRTQw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb25KYjBzVmNjWU5BRkVXaFJWemFQV0VvUU9rb0NwN1JiaUQ4azdORGRKZ3RzSWVHWS1vNlVGcEZTNFVPZ1loeWZjVEJDVHBWMmVha1dVYVlvcVZzRmtOUjFFdVhrd3ltdnM4ejJFZVBQellocjJGYW8tLVZTcU1NTXFB?oc=5",
       "fuente": "Las cosas que nos hacen felices",
       "fecha": "2026-12-14T16:41:37.000Z",
       "imagen": "",
@@ -651,51 +696,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-14T15:55:05.000Z",
       "imagen": "",
       "categoria": "Noticias"
-    },
-    {
-      "titulo": "Port de GTA 6 para PC sube hasta 15% sus FPS en tarjetas de gama media y estrena DLSS 5 para las RTX 50",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84c2huaWxzWXMzSkFlQlZ0RGdQc0lIY29wUnFlNjFKc1UwaGZRTFdCek9aVC01X2VUeUx3OXdwbFM2WHNWZDZFYkxIdEVOd2RTZWd5TzZ0aE5rUHItSWYyNVBKS3ZHanRRZHZZSEIxUVUwQkNOY0xYYWtoS0g?oc=5",
-      "fuente": "Tarreo Gamer",
-      "fecha": "2026-12-14T15:50:30.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: Xbox corrige suspensiones por logros y baneos",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNmV5T0tQMmNlWklKZjJmVGJvQ3VDaUlHYk9ORS1Gam9PdHNOVGwybFRBczJCLTJtOVo4blNpYXZKd2hteU9jZGlySVB1YzYwcGxUWkpKRUEzcHg0RlhXbkx6RndKMjdUX2xUN2k0dThIYV9pc3pOMDA1LVd5VEI0OThfSjFwTENGNU9NeTNKSjgzSkJKSjlB?oc=5",
-      "fuente": "games.gg",
-      "fecha": "2026-12-14T15:49:09.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Cangrejo gigante de GTA 6: cómo resolver el enigma del puesto avanzado de Pelican Valley",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZVdQSS0xUkhtek9kMlhKRmstMzhGN0tFdWlpbGxBYjZuZ214cnE3bXBxclZZbDVVUnJsRU40T2Q1ZDJGbVNveHFUNGpkSUpJR093dTFKWHA3OE9OY3Y2Nm0ydG1oNmRUcndteHBtYUZCU0EzbTFXbHlMbTkxd0ppYm05X3hfSWswQVVPbFU1V3dZM3ZJaFdISTlZWTVmaGtSY3d4MmlIbVVLcVFYMTRaaFhyek5WYURVdnY4QURqVFI0UFRWOVdBVlJTZVhtZWxvOU55RVF3UkE3MHVEM0g2NmdvRHBET2V0YVU2YXZwbUdXZ3hkX3R3Uld5dw?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-14T15:45:07.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "GTA VI en PC sin la participación de Rockstar: ¿qué lograron los entusiastas en tres semanas?",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM1VxQldCTUttZVdCakVzUVZIRXVENUVUdkZEVlk5akQwVGpLMFVXcnJYSFdHRzV1QmVMODJKck5GWnJYdURncDczV2pZc041dlU3Q1dpOXdzN1ZMSDFNR1BQX3Fldkh4WGE2YTNUX3UwWnV1RkVlMWJDR1REenpfY0VITGZUTDVlMlVaeHVWejZNRFFmU2FJTU15ZTM1cTJVc2V0cGszMjlWRVRlWlppUTNHNTNkSmNuYUd6WGM5bl93ZVRJcFkzckJPdHN6S0RoY2kw0gHYAUFVX3lxTFBKSHVMc0YyNDhrLTgtNEdJc0NLTjBDZUh0YjNuWW9rTEZ5dmdKODBqRHl4VzdyalByVDR6M1lDWFRESUZKSHpDMzRjM3RBY0ZaX19GV21RbVBvemFqRXRTWUUtUkFPcGVzcVk4X0pYd043bEhqZW9TYW1Ga0VFdXc3ZW8tZEtJOGlpNm9XdDJySmxhRHJzcGxtN2UzMWZTSXE2SVRGMzBxSFRpMnlBYy1kWWNjZHZNdXV0LWtPUUtobFlfdEMtcVRvWUgzX1BpbW1yejA5eFdUMg?oc=5",
-      "fuente": "iXBT.games",
-      "fecha": "2026-12-14T15:39:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "One-Eyed Willie’s GTA 6 Location – How to Unlock the Auto Shop",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DSkY3Y0pUbWJJSUI2dkdpbEZHZmExNUQzWUxnZzhTN1FiMlRUOThob2swRkFwUFhERXlYcmtGWTN6RFVaUG5ON2ZmUHk5RGZDWmVhbW4yOEtEcWc0SG1sdXF5THpWWnFJYUFsWVkyNExGUQ?oc=5",
-      "fuente": "VICE",
-      "fecha": "2026-12-14T15:36:00.000Z",
-      "imagen": "",
-      "categoria": "Guías"
     },
     {
       "titulo": "GTA VI llega el 19 de noviembre de 2026 a PS5 y Xbox Series X|S",
