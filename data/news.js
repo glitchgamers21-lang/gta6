@@ -2,8 +2,35 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-15T04:52:57.251Z",
+  "actualizado": "2026-12-15T08:11:35.557Z",
   "items": [
+    {
+      "titulo": "GTA VI convierte un meme de 2008 en una app",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjVzM3NMLUFmT2tVOXN2LURwT3hfVjd0WDNOTjl2dHlpTnVpYmVCNWNrblVtVmhsRVB1UWU4RDdpUkVmeERrUm9WeGVyQVhzZFM1aC1aVVZxZkdXQmVKQWdHajVyQlAzRnNFcGxITHdhcnNObXg0ZnBGWGNyZU5iWV9Ib2R2YXFYWW85QnZsQ0pDVHltbVdud0ZLdl93X2NhUy0yRlhxaTlkUTQ?oc=5",
+      "fuente": "MuyComputer",
+      "fecha": "2026-12-15T08:03:43.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 hides a rare, free car you can completely miss in Chapter 3",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmFlVDZUd1pKeGVnU3N0VlUwYlZaZXpJWXpteWk3VE1PV01aVmR3NDZmal9EMzlUWnlKN05KcFl4Q0hVRm5HdUtjMWh0TWZ3Z3VqbkZEdEVDTXUwanlLNTRNVy11anJ5SmUzeV9FVVdCZi15b3M5THY0OXJHSVpJSWJyVjg2VXpFM1FhdExDWmxTSlFKaGNzaW53?oc=5",
+      "fuente": "Mashable",
+      "fecha": "2026-12-15T06:35:06.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "The 10 Best Pop Songs on 'GTA 6's Soundtrack, Ranked",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91SU5PRjkwa2RfZTdSdHBrMElwNHpyZmQydFpDaUtVTlE0SGxhRDFyLXNSaWRvOGVDXzVLNGRiMkttcXpfVWpFZjVQU0xxWGtWblpMVVBULWJqRTZLTHB6Qi1ZenkxRll1N0FYMA?oc=5",
+      "fuente": "Collider",
+      "fecha": "2026-12-15T05:22:12.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "Rhea Ripley dice que no cree ser el personaje de GTA 6 que comparan con ella",
       "resumen": "",
@@ -12,6 +39,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-15T02:28:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 para PC supera los 50 Jugadores Simultáneos en su Multiplayer Online gracias a SixM – Guía y Videos de Gameplay",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNenJvRXg3TDA0LVhRaFZmS0haU3FMd2RxN0tWNWI1d1VQVWxKRW53Y2RxLVNOamNCZnRUZVJzUGhsMGpPVXFVRWl4aE5OMk10NWt1UkhmdmJXUlBiQlE4YW1rc1psbkc5UlVJTVZYaldUYVF2QVUySU1IZlpkeXJjeg?oc=5",
+      "fuente": "PC Master Race Latinoamérica",
+      "fecha": "2026-12-15T02:23:14.000Z",
+      "imagen": "",
+      "categoria": "Online"
     },
     {
       "titulo": "El multijugador de GTA 6 apunta al verano de 2027 o después, según un reporte",
@@ -93,6 +129,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-15T01:03:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 5 Steam Peak Hits 239,102 as GTA 6 PC Date Stays Open",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORWFLQWt0N25OMVhxU3NXckllRFZiOHBPNDQ1SmxMbmlCdDJzcjhwdUFiNlp6TXAxdFNpRWJkR3ZxZDRUNjNsdy1wT2oxWG85a1NCVkxYWS1zNlZ4cFgtNmxBaTE5cXdpOWo2LU5kRFRsNzdtMmZGZXNHdGFBU01FNzhwSDZwYjRRZmFQSg?oc=5",
+      "fuente": "shattered.io",
+      "fecha": "2026-12-15T00:56:44.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
     },
     {
       "titulo": "GTA 6: todos los temas de The Chamber 106.6, la lista completa de canciones de la emisora",
@@ -199,15 +244,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPM1duXzZ5VnYxMEtWbm5XMmdTQWVsQmp0YktkTEpJd291R0RGeHV2aUJnc0FreFBpRW9mSUFhOExTVG4yWElxcE5kNWM2TnRsLXE5WmFpaTBSb1RqbDh4WEN2N2RyWDVVQ3J6em1UQXRiT05LRVNkelZyWGtVVHZ1WW5jd3M2Z0JMN09mdmt1bDRHWXlieTVzZkpjXy0wQ0dhcElqZTJQX3FEM0ktbWdLMHRoOEpsTjNXajExclUtcWJxZmJGbkxNYVo4TjVUV1lnT1g3M212YkpmSDlaNktfZHdkZlBNVlN6YVNzbmp0cnA2Vkt5WkVpWF95Vk5feGdmanhSVw?oc=5",
       "fuente": "Sortir à Paris",
       "fecha": "2026-12-14T23:36:30.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 hides a rare, free car you can completely miss in Chapter 3",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmFlVDZUd1pKeGVnU3N0VlUwYlZaZXpJWXpteWk3VE1PV01aVmR3NDZmal9EMzlUWnlKN05KcFl4Q0hVRm5HdUtjMWh0TWZ3Z3VqbkZEdEVDTXUwanlLNTRNVy11anJ5SmUzeV9FVVdCZi15b3M5THY0OXJHSVpJSWJyVjg2VXpFM1FhdExDWmxTSlFKaGNzaW53?oc=5",
-      "fuente": "Mashable",
-      "fecha": "2026-12-14T23:33:27.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -320,6 +356,15 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeHVFS19tNlJEdUNxZ0l3enlsWDh2NV84U3ZfNlhBaXVNUWRYN2JjNGg1ZW04eTk1dFRTVGdueTBKQWN2MERuRC1ubDlBdm13T3IyR21CYlhVY2pqMV8tbVVTdXlkSnJYWkxwLXMtdGdGTFJDWTlEMGxYWnl0MXUwRTdLUGkzVGItYlBnaDROWnh1OXNtMkE?oc=5",
+      "fuente": "Polygon.com",
+      "fecha": "2026-12-14T20:48:47.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
       "titulo": "GTA 6 Is Just A Cozy Life Sim With Guns",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWSnFyVU1SVFV6Z0pKUE1vbjg4MkwtNUFjUWFnYW9BUnBWWmFNSVR5LU9nMlVnNFQtVndLWWltNUVJYzZyc0czMl9PX0F6UGFyd2JDaXBnUFNqc0FfYlJ5SE9ITHc1NFg2bWoxLXZHbWpQeW5BNTFodXAwT3ZCUlk?oc=5",
@@ -345,6 +390,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-14T20:04:09.000Z",
       "imagen": "",
       "categoria": "Noticias"
+    },
+    {
+      "titulo": "How To Use A Cheat Code To Turn GTA 6 Into A Chaos Simulator",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMWFadE4xaTR5ZVdjWmdDaUNrQzRxWF9PU2tnNFhydVBYajZSUXk2dTloV1JOdlpBTkpJdVZQb0hCcVFkUno5R0lnNUFTM2tfOEM2SmNudlE2NVZWelVXSlJ3dmpoNmpON1VjblJFTDJnNTFtLWJIUkhUTlRqYVpFNW1qenZubkM0QjZMZG9TREtPbTBC?oc=5",
+      "fuente": "Kotaku",
+      "fecha": "2026-12-14T20:00:53.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
     },
     {
       "titulo": "'GTA 6' finally gets a true price drop on PS5 — save $10 now at Woot",
@@ -640,60 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSnZCQlVyZ1ljX2VKNDNOTTRqTERRcnplSDJ3TUs5MXBlbzd5c21TUk10dllGdVNvVmRtYkgzZnd0SEI2SmFURm1MRmU3U1ppeXBwWWNTYVpmVUpQUjFfNjlRVWM1LTlvZnJ6WWY5QlE5eTYxc1RIQUlsWVh1R0NOR1hmclpsOWlvVHI2cXlZa2c4VmVKaUoxbHJORW1iQlJZSXZSNlJza0IxYkhMaHJFTFN6dHJiNEl2TVRfb2lza1FRcFB3MFNFaXRn?oc=5",
       "fuente": "Infobae",
       "fecha": "2026-12-14T16:10:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "¿Deberías disparar a Mattia en GTA 6?",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPczN1b3IwNnJhVmhUOEZHS1JlajI2OW1TR2YwS0FXT0hSd0tRbFdRVXBzTll1N1NRN1BXaG9FR1FYRUM0YThZRHFWVGFpYS1PRzE2WUhMS2VFVnhGRGNPNEltNERCbHpDTnR4ck1zWUM4ZUc4ZkpQbXMxS01VWnBmQXBQWnI?oc=5",
-      "fuente": "Eurogamer.es",
-      "fecha": "2026-12-14T16:09:50.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Si fuiste baneado de Xbox en estos últimos días, seguramente fue un error: GTA VI y Microsoft tuvieron la culpa",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWHczYkYwb0c1QlNBTHd0X3BCZ1BxNks2Tm1idGpJWjNJZWhadmNZVFpOM2Jqd3M1NFRaTHgzbGEzb3A5OFJHQldidzYtS1VWa3o0cHQzdS1xN3RXTjhWb3F6Zm5keXlsMkJ6cWZtQkxTOEZtaUJod3lDNWRJc2tieng2TG91Um1aZFdMVmx5SHNZZUVXMmQ5SG1JaTBGZ3hXZ0VsSk4xbGhpS29HTU8tcVJpM3dPUmItWHlid1ZWdjNDSEp4djVJ0gHMAUFVX3lxTE4zMFZvNDBYVGtiYlViYkQ2bTJVVVNiSTVMWFlyYmFmSUZBZnl4S0ZLWjRBcXNkamppc0ZadEFuMXhnUzVZRzh5RnI2eXZ6QVByaFRmRDc3Q2syVXE3QzBZcFRJdGhQX0NzLVNCR3A4UE5JMWZDUjVUeFpzMUxRS1N5Q2hacmFPYS1jbm1hMzlVb2tkMUozTVgwVnZXSFAwcGhsRlE3S2ZRVmxieDViU01ST0d1eHZhcUl6ZW1VTXF6T0N6RjJKMXV1dGlZXw?oc=5",
-      "fuente": "3DJuegos México",
-      "fecha": "2026-12-14T16:06:33.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI's Depiction Of Coffee Is An Indulgence I Appreciate",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Uam1ZcmxMUjBpM19LNnlpenJrUUlaRzdiRURBNWhRcUpsZ2pZbHNhSzdkaGwtWnVjTEFPcFFWTFNRV3VTMTgwMHdjQlVlclEt?oc=5",
-      "fuente": "Aftermath",
-      "fecha": "2026-12-14T16:02:34.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 da el salto a los Smart TV Samsung: cómo jugarlo sin tener una consola",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbXdhUnA2UFJRZ1RfNndKeWhmZFRSMU95SlZVZjViaGwwMVVuTTZvSVR1cm9nZnJzbmJqQmVYWkJIMTJwcFJEaG12dlExcEJMMVlQM3lKcjRhOXdZMzdIbFl3Z1htVDJFQ0w3a29FNHd6NmFQenluWGNNVTNrX0lzVGttQVlGTXJORnE5Y3Q1WkJVeFNyMVhCN0dGSWZVaTdJQV9uTml5NnJraVU?oc=5",
-      "fuente": "MDZ Online",
-      "fecha": "2026-12-14T16:00:00.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "GTA 6: ¿Pueden Jason y Lucia sobrevivir juntos? Los finales del juego y las decisiones que hay que tomar",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSDgwRjZNTmxYTzVOc05zVGFScGpsV1U2LThSV3NVREpIY09tZ1pEVktHRzJoSm5BYVlfdGVqNVhlcXR3X3FKaDI2U0xWUUV2RkJvRnFqdUpUemE4amRjZTM4WXBMSzA1VndaNHBIalNWZm9kMmJ1ZnRIVm1uS3V5VHA2bVotUS1RNEFFaS1fOFU1U3oxOXkzZGpIVFdXajAyTkpyeHFlVGJNUnBNSVJ6V0dyYzNHR0hKdVJXQVU1X3VLaHhLRTUxRHptdE1Kcy1jTy1EM195NDd3UWVR?oc=5",
-      "fuente": "Sortir à Paris",
-      "fecha": "2026-12-14T15:58:08.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Huntress alerta sobre falsos GTA 6 para PC que buscan robar criptomonedas",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEYwV1BsX3ZOaDF1eWFqX2VwMkRDaDZpREJ1ajFhM3JXdlJXSTlZZ3pNNldNX2pVdVJseERHZXZHYTV6b2lkT0xnVXRObHhDczBtTGd3U3I2dEhTM2dfYnhfazgtbTdDUXotVXZiRFl6QlFvblgxWER3TGhLTlFQdjIzdWFyaEJjU0ZfMUNKXzgwOGpnRjZwY3dxNUJsMHJIeWlTX2lZcEo4ZjR4c0NTV1Nn?oc=5",
-      "fuente": "DiarioBitcoin",
-      "fecha": "2026-12-14T15:55:05.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
