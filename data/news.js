@@ -2,8 +2,71 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-16T07:12:37.487Z",
+  "actualizado": "2026-12-16T10:02:13.621Z",
   "items": [
+    {
+      "titulo": "Xbox's AI mod suspended 'GTA 6' players after they unlocked an achievement",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZnphemN6R2VhalQyX1ZxYWswNTZKTW4wZGd1dVZFWF9ZeEZ5MV9KTG4wUXgtWVhkd05vNVBIQ3lnRHZUbDAxVENSUFpESXlxVnlweXpOQ3RWb3hxNmlzMUpnOW5rRHF6RmtnZDFB?oc=5",
+      "fuente": "Mashable",
+      "fecha": "2026-12-16T09:53:12.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6: los mejores easter eggs y dónde encontrar sus secretos",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTR1RRcjVyTm5YVWdFSWpWaGlYMXdoSU10Z0pzUXlOTGptelkybGhyZGh3WTRtZWpVcllidlFuT3lZTkt6d3Zwek5PSVNBTUJ6SmxvN3RUS0NnYW8?oc=5",
+      "fuente": "Red Bull",
+      "fecha": "2026-12-16T09:42:04.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
+    },
+    {
+      "titulo": "GTA 6: Los 35 requisitos para desbloquear el trofeo «A Long Road»",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQVjNxNUpNMTlxQ1hTVllsdTljdWZnYkpUYjU5QUtBZngtRUs2REd3MjdBb0VKcFRJeDNBQlViLVNKOTRLLXZCQUVDSnRlQ0YwdmhRUFdVVWpyZXVscWVoUlBMUkhPaDRTTVU2V3hn?oc=5",
+      "fuente": "Red Bull",
+      "fecha": "2026-12-16T09:42:02.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Epic cree que la IA podría hacer un juego como GTA VI en meses: qué dijo y qué falta demostrar | #Games #GTA6 #EpicGames",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTXByYTRYYjhvdmJ0U2M3dmZycUIwdXlnMUJmcHNUNWRhM1Z2MWR1emRPMWEyY3EwekROVTFIQTlFYXZSSkdvSmE3d2FaNGhCbUZJYjIydnFrUVJBbmM4d2xkQTJVa1FLNTFwTVp3MmJfWDh5MjNBb29LTjRqbklYbXE3OGwyd0FIVnNCekFuYzRuOHhlMjBBM0JB?oc=5",
+      "fuente": "MultiAnime.com.mx",
+      "fecha": "2026-12-16T09:36:46.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "Un logro de GTA VI provoca suspensiones erróneas de cuentas en Xbox pese a la corrección de Microsoft",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2Q4bDltTFhmMi1leG5oVUM0TmVXRnZQTTk1cGxDbG9FZFNWN3oxWnp2RTV5ZWFpZ3RJR1pTZk1JODNidWtib1ZHM3FNOGVTb3JhZ2FHWmNTeHNYZklVYV9Ma2FlVnJmWlF3aXU0SVlSM1c2ODNyZl9SSUgtQzRTQWpyWHZQRDR4LUxUY1B5Q0x0RlFUeGFxdDZfdU92cmhDdjBjM2k5WjJDMTdTLTAwbW9QOUw1TXB4aV81cHJRZ2tHb0VIbkY0aUdObUJyQ1gx?oc=5",
+      "fuente": "Fanáticos del Hardware",
+      "fecha": "2026-12-16T08:51:07.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Casi la mitad de los dueños de una PS5 han comprado GTA VI",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ0pQQnFJSm1mbUt3TzNxLWtrbXFod0czUkNnYlh0QldTUGtaUndEakFiSTNjWldaQ3kzbHR2bFNQNDJ3OFlfdXNBVE5QUjlEMi1fTGZLSE1jRmt3RDdvUTVDUFFMUFI4emNFZEpJT04ybjJXdjFUR3Q1S202MUlhZ3FVaDZJdDYxM0hUSC1qZzBLWHdMWXRnWHhfQTl1NF9LM1g1TnlCMFJ3ZEZzaUpCeXEwbWl5aGJzeC1tR0cyRVFhWDVXRkJLdXEwcHhhanQyWXRlOEJpbFNGR3dBMFpj?oc=5",
+      "fuente": "Instant Gaming News",
+      "fecha": "2026-12-16T08:21:38.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Una misteriosa fecha descubierta en GTA VI desata las teorías: ¿es realmente posible volver a Liberty City?",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbTM2UENLMWY4MWVjQlY1S1JBdTM4QkJVc2RoV3ZLei0ySjRHRl80LTN3eHB0OTBDODh2eDFTXzMzQ3Y5Umw4d3UwVXhTZktRdzA1Y1VMYzhUMWFSMmEyU2t6TWxVdUFmSEtEb3pVMWM1ZlRSZDZ4MTVKUDN4a2cwa0Q4cndqbXlhVWJUdXNPQmV3OGlUVjFFaVNaOVFQdkdxQk9MRmxKSlp5aXhSd3lyRmdLeURpM3g0RzJHTkNMQUNhM29hbVVGZ3hKaU04aW1uQlJJek9WSktGeElXZjJr0gHkAUFVX3lxTFBJZ2tnZlpGZVoxbTVaRUJkYy1hRm9ZSHBvdUxpUnJNcy03YXNnU2VTM0ZSbEo2SlVucVNtd2d1bzlxbmJFWFpDMWZUOXV1a1BKWnJmLVZ4dF8tUmhUMmM4Rng2TjA3U3dMQjV0WER3U3pubndseVdVUy1TU05JalZZd3ctZlZqZEp1UVNlLTNVejQzejJueFdBcFBXRU83NTJiRWJaZE1pQlVET2toZ1dzR2dJVjRsLUZvTE9GeVdmQkJPQWx1N3BRVGdDc2xGcWZYY3ZkRmVtSTQxc3V2UW1MTk5aaw?oc=5",
+      "fuente": "Areajugones",
+      "fecha": "2026-12-16T07:57:34.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
     {
       "titulo": "Un fallo de Quick Resume en Xbox elimina objetos de la Ultimate Edition de GTA 6, según los jugadores",
       "resumen": "",
@@ -52,11 +115,20 @@ window.GTA_NEWS = {
     {
       "titulo": "After 60 Hours in GTA 6, I Hit a Wall. These 6 Settings Rekindled the Spark",
       "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2tMTFVPaXVEeTMwU0UtYkxmWG9LZndOLWZTLS1ZSXE1UnFKb2w4Q2p2blBOeEpyUXJhQlByTF9GU2tsQ0RBTTN5VDZLOFEzTG80S0dNelJrNmFXemFtNFUwYk0wU29GLWJjQTFUMWVqRTkwY0xIVVdTMEh3N2YzSVRzZHhOWkxJTjAwS3cxc2pqY3lQa1NsajhXdkd2Z3NrbTZEQk9pVU9LLUpQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeWJUcWxTdWQtTkJKVldpS3B5aEJ1ZTVZWS1waG1jVDNVcDdPRWRwckpyT2dZQk5jcnpuNDQ5VmhhbklBSHVobGVHVmNuVnVxYW9NSmF3SjZXRWNOWkxEV1VrMWVoUGRjVjFiMUFDOVB0d2JyRFpTcjJScnRvRE44SndDZDNJd3I3cm5hZzB6WGZ1d3F3ZDVQSWNvOEJtWGoyeFpZREE3S1NmcFdWWUE?oc=5",
       "fuente": "PCMag Middle East",
       "fecha": "2026-12-16T04:48:29.000Z",
       "imagen": "",
       "categoria": "Noticias"
+    },
+    {
+      "titulo": "¿Messi aparece en GTA VI? La carta secreta que hace referencia al astro argentino en el videojuego",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSC1HY1A0Vm5BVkYwcUdIQk9uQlRHUjh3cENqelVKWDRoVE9LZGxJaEQ2akl6MXVRNGtKZlRDaHVQR0R1R29Id3JLbjFEQlFyVzZ4cWFLb1pER19wSWpaRW1XOWN3QUUwamh5SkZFQmZPTTNBUEYtQjlfNnBpTnVRYTc0T2hMOEhWelowSEhVR18xZzlzNE9kUFdZWURCeFc5a3lTUTBONkFDTzFZWVlnUVo3ZVIydmRJRlFJRENzRXJDcG5udDRCa3MwdEVQZ25YVUlCOTNRUTRQNFgwUV95YjJMMy0xZEhxM3NrOXVvYw?oc=5",
+      "fuente": "Estadio Deportes",
+      "fecha": "2026-12-16T03:16:15.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
     },
     {
       "titulo": "Rockstar baja una docena de ports de GTA 6 para PC en GitHub, pero los más populares siguen con vida",
@@ -93,6 +165,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-16T00:40:00.000Z",
       "imagen": "",
       "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "GTA 6: Todas las misiones del Capítulo 4 y cómo completarlas",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0ZMVjBHNDFRS3JJWFRTNDFzTGthY1B5bDNwUFBhTjJYLTRQN1IwWUlhUnNmVzVnVy1xenBDY0ZHY0xKWlRVQ25Ec3VTVFNxU2s2N2wwYzh3TjRGQmE1NmxHRE9jQ2t0WHhRYVZrSFV3RHNLVDROcm9OenJzSXdGZnZHRWRKeVdBZDZGS3NFcEVMNmZnSTNYcE1JbXZKQdIBowFBVV95cUxPdkxCdVd0X1E3UjM4V2hSa3dsSnh2VkZ6SGdjeENOZ0JldEROYkVra3dfOFA4RnJhbzRFT0NkNE9aZXZfY2twd21KcG85ZFZ0d01uZzZjaXFhS1QtLTR5T2tOSDdZTmJfcjlhWGRDNmZSbE5iMzFuTHBibXpfM0s1N216dzhSNU5Gb3Eya2dpdmpuNTV3cEtsWDZOQ29YaHBqX1dV?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-15T23:49:00.000Z",
+      "imagen": "",
+      "categoria": "Guías"
     },
     {
       "titulo": "GTA 6: Trabajo sucio - Misión al 100%",
@@ -284,15 +365,6 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
-      "titulo": "Xbox's AI mod suspended 'GTA 6' players after they unlocked an achievement",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZnphemN6R2VhalQyX1ZxYWswNTZKTW4wZGd1dVZFWF9ZeEZ5MV9KTG4wUXgtWVhkd05vNVBIQ3lnRHZUbDAxVENSUFpESXlxVnlweXpOQ3RWb3hxNmlzMUpnOW5rRHF6RmtnZDFB?oc=5",
-      "fuente": "Mashable",
-      "fecha": "2026-12-15T18:10:37.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
       "titulo": "GTA VI pierde el puesto como juego mejor valorado de la histora y deja el trono a The Legend of Zelda: Ocarina of Time",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOa3NGOGtfYTBneUlubnBLcHQ0RUpmVlhRMXY0aXBNOGdlSS14WmJDTjBqcWFPWldJYm1kSnJacjRZS1lHMGZfSE9ybnZSdTF1VFFaWUtQU0gzNDlQcWpfY1ZoWThhYTcwVTRLTjJlUWFyeWlsUFVINHJPZk9yZzZTQzhITkN1c19PbTNBMWlINE83ZVhKdEUtenpzZTlZOWctWEJ6bmVNUDB1LURQM2Q3Q1QyV2pSTTNUME8yQkY0aXVLT0xQazRnaGJUdnljYXdTbzZtUU9obUM4MDNUckwxZncwUlNRc1hKX3ZGX1kzTGhpRkJqT2dKekFDSS16bVRpb3Ztam9Ta0R0UmJYTmFqXw?oc=5",
@@ -318,15 +390,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-15T17:44:08.000Z",
       "imagen": "",
       "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: Todas las misiones del Capítulo 4 y cómo completarlas",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0ZMVjBHNDFRS3JJWFRTNDFzTGthY1B5bDNwUFBhTjJYLTRQN1IwWUlhUnNmVzVnVy1xenBDY0ZHY0xKWlRVQ25Ec3VTVFNxU2s2N2wwYzh3TjRGQmE1NmxHRE9jQ2t0WHhRYVZrSFV3RHNLVDROcm9OenJzSXdGZnZHRWRKeVdBZDZGS3NFcEVMNmZnSTNYcE1JbXZKQdIBowFBVV95cUxPdkxCdVd0X1E3UjM4V2hSa3dsSnh2VkZ6SGdjeENOZ0JldEROYkVra3dfOFA4RnJhbzRFT0NkNE9aZXZfY2twd21KcG85ZFZ0d01uZzZjaXFhS1QtLTR5T2tOSDdZTmJfcjlhWGRDNmZSbE5iMzFuTHBibXpfM0s1N216dzhSNU5Gb3Eya2dpdmpuNTV3cEtsWDZOQ29YaHBqX1dV?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-15T17:32:06.000Z",
-      "imagen": "",
-      "categoria": "Guías"
     },
     {
       "titulo": "GTA 6: La hora de la verdad - Misión al 100%",
@@ -379,6 +442,15 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpQ081ZEZZb2NoTU9iRHpwUWZFSU1nQkcxanVUNG14Qi05WkhqeHYtbmx3ZEJGS3RNX2t1aDF6aG42MUM2UlZqcE1WbjZmNUxyLUpyYXBBVkZ0LVAwQThwd3QxWkpTRjlTX0hzUDFTeWl3dldFa2c?oc=5",
       "fuente": "JustWatch",
       "fecha": "2026-12-15T17:04:50.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 actor reveals he went FOUR YEARS between filming scenes",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZi1MZmFyTnBIc01BN0Q5WXhYeUZMRFFMTmlzN2pJdWtSOVh1WGE4QWNPem1TcnVkRnVQaFlwZW95bXJUaTdza252cktybUJiVmM0Nkg4TDdFMWxPczZVTXRFank2djhZLUFwdTdYbjBhZnE4WHhkOU5vTEJEUkkwaDRxa2VsZWFnbTlFcFVTUQ?oc=5",
+      "fuente": "GAMINGbible",
+      "fecha": "2026-12-15T17:03:26.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -622,78 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWU5DcVZrYXNRSkpKWlJYQmJNU2VJT3RZRG1wT2xVeE1ZNWVhME1QcWRlR3V5QU1Xa0duU241SEc2LWRuYjJaUVJoZWRLcFdETHBVUDNyNjF5WGtmaWlDWGpWX21MT3N1ZTdDVU4xa0hJSHB3ZE5TaG44ZjZSZzBTbDFFOHNRdWp4dlA2eDhnQ0tlNUFMRGQxMVViMW03aFZnR2oyWm04bnliWFZNbVFQMmNaSjNnREJhZjlwMklwdlF5OEF4T3JlemloOA?oc=5",
       "fuente": "La Nación",
       "fecha": "2026-12-15T13:56:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "El port \"VODKA\" de GTA VI para PC funciona en una GeForce RTX 3050",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkVJcS1Xbm96bzdGQ09MR0xGUGYyTkZyVVl3Q2x3OUNSQ3VuUFVhU3A2Zk9SYWQwNmF4OFUtX0ROakd2Tm56cnN2MDkza3ZYcVA0Y0g2dUdyMUxNTC1rYS1jdENGTHNSd3U0MGtla05sdGVnQ1pWZ1RBc0V0R1NZb2NkeHRjbzd0cWRrMjJERTk?oc=5",
-      "fuente": "Noticias 3D",
-      "fecha": "2026-12-15T13:41:33.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 en PC: la inteligencia artificial amenaza con perdidas millonarias",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZkEzQjlxWWIyVm5sZVJXOTA2NEdaV19OWE54T1Z0UFhydmx5dXc4OWFXa01ORENXdDJMbmw5QXV3MW1wSVItQ0J6a2RraEpQbHlVMENRMjZqMEVjMlF3ODhtNmxZMHZYNWxBMkJBVm1JazJmZnN5djlIbUg1YUhoQXh2RTlCSlgzQkMtWjlTNE9YeGV3MHJMWnN4Qnd0U3c3akg1NHNSWjc5YUxBSXloN1NCM251NU5RZ3ZNMEdKREVrMEI2WHpta3NPSDBJZDBPZ1NPNnNOWjM3TVUw0gHiAUFVX3lxTE9Vcm9DSVc1VkdTSldEd0FDcWJUeFd1a2RpX0xkdWk3OHhxdTZLU3E4MnQ2dzJLejdEbzJSY3p3NUUxVXJ3UzI3RjBjOEJOVDBhVmMtMFRCU2hZMUVjZ2s5N1FlUWcwZjlEYVZSTGZXNlVoc3R3blI0LUlwWEhkNE51Q250Nzc1eElGazJyMVp1OTlyRFhkY2Y4UWY1aWRTcUg5aWJ0MzNnWml1RlVCNGlBMjg0alBNNDdRRTVCNE9qdUI4Mm9XMlRLN1VKaXVrSE9nUG84bDh3ZDVZMzMwelM5V2c?oc=5",
-      "fuente": "Perfil",
-      "fecha": "2026-12-15T13:36:50.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "El fenómeno GTA VI en Argentina y su dominio de la conversación digital",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYnEwMk55NlFZR0hKd0hrUGtjenMweVhjRHpJNExsa1BBa3FsUE10M0dySWxaT1dSNWxfLUlVcTkxelVTZHM0dXdKQ1Y4UGtDOGpCR09xVjl1SF9mX2tWUm5Bb3lBZzNEdldFS05ZaEVsTkVZYkdURzdFdjZNNElBbUtlNXVuVHZCVkhCVDgteFNZeWlxLTlaelU5YVNvb0xJcFBvN1hXOWdWeXB2M2c?oc=5",
-      "fuente": "DossierNet",
-      "fecha": "2026-12-15T13:28:34.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: dónde encontrar los 30 vehículos de Leonida Man y cómo registrarlos",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBORlEtRlYxTkx2OWFydkdXa19MTmJYMGQxNUVMbFZHclRydTQ1T0hvVF9vaS1sWkVjTzJYX3JueVRPaHppRVh1VG1oSHp2d25QWmlsSXJ5Mnc3OXhyMHE0RmktMFNmM0puU0kwU2FhTUdzYTVMeEk0VW5nbHM?oc=5",
-      "fuente": "Locos x Los Juegos",
-      "fecha": "2026-12-15T13:27:47.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Fathom FR36 GTA 6 Location – How to Get the Fastest Car",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fMXptc1FQX3RhR1V5c0l0UHo5eXRDVnRHaktMTWZLVVh4TWIzUEU1TWIwU19vVUx6ZDBaeFZWdWJobGRhOVFRTDgwUlRnOFJVX2tQS0xnVkdKRzJDRVpnWkRZWXNOV0ViVWJLUFFYdGJtamN3RlVpX1E3UQ?oc=5",
-      "fuente": "VICE",
-      "fecha": "2026-12-15T13:23:24.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "¿Un juego al estilo de GTA 6 creado con IA en cuestión de meses? Epic desata un acalorado debate",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa0k4TGRzcVd6aG1sWjRodDNUNDZvMjU2enA1SDN6T0JKWUtuLWFRUGIzcmdZVEF3TG4yYmRwSnZWN3lQRHFLNjBjM01jZTlfM2RMclRISDlfOEsxTWxMUldVekV5am0zd2I4XzdmMU1mdjhxMFY5S2VQa1VXVlJLemcweXhTOC0tOGdLWWgwQmszaDAtUy1ESW84Sl9XUnlKNFd4VWxLSWR0TXpQWTU0NlFYM3VxZ01Tb1dob1FnZk1JLUdEV3VqSzhGZ001djJTbl95V1Nn?oc=5",
-      "fuente": "Notebookcheck.org",
-      "fecha": "2026-12-15T13:19:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 impulsó el número de jugadores simultáneos de GTA 4 y Red Dead Redemption 2 en Steam: batieron sus récords históricos",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObXp6SjZFNFFJT3Nuc2NyblJJT1JYTnZFdXpRVkE3VnRtMEhXWURNektGbllIUHFIX2cydy12N1ZIYkUxTVZJclZNdlFneU8ycm5Td2JzSTVPbWtNNHktQWxyckdsVVZSbHBraDlQamdaWGUyLTNHcngyZXFjbVNQV3l1alM3V0htS3phSUlTMFlCMUc5RzVWRVVhWGNTMlkxR1NOYXh1NWR5WkVnMzd5UTdNTFpMMG9EZi1xaDJZOC0tY1FNTXpmLVNYUnRTNTFDbGNwVkpEQnN3WFVLdjN4NzJ6Vm95X1paRE5UMFcwMTTSAfYBQVVfeXFMUGtMbXoyODZFZW9iR3Jjc0tUSllJU2w3OFVKR09ZU2hyUjlCMGNoQ29zcC1lXzdaOERjME5kY1BFTGZvcFZzQ2pIWkVSaUxkZHN6M3FLVFdVMV96RFZkQ0ZITXBYVVBkcWVoaEVtSjNxdE9XSWktbUlMTHBUbnVuRjhaMmxhUmpQV2dqMnJUN25IdHhjT25aYWx6YzZGWmFSUFU4SThiWFB0YVplQ0dnaW1mV1djQVJsSk9uZ080N0xhMmhscV9NZG5acXFwT3RmbWxKZi04dHhLM0U3TnR3TDhJOVdCN3A5bU8xemJ3ZnNsLUpXV2RR?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-15T13:07:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "'GTA 6'-inspired tool lets you set your partner IRL quests",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU0g1dEpRN05rNHAzM1ZUN05PdjVTTG8zV3RkTnVUVzNpZW5HX1E4WjIwU0IxNDc0T3NGRjRxdWs1V1JjWnV4WDA2aFo2cldiNnJCTk5nNVRGb252Rl81Vk1PUTZpbmYzX0RvcU5ZWDhkUnl4LVg4NVdTYl9KOTZvTlF3?oc=5",
-      "fuente": "Mashable",
-      "fecha": "2026-12-15T12:51:30.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
