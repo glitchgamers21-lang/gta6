@@ -2,8 +2,62 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-16T18:56:29.408Z",
+  "actualizado": "2026-12-16T21:50:56.874Z",
   "items": [
+    {
+      "titulo": "Inside the Charge: Deone Walker Talks Year 2, Chess & GTA 6",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeWoxaXlad055ellmMEJuSC01aldFOVZxc0hHX1BOWV9XLW0yNHNDZmpsSzltZDVYMFNLTDJrbENwQ2loNlY1cVYzTHdISWdrWUJiOUpLanlmTk1ndHZzWG5hQTFwb1NJSUVneEZ1R2tPemRVN1Vxb1ljcTVqbDdCR2JHVFRweDZQdzhxTkFJZmRhUko3?oc=5",
+      "fuente": "Buffalo Bills",
+      "fecha": "2026-12-16T21:44:39.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Descarga gratis el mod de GTA 6 en PC que trae 118 bailes de Fortnite y pone a bailar a 500 personajes al mismo tiempo",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjJja0ctb1lud2hRUzlWbk5fdGkzRkw1TmZmLVdxb1VGME1XaEhCeWliSWVUaW1fZ1lRZ21CM01XSkNsckNOaGNmRXZ6LWRTejFONmM5Q2RHSnJ2NG5aUl9qQUVsMjFiNi1vSjU4cHgyV3NiRUhwY0lkYVFvUkdQZHEwdXBhWTM4VWFvT3NSYjk2WElI?oc=5",
+      "fuente": "Tarreo Gamer",
+      "fecha": "2026-12-16T21:10:09.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 ya fue terminado en menos de 24 horas y establece su primer récord mundial de speedrun",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVW5wZ202NF9PVnM3ZG5OMmFOaU5vYmhIRG5UM0dUSzJXemFmTnMzSk9HdzJHZUdkNkZGYzBuSlV1anZFSFM3X3B5dENhbzJUcnpXQTN4OF9TVHA1SVF5ajdYT0w2ck9MRWVXUDh5Nmtld052X0RvQlc2Wjd4aVJxQmktOXpKWmJXeVlrZ3VucjVqUTJEcGZER1RVWnBheHRyZ3BQSm1hVmtZa2JabkdUa1lXcU9mbTlQOUYxQ0Z2eUpoeVQ2aE0tTWJKVjZiZ0x5QVAwMHRxTV8?oc=5",
+      "fuente": "IGN Latinoamérica",
+      "fecha": "2026-12-16T20:27:56.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "¡Locura en Xbox! Un logro inevitable de GTA 6 desató baneos de 2 días y Microsoft ya levantó las sanciones",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONUJta1lzTUYwUmV4WWZkZUZlei1WVlFCQUpOdUFDX1A4dzNiRWxOcUJtcTZiT3RtelM2VFR5ODYzYjBnV2NBQ2pzQjJyYUtiTGYyM2Q1WEVPdkFFVmZvZ09XbDJ0dXlKdlFzTEg0U2V3RWh4eVFDeS13WUstQjBDVW1yT3dibVNsT1BUMEVIZENQMm94bWJwVVhKYVRPaWVqU2lrZ3JZSE9McmZXNHcySXQtQmw1VFk1Z056Q3NRY2dKN2hORl9ockNyNjA5YnhhRFZRRXh1RW1CNFJxd1pFZm11dXRBQQ?oc=5",
+      "fuente": "TV Azteca Jalisco",
+      "fecha": "2026-12-16T19:50:17.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6: Cosas de críos - Misión al 100%",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRkVYdEdsNFYwM3dJRjBpLXNwd2NRZDJIWkR0djhXU3M5ZEtpbEFPd01uTmM0NDFNRjFqS09kNDRVRlV5emY0Sm5TMy1zTEJ6VmhRMWZjaUc5OGhEWm5NNXktMUhKWTAxM3NlQlhhNE9uYXpHSUdoMGsxeFY2TGk4YWxTRFBzdEtVQ3ZvUUp2cGkzclhfUFBJSkpndWtIWmhVYXdN0gGoAUFVX3lxTE5lNm5TTnQ0Z0xYRXp0eXhFLXVNSEdHam9WczFhalZBb21DWVloUllVaWRQRVFCQ1VKcmpXOTljNGd1T1VISS16OUI5RG5uLVZYZmZPZF9fQVpEcmhTMWtjN0xBRVpyYVlzeE4yMHJFUVZ6RWMwRlJKTDl6cFlPeGZaM1Q2NzZWOVp0TVBUck1vVDdycjVPWnVfLU85aGo2SHJUbExuMlRJQw?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-16T19:29:50.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 sigue sin nuevo parche y los jugadores de Xbox denuncian la pérdida de contenido",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazNSY2lCLUZENlFTRlFSYWphb25yQ0lQZkZzdGxway1ReWJST1hMVHRaMzg5eGl5ZzFBZG9mdTdFZ05qdUVTcnZpNk1hZWJMcklVcWZSWXJ0bFlPM2NqZkNWcVhtRXgyOHFZQ192TjhuYlFGOTh6RnRCQ2RLNHh1c0pJdGt1R3pBb1RpWjlCek5sU2w0a1pWbUhfbk1OTHBOalVZZ0NzbVk5U0lRa1h6ZnhId28?oc=5",
+      "fuente": "Generacion Xbox",
+      "fecha": "2026-12-16T18:10:51.000Z",
+      "imagen": "",
+      "categoria": "Actualización"
+    },
     {
       "titulo": "WAiNK, la aplicación más popular de GTA VI, llega a la vida real para coleccionar coches como si fuera Pokémon GO",
       "resumen": "",
@@ -75,6 +129,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-16T17:00:51.000Z",
       "imagen": "",
       "categoria": "Guías"
+    },
+    {
+      "titulo": "'Tired of being poor': Florida man accused of reenacting GTA VI crimes in real life",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVWxFTFd3cHBhTTNpcDNLN0F5MUNaN0dVY05JVmpRNG1fYWJDeTlCQXRGWTI2QUpSXzZZVmpYeGltMHlBWVdaanFkYVNlLU8zNUljZEhBSldVRmhQdlNJcllWelItZE9lUEVyb2laSXE1SmxJSkpRLTRSeVJjQlF5eHFrRGhPWHBWd05sM3dsVlJwaTNNaExDSzRoVUhHVlVZS3RkOGhMSUxWUUQwNWVJWndBSGVnZDljeEpySk0taEJ4LWdmZUlRVzFEUlcwMmZlTllQSEVTdXBHaUhiSlVXRDFsT1EyMlZqTmVqeTI4SkxLRDZ5ZVhxcDVUbkJkb1NBLUZFTmJqNA?oc=5",
+      "fuente": "WPEC",
+      "fecha": "2026-12-16T16:17:01.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
     },
     {
       "titulo": "¿GTA 6 llegará pronto a PC? Jugadores consiguen ejecutar el videojuego antes de su lanzamiento",
@@ -633,69 +696,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-15T22:00:00.000Z",
       "imagen": "",
       "categoria": "Guías"
-    },
-    {
-      "titulo": "Jugador encuentra una planta creciendo dentro de su PS5 y su mayor preocupación es seguir jugando GTA 6",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWFh4LTBRcHNSajVwVVBIRWlCWHlPeThhRnhzblBxVHNyZTgwaDUxR2RRNjRvVmRnNmM3TzQtZjA1SVRZZXkyeUl1YTdkdENGa25YWkwwbjZfelZxWURLZ21QMmJDcnlTc0J1SXB4R3BZSWY5STFMX0xpTzNGV0d2aWctVEdGUnVXZUZUWXBlaGFpVmtmeTN1WDcwMlVyd3Z3eGNJdFlpTjdYMzZ6bFBhaDE1RlVPSGJxZnFHeDRDNVkwZUlYQ0x5b0s1WUNXckVBZUNtaXJMV1U0Tld6OWc?oc=5",
-      "fuente": "IGN Latinoamérica",
-      "fecha": "2026-12-15T21:37:55.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI: del perro en moto acuática al portal a Vice City, ¿dónde están los easter eggs?",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVGc2Y2g4RHZ4eTZKX1dJVTJPc3p0Y1ZpcnM5eEtMQ21fN3RZaFBTYVBYdTZWN2FxclhIUDFvVmJEYzM3R0o5Q2Z5dWxOaTlZSEhDUmxWVjhpVmtIUjJYc1Z3N1Z3b25KMEs1eVk1YTRnemVVeUZyZFJia05BZV9JdWhBTmM5bWRlYndvM0tuaTIyUUVzT05NYXB3cUx6WElUSkYyN1ozV0N6WGR2bmM1b0tDNVJRQW5EcDdfX3BZcGpwaDl0Zzk4WVVZLXNNN2tqaVlR?oc=5",
-      "fuente": "NewsDigitales",
-      "fecha": "2026-12-15T21:29:00.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
-      "titulo": "GTA 6: A Billion-Dollar Triumph In A Gaming Industry Under Threat – OpEd",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2I1eXI4U1VMZWhkb3RuTFIxd2trOC0tS3AtSXJ5UmpHdWU0MGtwYUtiX2VXd3dyY0dIUk1rM1I0WXptNnczMjRndl9BRGNMZkJtWE5uUGxyNTJRcW9kSlNDd3FKc2FhUkJEZGZDamJib1VxWnFtQ2ZJU0RpS1BIR2RianJhcXB4VFdobUV4a01CeWdHelJUVXFYSVMxUHJ6V0xyVVJYUGZjY0lBeVE?oc=5",
-      "fuente": "Eurasia Review",
-      "fecha": "2026-12-15T21:23:27.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "El capítulo y la temporada de Jessica Jones donde aparece Manni L. Pérez, la actriz de GTA 6 que hace a Lucia Caminos",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOT3pKLWlXWjd2TFVudnVocGo5c1NRVXlDZWJfTjhROTFhOExaQ2JCQlZEcFFSRWxOLWNtT2dGVENlSktuLXREeWFxOHBudm1Gd01BYWt5dHJnbGxFQlVnM1pjd3NyX1ZqUnFwUE5mbXp0ZzBydkZuN0RZSE5YOGQ0dGF0UFRVSG1KUE1WeEMyd3J0aUNvTjZOLXpHV0pobWNBbnlLZUpFbTRiS2Zrb2pCT1RJbzUxbnRLYUJReE9CYnh2amEyTEJQQkNESG1pQ09kanJrWjNNaFBGbWFST0MtdmI2SlMyUFYybHNpdA?oc=5",
-      "fuente": "TV Azteca",
-      "fecha": "2026-12-15T21:19:03.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "My Best GTA 6 Driving Tips, From Stealing Cars to Flipping Off Other Drivers",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGtSek1KclJLdHBYQlJUQ2hqaUdBdU1zUFVsWkdwQ2M2bG1JV1loMEZmTVFPS0NiVlFlYWttVzNUWEIzVVp2SmVtUUZHbVppdWZpZGtudkRZbTRwT2NXZDNzTnM2WUUyaXNsS0tPeUxzY29CSjJHSF9ORXdQYkwtdg?oc=5",
-      "fuente": "Lifehacker",
-      "fecha": "2026-12-15T21:15:00.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Directivo de Epic Games asegura que la IA podría crear un juego como GTA 6 en pocos meses",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYnc1bzVyQUdhMXQ0d3pzaV8xVV9jN0hacl91bDNzYWhIcXdBNFl1alB3MTl3MzgzMDBuSFBqd2wwSmFkQmw1aG15VkFlWG80NlVNbDF5eFktOGx4Y0o4ZnEwS0hpZkt0Y3pGQ0g3OTdWRWNzNm5sR3UwQ2NkbEQwQkJEM09kWXV5LTNUeE56MEZRMzUxdnREWEFoT3hCVXVaT1U0UUNIMVpyUFRjbWp2cUdkWXRDemNfR3ZHMUM4emNHSGxOaXlxcENRUFZfaWVfX3l4Tg?oc=5",
-      "fuente": "IGN Latinoamérica",
-      "fecha": "2026-12-15T21:02:55.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "GTA 6 Online Summer 2027: 4 Claims, 0 Confirmed by Rockstar",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDNkWnRJbmdnR2VnS0tGUzZoMmw0YUc4T1ZCaHhTc3VHY1FqOHIyVmVyVUNlb1NiOUtNTWtLanVnYzdlTXBGSFpubW5WZVlqMHkxcGpHMHlBQmhrekw3Nlk0ZTA1Um8wZEI0STlpeGlKNjJIeFhFTDZWWlpMREtHZjd3Mmk1ZzcwRS1ibU0tbWNLdlVpbGpBb21TYzdkYmM?oc=5",
-      "fuente": "shattered.io",
-      "fecha": "2026-12-15T21:01:47.000Z",
-      "imagen": "",
-      "categoria": "Online"
     },
     {
       "titulo": "GTA VI llega el 19 de noviembre de 2026 a PS5 y Xbox Series X|S",
