@@ -2,8 +2,53 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-18T07:17:12.707Z",
+  "actualizado": "2026-12-18T09:57:21.264Z",
   "items": [
+    {
+      "titulo": "Un banco de GTA 6 esconde una caja que da una carta nueva en cada visita",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rbi1FTGxHT19ULUJVQWRsZDAwRjVlOWJ4OXpob1k3UTdOOHJwN0oxSy1KTENIc19QaUZLU2xPeXNQOWhfZ2JwdW9vci01Nl9CaWpIZkVhRTBmQQ?oc=5",
+      "fuente": "fomoera.com",
+      "fecha": "2026-12-18T09:35:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6: ¿Es un NPC conocido un asesino en serie? Se acumulan las pruebas inquietantes",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRjE0OTJvbXJtV0tpeGU3NE1QWU1pOVM4S01LRks1UVdBcHp1VW1YR2pFMGZ3NGl0MXRLWHVlcFJVOGQ4bE5WQkVtN3VVTGtGbWt4NkZrd09BNXJDTU4wWFM4bkVZcW55RW5lMzNIMXdSMEdwekg0WlRZU0dEX1hlQ1BhaC0weXlEMVVxYzEwZ0V3TzRMN0duLWdfaDZ3b2VfSVRfSnF2VFNMZlRpNEJYTmo1a244ell6S1NJeE5SSXVOYnND?oc=5",
+      "fuente": "Notebookcheck.org",
+      "fecha": "2026-12-18T09:22:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Ni GTA VI ha conseguido que PS5 supere a Nintendo Switch 2 en Estados Unidos: así ha sido un mes histórico",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYVdnSFdxWHdlUHBIQm84aHVWaHM3bnN5QXhfQ2hHT25MRUpXT3NKdF9ZMW5UV0hsZVZ0dkt6WldWVHBua056X3FfeHoyX1NMZmptOHBHbWZjak9nUERyNWFsdVAybnhET3pMdmFibDVxemVKWkY4VlgtSGZzbk5vZ1BxX3dMbnV4TFFJQnk4SXVpRzhwemlJMlpOaTZzQUR5N3ZLbkJqYXIzQXZzU1ExQnFVU0l3Q0VwbjZ4ODF0UV9ETWRwS1NVMGp2VGtHeVhUTl9BNk1wME9GWlZ6bWJUQtIB5gFBVV95cUxQaVdFTE12eDhsUW9FT0hVTlV1dmRvZTM5RS1RYTlfaEhNVVJXYlBfYmZLOG1DTzJIbDlsaVkwN2tlTTRzalR2V0hSMkRvTnA0U0ZmaGNBOFlkU3k2djdyaG5hZ1pJOHc0aVBXNEVLZUk5cmkxYktMT3NHSEJvRnNnOEhXQ0FfeUM4Qmg0UzVfZUpxNk9pR1hIa2ZJSy1TalNYVjZRWWVLZnBEZHJsTkpCWkJJUHNLdXUwanN3YURERGN2ZEhDUU9YeWYtOUlKNTZrUncyOFVPVHEtOXQ2NHotWlpzaFhDUQ?oc=5",
+      "fuente": "Areajugones",
+      "fecha": "2026-12-18T08:18:53.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "El éxito de GTA 6 en Estados Unidos impulsa las ventas de PS5 y XBOX Series X|S",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGtRc1hUdEhlNVJOQlBlRGxKWlpGcTlaT3MzeEJTaUJBcEUtLThfSUVDbEJQQUN1TE1OcnVlUm03b1ZFd1Jab3ZVMHZ6eTRVOUpZb2tXY01raG5QZzdrdXUyZk95YWVpdFBpT0FtOG9ZcGZKYmlyaVJWb3ZoYS1YS24zcnYyMXc0MGtiY0VJbG1UMTZITW1YeWdzdk5GSUl1MmhNSm12am1hX3Z0bkhGS3dmdTFHLTN6VmtmbWc2a053UQ?oc=5",
+      "fuente": "IGN España",
+      "fecha": "2026-12-18T07:37:58.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "Una escena de GTA 6 que pocos jugadores han visto explica el motivo por el que Jason fue expulsado del ejército y, para verla, debes participar en una tarea opcional",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQYkpkb2pwTkZXbldrY1NCUHd0OEdXNHVvUXJ3UVJQUXBic096SWtXcGM3SEtCQWdhNUhPMjQ1cjZpZjRxVGZTU0YtYUxKWmptZ3hOS3VBNHMyTnZLUEFtMzJ5QXNHMzdUY2k4UEV2Um5Xb0hNWTZaWlFZODJsWFhiWGtOdnpfSVplRUVhbzBRblB5U0pXZ3RHZ3R1U2wwdWFaeHg1amhrWWc3eEI0QkZYZ0RFYlFwb0RiNmwtMng1TVZHb2xZZzJxTkthNkpaZ0l0WVZfYmRXZzAyQ1pPS3RpaGt1SnFKdlN0bjlJcVBWMjVQbF9DUk9YMzRBRGFZLXZhVVhlWTVOQl9WbHpUaS01ZXBUSDRTQ3o0S1kzcW01cTBzRE9yazl4a3JR?oc=5",
+      "fuente": "Hobbyconsolas",
+      "fecha": "2026-12-18T07:35:40.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "GTA 6 rompió récords de ventas en noviembre",
       "resumen": "",
@@ -12,6 +57,24 @@ window.GTA_NEWS = {
       "fecha": "2026-12-18T05:00:00.000Z",
       "imagen": "",
       "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "How to Sell Cars, Collectibles, and Stolen Goods - Fence Contact Locations - GTA 6 Guide",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQjBtVW9jMk92TFJHZ0ZUa3doU09vVHdVczVYaFpxaFNkbDVjRlRYLXQ2cEx2U2M4ZmZRMk9aX2hpRGhRYV9PMkxkcGpZY3VYOUY4a2ZocGZPUGZPQWhTTWNob1hVcTNTa0RoZTZlbm04VlF2QlZpMXpRbGVpajhEd21kYUlSMzY0eTF4N2FQQjRwb2pZamRjR0dDMUtQTkJOMllDX21NZS1Idw?oc=5",
+      "fuente": "IGN",
+      "fecha": "2026-12-18T04:59:00.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "'GTA 6': Dog Island secrets and tips",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1weDdzNjNGSWhSR1NCNjItc0h0eTB5OHgxWkd1WVRUTVVSUVZQdDhYMzJUa2l4N0U2cG5nM1BjLWkwQnZHYng2TVNNS2xkT1FjRENsMk41T2taZFJWQi1pRUZ4ZE9CaXZ1Zm0zalQzY0hROWhsdDlVTkxmVy0?oc=5",
+      "fuente": "Mashable",
+      "fecha": "2026-12-18T04:22:57.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
     },
     {
       "titulo": "Se rumorea que la campaña de marketing de DualSense para PC arrancará con el lanzamiento de la versión de GTA 6 para PC en el primer trimestre de 2027",
@@ -39,15 +102,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-18T01:05:00.000Z",
       "imagen": "",
       "categoria": "Lanzamiento"
-    },
-    {
-      "titulo": "'GTA 6': Dog Island secrets and tips",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1weDdzNjNGSWhSR1NCNjItc0h0eTB5OHgxWkd1WVRUTVVSUVZQdDhYMzJUa2l4N0U2cG5nM1BjLWkwQnZHYng2TVNNS2xkT1FjRENsMk41T2taZFJWQi1pRUZ4ZE9CaXZ1Zm0zalQzY0hROWhsdDlVTkxmVy0?oc=5",
-      "fuente": "Mashable",
-      "fecha": "2026-12-18T00:35:15.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
     },
     {
       "titulo": "Samsung trae Grand Theft Auto VI a Smart TVs sin necesidad de consola",
@@ -84,6 +138,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-17T23:55:46.000Z",
       "imagen": "",
       "categoria": "Guías"
+    },
+    {
+      "titulo": "Is The Weeknd In 'GTA 6'? Here's Where His Song Plays",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeGJBT0NweDVRYVFEQkRRRV9QZTY0S0M1Mk83cEVCc1VkUnY1WndzYjRROVpJQ0k2OVFYZFlseTc0aGZVWWhOLWFiYW9ORGpFLTY0bi1vWEJJeWN1OWQ4TW9FU1pyMFZNMlVjNmZLd3laWUlxaURvemxNWTlpTVg3SzRkRkJGYXYzXzZ4QWctUm8teGVkOEVpLWhIM3R1TzZvVjdXWXdiOUlkNm9RbHdnQ3RrWkhhZHNjZzM4MVFxZ3hkZV82dFRoQWtlaUIxLURDRnpESDhKcjR1T256QlZzaHFpUHRpUFNoU1NpbXllcw?oc=5",
+      "fuente": "Forbes",
+      "fecha": "2026-12-17T23:40:43.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
     },
     {
       "titulo": "How To Get Lucia’s Bunny Pajamas In GTA 6",
@@ -620,7 +683,7 @@ window.GTA_NEWS = {
       "titulo": "‘Witcher IV’ Makers Say They’re in Awe of ‘GTA VI’",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFlxR2lsWjUySXpFR3J1R2lpbUFhV2RmTUdFZHE5OWg0ZU5KMEdIRnRNaDN5OGRvdElNWUhKOWtOX3NvWTh3R3VPUTFJT2FiMm5zNlppNnd0NXpVcV9Tc3gwQXhESnNfLVJUdllxeU5ycTljUUhRajJTX2VTYTUtdGV6LVJ3VU9mVWtHYUNMdXlSN2Q0azhjckVieVJGWWc?oc=5",
-      "fuente": "Bloomberg.com",
+      "fuente": "Bloomberg",
       "fecha": "2026-12-17T14:51:34.000Z",
       "imagen": "",
       "categoria": "Noticias"
@@ -633,69 +696,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-17T14:46:14.000Z",
       "imagen": "",
       "categoria": "Noticias"
-    },
-    {
-      "titulo": "Nosotros tardamos 65 horas en pasarnos GTA 6, pero un jugador ha conseguido hacerlo en menos de 22",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeGZzaWlOQ2N0bkYtZi1FS2VTaEdmbW5MbExuOE5LQmZYYWY5TWl1WkFOdlBYQ2NTa01sWldiR1BMaE1LdVNzOERCQ0ZrdkZsUjlpMjdmYlpWSG11NE5mR2NDX0tSOWV6TGhVTFhsdEdqYlVFTTlWTHprNWlYZG1aUi15dkN6X0IxREJoYi1BdExWUkc0RXQzRDJ4NkkxNWNyRFVMNG1KSTNaVTkzWTluRjBQa3laaFpDNXBxNXd4dzFkaENJVXl1VNIBzgFBVV95cUxPZEVDdDFMMFZ6aHFkSHRCV2xoLVpHSWRzOEhkWWNzNWluRlpuVWdpcHUwNTdjU3RPS1hwcUttVFZsMWdiV1p6NmZEMWhJRkdVQnJkQlpadFJWcWktYlFSNm5QY1dfbWl1SFg2Rm9GdE9vYVpEUDRoTGVfclZHVE1JR0pQRGF1NGFhMXhZVTJ5Q0ZBdVlDSjRLbmdTZm5mRmsyX3lieVZZajAtMlNWbTBQOEhiR2ZyaE1waVlXWUtodkdMT1BEYWdlZjgxejBmZw?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-17T14:19:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Florida carjacker said he was so drunk he thought he was still playing ‘GTA VI,' police say",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc2lVcmJ5MkZSaHZKZkhuR2VXRS10SS1VQlU5MThDdXhHWGcxeFZfeWF6aDdQOUFHLTk4Y2NtQ3BNRlplcUU4NUJ4aW5DWjFSVzM0NGlUekJvTXpTVG5DcXdOVXpWZjMxLUpvUDZXNjlBTUlpc2o5NjI1Xy16MFFsVFBTMDFPZUxQM0VmN21XM29SOF9Yd3d5em9rSUJtdnJVYWFnVzlKVlVxM0VWUG5ZeXViNjJrd2V5YzJwTER30gHGAUFVX3lxTE80V1k0N1RZT1YxODhmUWF6ZUw0SlE4Mi0xVFMzZjZ1TDFRU0VkcGFRdDFrenBob1RzZzY2Z05OZXd5UUwwbUI0Y3IwTG1IbTBGQTlEamprVUw5aXJkcFVjOW5aSThSQzlCSEdtMUs2TUZFdDdVWkFzSllOYWVIYnJ1MUdtVjFfTVF3Y0JvNnp4Skg0NlJzM05YYWUtcjlGbmI2VV9lYlV0V2RocDQ3N09qV1VRVHhtTmVxcmhsTHdyeVNQZDlQUQ?oc=5",
-      "fuente": "NBC Connecticut",
-      "fecha": "2026-12-17T14:04:17.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI: Xbox suspende a jugadores por conseguir un logro",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSUhDUWI2XzVtWklKZWY2VUNwek42V3ljTmhnbzl4R3YwVUllSDY0bENMUkgwMjJfOU5lZ0RSRExFQUJYdmdPOUFxeG5RUWFvd3JUUmZxNXdZanRzRnVJblZ1dzZzWnJyQS1STkdyRkJCU1lUZmUxb01kcHdzWmJoTEpnWVhwYmMxTk1z?oc=5",
-      "fuente": "Kotaku en Español",
-      "fecha": "2026-12-17T14:03:18.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Unsurprisingly, GTA 6 Is Xbox's Best-Selling Game In The USA",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPamNDRDhRVUw5Nm9wYmNROVVTcUhIYUp2TVdhYVlGSlJ5NWVWWENkMzE0S1p2YUpYdHA3eFFCbnY3VzFHOWwybnpxZ3RwVTRfajBOUXRwbHN6ZnNsM3NYTmxLVzgwTXNHQktIZjRHX3F5NlBsLURtZ2FXNmQ2a181dE5neDU4cmkzWV9iQWxDWk5LdjJLRFpkT0h5X20?oc=5",
-      "fuente": "Pure Xbox",
-      "fecha": "2026-12-17T14:02:19.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 Is Already the PS5's Best-Selling Game in USA",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ0VaX2xuU2djS0ZERzktQVprdWhDUEtncldtNWt6RHhOUVVvamwxVXpWdDFjRlFHOUdYUmI5VklFSENxdE5kVnpzeVdJZVNramVkUFlBQUh3dnplaUlTLUJUZEhtOVY0WGItZTlRMUFvTXMyQ3A0SGhQYjlIY2VsbnpzYUZXTS1LNTVYTWtZaHhoUHBt?oc=5",
-      "fuente": "Push Square",
-      "fecha": "2026-12-17T14:02:19.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "El garaje y vehículo único que puedes conseguir gratis en GTA 6 casi desde el principio y que muchos jugadores se están perdiendo",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVnlxbUhCeGg5WjU3bjE0N3liOUxWamV2NW1CWGtnbV9hQkxMSjkxMzgyc2swUHQ5cTNDdXBDNzRLX19TbGo5T2JxM1RkckItVUhjeFQxSV9rcWN2N05lMGRORXNaZzR0bmdibEltZ3FNSFhaYUs4cE82R2g3ZG9Gamxxb2pld3A4VWY3SHc1enVZU3N6VTJUdWRIdkZwZzR3UmRvM1JVZl81SVRjVzY1TUF6YU9sbVdMSUJyUkxXUXFETjYycS1PSnpRV2dLcVVDVTZwMlRRS01ZNFg5aVdCNXdvek1KQ1ZzZk1RNXFBYVRXZ19VYTNyX1pwVUs4bTFCaDRZ?oc=5",
-      "fuente": "Hobbyconsolas",
-      "fecha": "2026-12-17T14:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Your Guide to Finding Every Single Animal in GTA 6",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVDJiYnVrWFpobmlaOVR4dll2OV9Cd2NnS0xnNm40X2hPdUZCRnh2OUpJdG5sc0c1Tl90bUFHRnRiR296WlZFRDBrbnVLaHprWG53V3Zyc2t6aTJoN1ZxcDdEdzc2LThQTjJPMEpLVFBlUl8xanU5NmdzR244T0RGSw?oc=5",
-      "fuente": "Lifehacker",
-      "fecha": "2026-12-17T14:00:00.000Z",
-      "imagen": "",
-      "categoria": "Guías"
     },
     {
       "titulo": "GTA VI llega el 19 de noviembre de 2026 a PS5 y Xbox Series X|S",
