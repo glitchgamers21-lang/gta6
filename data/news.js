@@ -2,8 +2,62 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-19T23:53:05.866Z",
+  "actualizado": "2026-12-20T05:03:21.294Z",
   "items": [
+    {
+      "titulo": "GTA 6 en PC llega a los 60 FPS en una RTX 4060 de 8 GB con Frame Generation, y hasta corre en notebooks con tarjetas gráficas de solo 6 GB",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUzJZbkVLYnltUjZIOVVDMDg0bjJuVFZWdGN2Q3BMNERNUjhWTEVXc2s4cU9TUTFoM0RVUk5mOG1IdUtVejVFUTltYS1MQjI0VU8wakgxcDVzM1RjS2YzTGNRdzlNZmJYSHRvcTc5VlBqcXFzeUlmVFJGdE9KdXo4YlN5Z2lWaE5tc1Z1MFlrWThUTmN1OHZJcQ?oc=5",
+      "fuente": "Tarreo Gamer",
+      "fecha": "2026-12-20T03:35:28.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Los riesgos detrás del libertinaje absoluto en el videojuego GTA 6",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUVOMFZNQkNCVF9RaXlJTnYtbDhFN2xSTXF0ZzBBSEo3aHZpM19IT1JSaWhYNW4zWUd0Y2ZLNldpVkpSNHVGbmNSd0UxaEVBR3lCcTA4S0pQdnhjMW9iU2dTTU45OS1wXzVaY0FuRkVHbWp1SjU0djFMdUgta0V3SWEwTGlwakxlTFktSUMtandkWUN0azY5UUllYUU?oc=5",
+      "fuente": "La Opinión Cúcuta",
+      "fecha": "2026-12-20T03:03:27.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "'GTA 6' Ultimate Edition clothes keep getting removed by a popular Xbox feature",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdkU4MlZnT3pUOTJpVWkyTFpyMS0wcUVVVmVPclZVdzFhcWJNdVJhUDVEVzQ1UVRYaUNQaVhoOU82MWRYWUxCSTVWNG5LUFVUTW9CTmRVeEFweHEtOVNXeGFOTXFOenZFa3JMQS1nNnJXam04NTBKcXNjTlZpa3FyQ29hclhWeE9Sa0VuQ3JYbFV0ajRIUkJkZ0hSNTU?oc=5",
+      "fuente": "Mashable",
+      "fecha": "2026-12-20T01:36:09.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Un jugador de GTA 6 en PS5 se arriesgó a perder su licencia digital de PS Store tras evitar las actualizaciones",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdERibnZCMmZPYWVXQ191WlpqYU9ZeHduODBrZnN5bjhEYUE2ZnVjQ2c4enBVM1ZXbXJ4OFRNOHdNQnBvc25GQ0d2TWE4VkNYVWItWHQtRl9FN092Z3o5VzlhMkdOY1Bwa0poaTJzd0M3ZEJlbUd6OHVpUWxlQ2JIU2NoWVZhUHBnRDdzaU9yYkFjVnhQZXZpYWdRXzFzc3BOY1NHalhEUzVUaWlWY2pGVjhtaW1nU3JTV1JNZDZ1OUs4OXNOUnpxa3phbDEzaG5KMFFHZ1ZKTTl3XzhiYnRSM0p1d3hUbjBrUjRQdg?oc=5",
+      "fuente": "Notebookcheck.org",
+      "fecha": "2026-12-20T00:49:00.000Z",
+      "imagen": "",
+      "categoria": "Actualización"
+    },
+    {
+      "titulo": "GTA 6: dónde encontrar el Fathom FR36, el Truffade Thrax y el Cuban Hermes",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3VmTkRJSUpfdjlUNDFCek5qaWlfVG9BNURrSHl3ZnVGUnI3YkREZnMyeDRZT0o0WDY1V2VRdzk1RS1ZSWlzOEdYRG9uV0pmeTdyMkZZcmJad1dWbEU3b0JLc3E2OTAySjl1RmJmcERKOUxya21RNHNtc3h0NUtHcERwSm8?oc=5",
+      "fuente": "Locos x Los Juegos",
+      "fecha": "2026-12-19T23:58:44.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 arrasó en los premios de PlayStation Blog 2026: todos los ganadores",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ma1dlMW02M09IZXVFUWVsdGxXTEdDbDZZNVotckZRa2d3blVMY1BHbnViOFFUcEdCRTdrcHNDWkdQMmxnMlQ4czZzS1ZDTTdOTWwtMVZrRWxPd1VRVVpMdUVhWFpVREl0a0pyUlNiTGJRd2lNeVRmbFN3?oc=5",
+      "fuente": "Locos x Los Juegos",
+      "fecha": "2026-12-19T23:58:21.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "Take-Two pasa de borrar los ports de GTA 6 para PC a mandar cartas de cese y desista a las personas que los crean",
       "resumen": "",
@@ -12,6 +66,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-19T23:35:28.000Z",
       "imagen": "",
       "categoria": "Noticias"
+    },
+    {
+      "titulo": "Es oficial: GTA 6 ya es el juego más vendido de la historia para PS5 y XBOX Series en Estados Unidos",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU1EyYU1qZWRzUDJ6QVJPRVd2VDBKbTF2LTZzVk94dnd2RThXeVZaWk9HZTQ4YkN1c2RVYkpCdGQ0YVFfOUhYUGNMd1htZTctQ0JhMUQ5Ulg5UllIVVFwVGxqbU96UVUzamtMX2ZRM1liWmdLSlJaRXV1RnBnTG9neUdKa2x2X094eTRkZzA0N3F0dG5UMngxUEJ6U0xNOFY3QkRDQmhJbnp4YU9Fb3YtX3lBMWdsdGRUNG9KTEZ4QzU0QXNkVkhhUTdITGpfaUNEU0JtRkp5QV9sZUQ5d0tzcHln0gHnAUFVX3lxTE1qRmRyLTZ1TzZ3eEhZOWFETjFDUUFLdDdDRFVTVzhsN3pXb1JfUzgyMUlRa0JzaVVEVVVNZzNXNzFnNk1mbVN0RVJsWDMtY3RHZU03NHl1eWQ1UWVOMEZlUU9YTkVYZ1Rxb3l1TFRMakZnYks4ZEl1MEJBZUstUU1QOHNrUWpIckhVNHd0QkJoRm5VS0xWdm9ZZkctYmJjVVpEMkpmUmdKRkpKOWlySi1SZkdFU3FpMWVQSHRheTFveGkwWnFpYk5vdzA0ekk1WU5ZLW9SdjJ0bS1OTVVWaFh5ek9adnNURQ?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-19T22:55:00.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
     },
     {
       "titulo": "'GTA 6': Dog Island secrets and tips",
@@ -122,15 +185,6 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
-      "titulo": "Peter Molyneux (67 años), creador de Fable: \"GTA VI me ha dejado alucinado, es un juego que solo",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSGVkOVhKamYwek9HejhmMnF5U2NDRFFJSUpiUzZlNldjd3c3U1QyRUVSdjVKZ3hnZlQxcjhsUFZnSHdnWDFxR3k3NFJRbmJWTDMtT2N3bnJmdzhjQVc0VFBzOHIwRkhWU0UxRjF5WlFTczZ4WFFNdi1kY2FiazRsam9DQjNFb3RXem1rU3BEdDNRYjlHRHd3QkJPekI4WnZFbUdQLWtHRXhwSFJwLVVnWEpSbFp4VllUdmZvQW9PN1ZOeW1lOXlDUVhBbVNEUHdDZ2JTSnhRdHZjeVdicW81c2gxSlJoT09XU2tJN1JZMXhpYV9lR0HSAfsBQVVfeXFMTXdPN2tqSTRIS3RwQkJpd0NEOV8ySXVyYkZCMHJMNFVXelRQSVE0cDdSVnV3T2FnOFJVek0yNm1MRzdQRjF6YXVuMHh4VzlHLU15VVV1SXYtZ09Zb29xWWZ5OXd0ZHdVSVZtenN5ZWdQbEllUjBtVWVCQjJGeWJubHFNYzAxaGdPOWJtM1RmcHdrTmJOejJXaUhacXl3eUxpMHhLZ01MVFhSa0lQajdleUs2S25TT0VpWFE3RzRDclZhX1loRl9DX0JTUG5aV3dlcGxJbVkxeWlkMTRfclVEQXAwbWlLdHgzMU9hSE9fUlVSX3Y2V09td0VaMTQ?oc=5",
-      "fuente": "Areajugones",
-      "fecha": "2026-12-19T19:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
       "titulo": "How To Get Jason's Original Car Back In GTA 6 (Vapid Ganado Location Explained)",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWRWMkxrZWxCUGhjSHNzSDlqZ181MnFBWGJhdUp4Tno0bE1nVENTb2s5MUE4dlJNZ2ptdnc4akNNMHhXSGNqdjVVRHk3ZnpOempvRWNfSFBIdF9GbzFlU1hTa0FwNi1ua3k4SndscXhzQ3J4QkZoX09TRjJDZGRXSmVyVTdZZkpGUXdqZXJB?oc=5",
@@ -138,6 +192,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-19T19:00:00.000Z",
       "imagen": "",
       "categoria": "Guías"
+    },
+    {
+      "titulo": "Peter Molyneux (67 años), creador de Fable: \"GTA VI me ha dejado alucinado, es un juego que solo",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSGVkOVhKamYwek9HejhmMnF5U2NDRFFJSUpiUzZlNldjd3c3U1QyRUVSdjVKZ3hnZlQxcjhsUFZnSHdnWDFxR3k3NFJRbmJWTDMtT2N3bnJmdzhjQVc0VFBzOHIwRkhWU0UxRjF5WlFTczZ4WFFNdi1kY2FiazRsam9DQjNFb3RXem1rU3BEdDNRYjlHRHd3QkJPekI4WnZFbUdQLWtHRXhwSFJwLVVnWEpSbFp4VllUdmZvQW9PN1ZOeW1lOXlDUVhBbVNEUHdDZ2JTSnhRdHZjeVdicW81c2gxSlJoT09XU2tJN1JZMXhpYV9lR0HSAfsBQVVfeXFMTXdPN2tqSTRIS3RwQkJpd0NEOV8ySXVyYkZCMHJMNFVXelRQSVE0cDdSVnV3T2FnOFJVek0yNm1MRzdQRjF6YXVuMHh4VzlHLU15VVV1SXYtZ09Zb29xWWZ5OXd0ZHdVSVZtenN5ZWdQbEllUjBtVWVCQjJGeWJubHFNYzAxaGdPOWJtM1RmcHdrTmJOejJXaUhacXl3eUxpMHhLZ01MVFhSa0lQajdleUs2S25TT0VpWFE3RzRDclZhX1loRl9DX0JTUG5aV3dlcGxJbVkxeWlkMTRfclVEQXAwbWlLdHgzMU9hSE9fUlVSX3Y2V09td0VaMTQ?oc=5",
+      "fuente": "Areajugones",
+      "fecha": "2026-12-19T19:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
     },
     {
       "titulo": "Cómo subir la resistencia en GTA 6 para siempre: la misión oculta",
@@ -633,69 +696,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-18T19:37:17.000Z",
       "imagen": "",
       "categoria": "Tráiler"
-    },
-    {
-      "titulo": "Rockstar ha revelado nuevo contenido para GTA 6 en 2027",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkpCaENTMGlYV1BvaGVtSzNFVnYwUHlYVFVtckEzWU9IYlY2X1V2MFpFZ084TnI5dUZtX1VRc0ZvQUZ5R1JmVFNldUJ6X2xIMWNkM0JBcVkxVExiZDdiWkZtT0FadVpvcEdHNndwUVpwTU9sTHI2ZjU4UzN1aGlJWXlZQzR4MnlueFZJ?oc=5",
-      "fuente": "Generacion Xbox",
-      "fecha": "2026-12-18T19:17:27.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "All Lombank Ocean Beach Safe Codes and Locations in GTA 6",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wcjNxT3ozaVBNMml2a2xva0VrLUNxV0hNTG93OGZHY3UxdWJfQUEwLWZPN1k1M1Q3QzVya2JOdVZON1RaNjVOTDU1bVN3N3BVODBKNUJVcE9qM21Wa3E5UHdQYTB5MHB4aklaVHl0NUVXSmFqcU1B?oc=5",
-      "fuente": "VICE",
-      "fecha": "2026-12-18T19:11:27.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
-      "titulo": "Hit and run: Baseball in ‘GTA VI’",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXNuNHFRYjJZQnAxTUVoNFJKNzkyeVlsWWlaSk9DZFRSMV9yWnlwMF9oVS1ZYmdzT2d6a042SXphMy1MUkh5dElYYzY2SUlWdXo4NmhKT0ZOWDk0bE9LNnRfaG9OT1ZTRFBuVkhZQWpkc0ZkNExnNHVyblllcmh5R3k1M1pxZHpiT0p2SmF0UHU2NDVXakN2enBR?oc=5",
-      "fuente": "Lookout Landing",
-      "fecha": "2026-12-18T19:05:13.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "¿Cuánto llevas de partida en GTA 6? Ya hay quien ha conseguido pasárselo en menos de 24 horas",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZzFHYmgxbjRSZEpLaVVHVTM2Z0tjQTlKa2lTeHVMb3J3M0xZSTRBanNURWFKY3VMODJvZ3l2andWR1VmaWNtaUY3WHA2aVptSGVtOVlsY2dTdU9mc2RFMVFoVlNDYVR5WWlhUG1fX3NBb3RiRm1rUWhMSUtGbU5yRk5RcWt6UkRpNEhtQ2RVYWVQMHd4R1hhY09QYmx1d2x1X2JJTHBnbTYxLXFxb1VTcDlzRmwwSjU1YkFKUWppVm1VSi1MandGS1d6NHZOdmpsSGRj?oc=5",
-      "fuente": "IGN España",
-      "fecha": "2026-12-18T19:02:58.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Ned Luke, actor de Michael: “La historia de GTA VI es mucho mejor que la de GTA V”",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNFM0ZmU3cjVfUG1ZQUVNT0E4bTB5eGp1Zjk2M2tST1NobmRFUGwxU214UEhkR3NHX1MxWVlSTTFUSnlXMk91Y3FsZkYwa2Z1Q0hrNWVPZnQtazFfZE44V1dtcXVfa1dnQmxFRTBnVXowVFVmejdiSF9pOTdNcTZkbEhEZ01UbkZFUU53czFkWC1XU1lTdHlpeXh1Y0rSAaIBQVVfeXFMUEdPM3dCUEtTNDVwRHRrOV9vOERhTFJHOElDRmx4cHFjWExyZW9qWG1BRjZXTEwxNXdMNjg2NDAyNmJTR3BUcV9tTW15Vl9BdWljcFN0RWJzcjhHOWg5UTZzb0tZWElyVVJaaFJmYTVHZ19XTDE0Y1Ruc3o3Wm11dEdlNXR4aXVXQUxZcjJHQzQ1dzYzdjFrWGdQNi1xbEM0UjNR?oc=5",
-      "fuente": "3DJuegos México",
-      "fecha": "2026-12-18T19:01:09.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Descubren un truco en GTA VI que permite registrar cualquier vehículo: ni los tanques ni los barcos se libran",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRUhUQjM3SXN5LWtpNkxvUzc0cEVtY1h4d2VPRllBaERLOTdFWnZfbmJHNk84eGtoUXRmTHZmYURKSWVnbEl1TXVxWFk4WTlFUWk4Z3RBME5CWHhRR3N5cUtrSlMwdU9jT0NUNTdYd2xUTlE2QXBEVTNCYWJ0bHRxWnNLM3BlcUZsUjlLRnNuMGRHeGRHSVNsZnB2RFIwU1piTlNxdkNFZE5aYXhGbDhEaG1lOXhzMmh1T2xOcXhqaW5McDdPdWd5WFh0YTQybTNodS1YM3VfQ0xEVmthUHZrN0NiSmzSAeoBQVVfeXFMUE0tRTcyQ3FrNENXbHVaZnVkR2tDQldLYWxUOWdXYmpYbHdLM2NRRTVKVnlKcG9uZWJzTTlTRFZXNTZyYkEtM2lvN1VTSFZWSE5DcDBjZXM1MDFqdHIzWWRYZlRPaldvZmlTeDNCRzBLbEpaWnp4TTNGVXV6bEhTNjhqQ0VKWjg3UFE2YXVhUVhDRGdTUTZGZjVrM1YzRXBpLWExTkhtLVlXS1A3VzU2cHRUQkhUYWs5Q0Y4TnBzWWllSjBpN3hnY202dDhzOE04MUo4QmxMRlBKelpPdFgyLU1UYmRIUF9BeTZR?oc=5",
-      "fuente": "Areajugones",
-      "fecha": "2026-12-18T19:00:00.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
-      "titulo": "Samsung lleva a Grand Theft Auto VI a las Smart TVs a través de Xbox Cloud Gaming",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2R5bVdGZnJZWlR3aVhlLWpHQXRBaHhEMXBlM0RaXzRBcUt5amZmdU9jeWZjQXpjTGNDa05Dai1VRjhNNDliR2Rmd2VqZUtiZmNYOFZKcTJDSTlTWFJnNGtRZmRkbUxlMTVjbXA4WC1xMnVwYmhoQ2t4MWxMOV9FOUFRVmhiaGJIcnB4aE01N3ZOeld3RHNqaHFtN0tuWXBLakI5UzhKa2VXWTBhOEJB?oc=5",
-      "fuente": "EFE Comunica",
-      "fecha": "2026-12-18T18:45:58.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
     },
     {
       "titulo": "GTA VI llega el 19 de noviembre de 2026 a PS5 y Xbox Series X|S",
