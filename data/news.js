@@ -2,8 +2,107 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-20T19:20:33.695Z",
+  "actualizado": "2026-12-21T00:24:43.875Z",
   "items": [
+    {
+      "titulo": "GTA VI y Zelda disparan el gasto en videojuegos",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0JMSXRZcTRjZjRrLU5odWVpZksyamJrN25QNUwyeW1iNE0wRzZWVEN4UXVNQ2gyTGVUZndiVTNyZ2pHQnN6NG1leE5sOG15YjlZTjRFODBvbUpiS0s3aTFYSXUwUDY2V0dDV3BvU3lZOHJnM1QwWldxd1l4WTdJVGQyYmtFS2FEem55M3FLSW1wa29YbGF4Qm5BeEw1S0hzTVpTa0ZDdTNGcTQ?oc=5",
+      "fuente": "MuyComputer",
+      "fecha": "2026-12-20T23:57:36.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Irán prohíbe el videojuego GTA VI por violencia y desnudos",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObm1RaENSZlVwN1JfS0R2ajVRMkQwVGp0anI2S0hKeUwwNVR1M2hBcXRibzh2RTVaRnpSb01ySnU5RmRFYjhjQ3JMWWhIZVBYYVptREZmc2NPcmJ6WG5MS05RLU1NVG9UVEtCUnI0R1l0dGMyZU9TbjR5OWtkdi1WQXR2Q2ZheWJOZlZIUFhDLWk2T0E?oc=5",
+      "fuente": "quiero tv",
+      "fecha": "2026-12-20T23:22:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6: Yo nací en VC - Misión al 100%",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ3c3SUlTVi1IeGQ5dUY3SG15YlZ5T05GRE81Q05CS2RySFY3THV6SmduaFk5WTlwNHc5dG1CLTVmcGwzdXhVcUhpN1NjUVNmOGxGLU5SbklYM2lMcXBlUlNxYzJNb0ZEM1JOaFAxeVV3V25UblZWZndBQm1DZ3c2TVNZRjRVS0JsaVNHYTNVRm1xSW1iZ283Rm9Pa2EzN1M4c1HSAacBQVVfeXFMTWpUbVNWVUljd2huSU12YlBjQk10R29SVFFmRFhRZEJuZDhLV0lURnp1WG0zcTdlcWlITFZUVnBXNUxvWXYtNGpJR1IxR2hjWTVwUmNLX1oteWVuUFIyS0ViV2Uydlo3TlVvZjAzc2xCbUdQSUlKazlLc0ZVYUhBQUFJaXM1VkVRY2sxUTRfSnNNU0MzX0FTdUlfOGpmQjN3WTFHMGFQNzA?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-20T23:11:44.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Una filtración de GTA 6 Online apunta a juego cruzado entre PS5 y Xbox, juegos de azar y una suscripción desde el día del lanzamiento",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVE1jN1JZOVU3aUFNMzhuRVg2RFdQRnE1S1ZNVktFZk1IZ2R1SW1lNDkyYS1lZ3Zmb2FBb1ZuRUdHb0ZSNi00YmpmbFpsbmIxSVgxUm9KYUwtdVpGSEk0Q1BBZ05HMzFJZlN3N0dCRnlSQk1aemgxQ19YNGZ3bTZvdW8zWEdDM2d2QV9Wc1RUV2hQZk1maHdoUGt0UmU3S1h6eFV4WUU4cEcyOHgtQlZDX1NyaFZJQWZwbGdJeUVMeHV5Qmdpc2twWHdQekhmcG5vRURCTnRycnIxbU5UdVVRcHFuZ1BVdW9qR3F6LXRaTTZpMWFQVHF1ZThKRnJySjFFc0pGcHNvV3k?oc=5",
+      "fuente": "Notebookcheck.org",
+      "fecha": "2026-12-20T23:04:00.000Z",
+      "imagen": "",
+      "categoria": "Online"
+    },
+    {
+      "titulo": "La capa no oficial Vodka 0.8 para GTA VI en PC añade un perfil de PS5 Pro y correcciones",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOczVtVTBpZjJuTnAwczdSV011SXl5Q1dpZHdySmtMOTQ5ZVBIYlRCZGhCeDNKZFVlNEZQQVhyWFRPRzd6U0kxV2ZyQjZqUkN1SnhsVDRJMnFhZG1ITC05d1p4dURkUG1TUkp3d3pxMm9nRHl3bEoxSnl6RFdzbEg0NHdjNG9JaWMybDRMYzFqV3VaTUFJRXJyZURWYjFJaGNBdG4zLUtHZHBJTHVDNkFqbzRPUlpJSVZPQzFPNEJqWlRFd2lYNlBBY2wyZW43dw?oc=5",
+      "fuente": "Notebookcheck.org",
+      "fecha": "2026-12-20T23:04:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Irán prohíbe GTA VI por su contenido violento y sexual – RC Noticias",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNemliUHl0ZHdETnBhZTRBOE00MWRUaEhTVHNEY3lsTEdVQ2pKNkFLLVlQOFNYclgweE5IQklxNUZ0Zy1rc1NnREphbXl4MkF3bXlINGZPY1RaOHZSYTFwZE04V1BZeVBZQ2VyZFU0WThEUHR5V3FZSzZmSC1fTW4wQm5MVnpOQlZz?oc=5",
+      "fuente": "RC Noticias",
+      "fecha": "2026-12-20T22:58:12.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "'GTA 6' finally gets a true price drop on PS5 — save $10 now at Woot",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51dTdjbi1XZ0pBZWNidWdMWkVJcnF1eVZKVDU3NnNtSnVwanJDMG9qUmczT3BUT3VXa056b3I2alhjX3h4Z2VHWXJ2b29MU1hIZEt3TjRROUROMk0?oc=5",
+      "fuente": "Mashable",
+      "fecha": "2026-12-20T22:16:42.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "GTA 6 Online Crossplay: 1 Datamine, 0 Confirmations",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVY0aUZveGdpdk1oWVVBa0JzeWl0NnJqMjFHbFlITU0tTXdLcERiRVNNZlAwcFlyc2ZPZ3pDeGpVY3BCbUgxVHhCOVBFYmlxNGpvUEc5bHpveEJ1aGNacjZ4SmtqOEJqNG1vd1dTZjJRcXlnYjVOem00eHFWTXdJZVhKbW1JMUt3?oc=5",
+      "fuente": "shattered.io",
+      "fecha": "2026-12-20T20:27:31.000Z",
+      "imagen": "",
+      "categoria": "Online"
+    },
+    {
+      "titulo": "Irán prohíbe la venta del GTA 6; esta es la razón",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa2IyVV9JLU5sMWlMQWZWTzZLcDlMNWNFS2Q3em85clQzUEpxMnFCcDZaa1F6SllCTy1EbkJwZWM4aDVvaERCLWFyb3o0Z3pSWVFPWWtUX0FGWkZIZnJTYTFoTUZyTU82RGM1RzZrcndiWXhjbUZ3MWVqRlJrR3VWMnRUeDlEYTFzNVphZk5hX1dWRmxfM1E?oc=5",
+      "fuente": "Aristegui Noticias",
+      "fecha": "2026-12-20T20:10:00.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "GTA 6 Tops PS5, Xbox Series US Sales: 2 Platforms, 0 Units",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTk5NaVZueU4xZFZWdlNDVmZIbW9DM3lHakxkanV5YkpRQk5KLWphU2lyMm03dnpPX3VQVV9ESW1PbjdnUG10bVZSNENsU1NTS0h6dDBrZEpyWUdvTGtZaGJmZnBUU215OHg4NFA0TUpZcG41bjZtNGY3QVdwTkJfc1dLZkdKaUtRdFlidTZxbWhkN3lVYXBTVWFJVngwS2tE?oc=5",
+      "fuente": "shattered.io",
+      "fecha": "2026-12-20T19:38:19.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "GTA 6 en PC corre a 23 FPS en una GTX 1660 Super de hace siete años, y jugadores con PCs de gama media comparten la configuración que les da el mejor resultado",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaTMzWEJqLUJCVHBRSlFyc3hoeVBXQVJoS2dLS2VRdEdOSkxDT2p3U3NaZnQyZU4wTTR3MW9pbF9oWTFCeFZHdEY2UXZSOWdQcnNzbUcyenNKekVLZlVER2FXdnprLS1Cd3RyMTdiYVVHcUVWa1FhTzFBV3NGUlhyYU1LMVh6UThiVlBtNXdn?oc=5",
+      "fuente": "Tarreo Gamer",
+      "fecha": "2026-12-20T19:30:35.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "Take-Two endurece su ofensiva contra las versiones no autorizadas de GTA 6 en PC",
       "resumen": "",
@@ -41,6 +140,15 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "GTA 6: Irán prohíbe su venta y distribución por violencia y contenido sexual",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1hhTkdFMnJNOXFZOTl2eWhOOHdUczYxWEpMMXAwcVIzenNqdjZnRTk5SDluVkxZVWxOWFlzTjJjcTJQUzJiSEJvdERrN3RlVVhaVEVnbmktN01wQlAzZ29oRXlkcWlaSDZ3S1BiaWpqeWJqdFZZTGZhemZUd2c1aUVBb2dWaUVwMWNlUWthbHhnY3ZpYVNBaUNEVmhiT04xMFo0NnRMREpEcVZYcUZidll1ZFhyMDNrQ0NfQjE5MUlFTE0?oc=5",
+      "fuente": "ENTER.CO",
+      "fecha": "2026-12-20T18:02:42.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
+    {
       "titulo": "Se filtran funciones de GTA 6 Online para Xbox y PS5: Juego cruzado, casino y misiones cooperativas",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOGdNM3pUUzdqclppM1VjRXFkU0RKcUNGYVB0YkhnSEJXcDJFby15SnNmX1FWa0FpV0FGaGJDY3BaMzBmN1VKX0tBMVBUeUo0aU9IQWVYcmhqTWZ2TUNEaU9yLVdESllvcWw4MDVNVXRkdnFFTWhmZFc5WHlsNkd3cElaNzlyTEdMRVVDNjhOVWwzZGNSa0tkS2dwbGlzMXNTY0lOLWhMTXg5cGJFWTZhNU5DS3dlX200Wi0xYUhLaG0tdGs?oc=5",
@@ -48,6 +156,24 @@ window.GTA_NEWS = {
       "fecha": "2026-12-20T17:52:41.000Z",
       "imagen": "",
       "categoria": "Online"
+    },
+    {
+      "titulo": "GTA 6 PC Port: 1 DMCA Notice, 0 Confirmed C&D Letters",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXFldWRJNk1sQUpsOXlsM2ZoWDZMNU1VTjlaUDg4Rk9fLUk4VG9IR1hvSHRwY1piU1V6T1QwaUUzaGEzMUNPTXJmRU15cnY5c2RCN19zMVVPZ1l6Tk45VDFaSjNaalplMnFHaXJRV0NfbGxackZtbm52WG9fenJWYmRLY0R5OG9Jb1lCajM0aTBWOWo0M1A2RXFzeWw5Z3FhX0Q4?oc=5",
+      "fuente": "shattered.io",
+      "fecha": "2026-12-20T17:35:57.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6: Robo en el AIVC - Misión al 100%",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT2s3SDQ1QW5NaVR4ZWNxRjNJTnloX0J1VjZKWWhFcmN6empKZHhyb2VVWFh4dW5WVnI1M1EzczhQYnlzSWl2Qm1fbGVkdFNxRHRrUlRfQXFBX2tpSWlHekNjYWZMY0VudUdua1gxZEdtT1czUVZFeWROMUxZNG9wWS1KMHpDX3JaRFBZRE1yQlg0R3V1NnZzUElUU2hmanViSTlLb9IBqgFBVV95cUxNeWpYX0UzWmVzX0VTS19oZWRLSExCUk5nanhQY3VNZkhYTmUwUWRFNGlsaThoMHc5UTZDOFNIS0pSZTBuVmlVVFpIcTd6Tm5hcXFWZy1mSzBOZG1FU200Z2I0RF8zV1dmMDBNMnFMOFNUXzB2TmdUODRLZkVVaVlISGJNUUVKMHBybEh2MFpxOVBraHkzVHJqaVNWdnhJTmI4R0JKYkJ0N2o1dw?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-20T17:29:56.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
     },
     {
       "titulo": "Irán prohíbe el videojuego GTA VI por su contenido",
@@ -63,7 +189,7 @@ window.GTA_NEWS = {
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPemdsTUhyYll2UmdOdFpkU1dqeUhTZ0l3ZGs5NzRwM3J6VEhjZHc3MmlrNEU5eWdZSEp0R1N2eFRaaWk1MDZNeGZQWVlhNm9ncnNmVmMyb1FmVjlUazZaX1lmclMzLWx1NnBZdFV0UGxSQzFyWms0REZqTXp1WGVoN3FmVGtNcThsOEJiOHFUNTFvblpUc0VScm55cVFOZjNmSm9VUzFWbGxIQ1RscDU3cnVLUk5EQmlW?oc=5",
       "fuente": "Prensa Mercosur",
-      "fecha": "2026-12-20T17:15:00.000Z",
+      "fecha": "2026-12-20T17:16:08.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -84,6 +210,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-20T17:00:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
+    },
+    {
+      "titulo": "5 Best GTA 6 Side Missions (And How To Find Them)",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSUmJsT0FTQzIzZFdMT0otOFE5Rk1aaUlXejdRNFA4VzRhM1VWeHFmSElWSjRiekpmQkN6ZkRXOGloS1h4N3A2SEI2aUxweWNyLWozMndHTnUtZ2tlQ21KT3VRdw?oc=5",
+      "fuente": "SVG",
+      "fecha": "2026-12-20T17:00:00.000Z",
+      "imagen": "",
+      "categoria": "Guías"
     },
     {
       "titulo": "Si GTA VI recibe una expansión para un solo jugador, su mapa ya apunta a un escenario que no es Liberty City",
@@ -113,18 +248,9 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
-      "titulo": "'GTA 6' finally gets a true price drop on PS5 — save $10 now at Woot",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51dTdjbi1XZ0pBZWNidWdMWkVJcnF1eVZKVDU3NnNtSnVwanJDMG9qUmczT3BUT3VXa056b3I2alhjX3h4Z2VHWXJ2b29MU1hIZEt3TjRROUROMk0?oc=5",
-      "fuente": "Mashable",
-      "fecha": "2026-12-20T15:48:13.000Z",
-      "imagen": "",
-      "categoria": "Lanzamiento"
-    },
-    {
       "titulo": "Irán prohíbe la distribución del GTA VI por su contenido violento y sexual",
       "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXZuTVpYQXlHbkVKOFktd014Qzl5eGtZd2IyLVNpWVJhQmNjOEEzVEwwWG5TTWlsR1NwdDFzVWdSdkVJRlVid3U5U1dBUWJKOFB4ajFwdkoycVFwSzdiWXR0dnpzSEhXYWNldWRmWDdCVF90cTY1cGZRZ2NIS2c4NmQ4Q1JMdkZGNVpDbFJFbTJGNUZZd0VMZWJmaDZWZ3ZERkpOS2dTY1Mzc3lCR0JVUkRaVU1SVTg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVhaU2pKcHkzOGFHTjRzR3VsbzM1Z2N6Z1dNb0oyRGp6bkYtTlZSVGE0SlI0VFBsT3BlTnVva0plOXRLdzlmYVZUelhmcGloYmMtb3RLcWRRcFhvSmlkT1hBT2lCNUw3aGNWRmh0bGpET0lxdnhPQzR6ZHhmT0UyR1BYTGlrcVlnX1J3ME1lRWRCM0RSUkpPa2hrU3Q0UTVWbUZFbjI3YXBSWUh2OXc?oc=5",
       "fuente": "Imagen Poblana",
       "fecha": "2026-12-20T15:35:00.000Z",
       "imagen": "",
@@ -136,6 +262,15 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdlJrUWlUcGVLbFEyZTQ4eExQZGFFclZLeEtUTnNDMktxM3BJTUFHaXgtbEJWTG9oY3JRQnBzb3hScnFBMWNqbFNWU0xBNHZUWG9TT2RrOG1DV2U4bzVNdGlyLVpzdHdDYjhoUko3dVlWaE0wUzF5ZzZDY1ppN1h1b2ZQSzlWWnc5SDRLR0hVWG9OOHZTSGtMVkhUTVp4SnE1cS1Gc0ZkYjBRbWRCdFZUVk40S2VSVlh5UERxejdTWXQ2SV9ydHFyUlpob2pwTXh6c05DeXdDUHE?oc=5",
       "fuente": "elsotanoperdido",
       "fecha": "2026-12-20T15:32:28.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Irán prohíbe el videojuego GTA VI por violencia y desnudez",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQckZscXFRMzFHdlhXNkhQbE1nYTFYeGhWZ0MwUkNkeG1yMUdYRHFMNmZGaERkT1ZoYmVkRkt1MlNnNFF0TkhjQjJiYnh4ajVqaGtZaHR1RElfb0hfY2M4UlNFYVFHZGRKYUQtdG1jcFJ1SW5aZUJPOEcxczJhYzZOTzFsY09GMm9BZTNXNENxRXZKZ3RYX2JmUVBR?oc=5",
+      "fuente": "Universidad de Chile",
+      "fecha": "2026-12-20T15:14:43.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -158,20 +293,20 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "Can You Find Jason’s Childhood Home in GTA 6?",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1weVphVmFxRWV4Q1dBVjBodm1lbmVjeGJoM0xIdHduVENnTEV0RFRVTTExZWJqQkg1a2tDakw4T3pmTzlnRUhBV010U2pfNE9keG5GbVBra3Z6TUlWcG5lUDhWeEJPVmkxUDdHcg?oc=5",
+      "fuente": "VICE",
+      "fecha": "2026-12-20T14:37:34.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
       "titulo": "Irán prohibió el GTA VI por su contenido violento y sexual",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU3ppejBzcmZsclhWREIzdkY4X1B0MmhzalVqckZTWW1MUmY5WEtyZnMzb0cxVVBNZ1dCYWhwR205bjhyZzUtT0xNYnRmRGVvNHE0Y0c2SUMyTmVwVzVsY29JYlJCS1BKcGJrX0o2b1VCSzRDTTZDbzNPY05kMW5RNThjSEh4dUNYUFh0M1daR1FiZkR4UWhEMTc4d2N6V1ZDbEdjcUY1NnljR3Nu?oc=5",
       "fuente": "Perfil",
       "fecha": "2026-12-20T14:22:59.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 PC Port: 1 DMCA Notice, 0 Confirmed C&D Letters",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXFldWRJNk1sQUpsOXlsM2ZoWDZMNU1VTjlaUDg4Rk9fLUk4VG9IR1hvSHRwY1piU1V6T1QwaUUzaGEzMUNPTXJmRU15cnY5c2RCN19zMVVPZ1l6Tk45VDFaSjNaalplMnFHaXJRV0NfbGxackZtbm52WG9fenJWYmRLY0R5OG9Jb1lCajM0aTBWOWo0M1A2RXFzeWw5Z3FhX0Q4?oc=5",
-      "fuente": "shattered.io",
-      "fecha": "2026-12-20T14:02:55.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -428,15 +563,6 @@ window.GTA_NEWS = {
       "categoria": "Actualización"
     },
     {
-      "titulo": "Irán prohíbe el videojuego GTA VI por violencia y desnudez",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWV90S0pZUTE4OFdDeWJWLW5kVFRZcnh2UGhCNzRUUUl5NlVMTW9IV21CV0lDcG5NSXMtMFppTm0ydDNpWThNSzkwa0VNRFBRM1RXaW9TTVBGaWxKeHFXS0trRjFfcHVhMkVQczlQY3FSa1lvbk9oeUt4bU5tbFNmOEwwV1d0TEItdkh5dTJZTWRyNURJLW1zcVFGNDh0UdIBngFBVV95cUxOWV90S0pZUTE4OFdDeWJWLW5kVFRZcnh2UGhCNzRUUUl5NlVMTW9IV21CV0lDcG5NSXMtMFppTm0ydDNpWThNSzkwa0VNRFBRM1RXaW9TTVBGaWxKeHFXS0trRjFfcHVhMkVQczlQY3FSa1lvbk9oeUt4bU5tbFNmOEwwV1d0TEItdkh5dTJZTWRyNURJLW1zcVFGNDh0UQ?oc=5",
-      "fuente": "Acento",
-      "fecha": "2026-12-20T06:26:03.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
       "titulo": "Iran bans GTA VI over violence, nudity: gaming regulator",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaFowejNKMkRKWjdJMFJHcVVIU1lxZGp5cDdneHlISERidU5tZjNPcHIxYkRRQkVvUDVyNXFQaENNSzFUTS1KaXY3Y256Q1ZyR3JkTnNHT0hkM0p5U3paRGpkekRPT0ZRN3VhZlBxYkRaOENDOVMxSzRwMkdJb05CdGtadGVOYVZwb3hTRURZaWxvSWY2RXg1dURRdGpNeFMt?oc=5",
@@ -570,132 +696,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-19T22:22:13.000Z",
       "imagen": "",
       "categoria": "Guías"
-    },
-    {
-      "titulo": "I played the unofficial GTA 6 port across multiple VRAM configurations; here's what you need to run it",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0lmOFZSZHRVQWo1S1g5VHpraWlhbVdGWXNxM1FwRVo2NDllNnQwZGRDYzJ3UTRiOFBvUFBnMjVXSG52bEFGY1BHZTNBTHFEOHF4TlNRWERFTnByeENhWkhrUndkeS04aVhKSklLaXdWTE92bmtaZEs5LVk1bFhOQVZxbW9fVVZ1bHV2cUlacWhhbTlyLWZMb19kc3VFMnZWS2hIVU9ZQlV5SThZWE9HVVJFajk4UVc2MGlOQWNGaWhpQjJEQ2c?oc=5",
-      "fuente": "MakeUseOf",
-      "fecha": "2026-12-19T22:05:15.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Carly Rae Jepsen cantará “Run Away With Me” en New Year’s Rockin Eve tras el éxito en GTA VI",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUUpnelgteWVGQjhlM0toTTRKbDZOYXVJbjRZXzdaTXFRSldGckZNY0c2dUt3YTBPOWFBc3ZzcHZ2TXVEdGF4NjA3dEVCQ1NHYzU0aUZTenlwWlZXZFA5RG9LOE1UUTVBQTJwVmw5aXh2VlJ6NmxxYTVuaDhHSEVRejNUUElEQU9zZW41enFCemd5X0MyVE8zZ1JBT1U5RFM2WjVxbW0tem9KUnN3OFNEcGFyWUo4YzhPcFJZcjZGLUVwRFpIN3gtR1ZB0gHPAUFVX3lxTE5lQVN2NmdWV3VHbndpeGkwOVJ2Qy0wQmVMRjRvR0ZFZGFsT0hwMWtXaUhwcl90SnRuc1UtenFuSGNmY1JtQ2l3NlJpY2F0UWFybVQyTlJGX3BzMks2NUljQm05UzNLTlJNeTJ0Y2JIWGZVOUVySHdUN2ZnWEwzUzN2N2lZUTl3ZW5fVFZqRjRxcEYxbWdVY2RKM3VnTGtmLVhmYnJBeXhDd2dxaGQwUHRzWGE2S1o4YU0ySlNGNTJkal9VekUzaVdYc0JybWJfZw?oc=5",
-      "fuente": "PostaMx",
-      "fecha": "2026-12-19T22:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: Todas las misiones del Capítulo 5 y cómo completarlas",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb2RLbFNocU4zelpEcmV1UXBKSndmU3NlT3dhWnhtbS1HSllEdHJWeVhPcG9zZUI0WmtYRkZSXzNvRUN1a1QyUDZvOHFIaGI5cjJiM3d4UUVWX19NdjAzNHdFRzExdkkxbFNMTDJtR2NLWmYtMWpCZnJxOEFLaUNtLVluVWl6M3J6QmRINXNFSHdWV0tacHVicEUzdkdfUdIBowFBVV95cUxQNDROWW5RSE1LM1ZZR2RMZ1FCSURfYURqOWk2eWx1WjRsM0FoV1JYRjgtekhXdmhkYXB5ZGdzdXFYUVMzZ2tmclRpZXc3eUQycll1MWR0V0hiZUQ5QjE0RmJjUU1ZdmpyMm5vNGt3X2I4SjlRSURrdjdsamh6VWNpR0UzbDd4cm5VdWpycGVZS2V4cjJjdHdldEI4NWZzLXZkS0U0?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-19T20:35:38.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "GTA 6: Rockstar ha incluido una pantalla de muerte exclusiva para una sola misión, que no verás en ningún otro lugar",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUk1jRnpIWWs1VHVLNzZtVms0RDdQLXNsZVp6ZUk2S05uOUN3aW83b192MDUyelIxVHR1LXRSYjlvQnk1VWJYRkxzRFVyOE02NGJNNE5BTUlkUmd0amQ4WndfWnNwZzhKSVVFN3YweU1fT1p1TWlpV1VCSkxYdDRLdnBYWWtaTzBqTmxBRm0xR2FzWVA0anpiR2tNSkZyWTdnUmVENkpFTFgzSndrbjRzUjA5STlaQVlPbmJyZWs4dUpBNVh0U1o3WHpiS1RZWnJoZmxleVIxZVNtaDA5dkJJZ2t3djN3eGs1UnNGX1M2bDN0ZmPSAfgBQVVfeXFMTkFTQWZhSnZOVTR0MVo2eVpvWXJUdU0ySlB2YlowMGl4SHJrd3ZxRzVBNjRhc3JIWmtHanFNenhqOUhsWUc1bTNIY0Y2d3hXdlgwZjdZTlBueXlKNzdCZVZGRy0zaDJwbXdNYlA3MUlEQnBkcTRoWXhIa1BrWW9sVDNIaEtlVlV6NW1oRDJ1VmtqdkdQS0pWZThET2QzTnphMFhib255WmhrZGNmd295S2JieFpkX3Vma0tZc0lFSlFGYl8wLXBicWNWcnhYbUlQRmNrUk14NzF0a1c2em1WbkhpalBMVXItYjc4UFJDVWZUd25PZ3JVNW4?oc=5",
-      "fuente": "3DJuegos",
-      "fecha": "2026-12-19T20:31:11.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "All 40 GTA 6 Illegal Operations Locations and Gangs",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2bUdzT3VUY0tnQklxa1poU29XaEE1d3dYSWk1ZGdUVTFael9GVlZfVnQ0bkUtcmpDdVVnaVB2VlVBTEFEMFUxU0xhQWlXa3ZTLWt1ZG5NR1QxRTh1WUh0d2o2X20wbmN1c0QtMzcxbWVlejg0MVE?oc=5",
-      "fuente": "VICE",
-      "fecha": "2026-12-19T20:26:34.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Inside 'GTA VI': Bigger, bolder and more alive than ever",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TNGdYem05eWtMU19ma3ZuSUtmLUZtbUNQXzNyZ0ZCbHZHMS0zUWt0Snh6c2gwa2ljT1pYX3pTRVpXUUE5Vjg1OExXVQ?oc=5",
-      "fuente": "AFP.com",
-      "fecha": "2026-12-19T19:55:25.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Lombank Downtown Safe Code in GTA 6 and Where to Find It",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvV0hmQkxGc1VPMV82NndoVlVfWmJXZVFCVlJKVVJDcjBuQmpTd29CaWhjeE16RTNTTkNEVk16YXl6bHZfOERpOHJSYnhwYnZzOU5jOEpqVU1DS2tNWlhsMThZbTE5V0JwbDJkZDZLb1VLWVE?oc=5",
-      "fuente": "VICE",
-      "fecha": "2026-12-19T19:41:48.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
-      "titulo": "Port Whiplash de GTA VI, Take-Two va contra sus creadores",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nLWpvZDNrNmFscEhPVDdMSFB5Tk1KLVF0NEZ6YTBwZW1leHhuSmZleWwzZ29SdW1ZaXp6WGhBbFpqZ3hWTGREU2ZTZkhKYXcxTG9fd0lSNjdWSXR0TkdwajRZUERkMzZ0Q1Z2TdIBckFVX3lxTE1rRmhpRDdKQUcyQ0x4WTVkMVJNb0VFbWtnd3B0amJHTHY4SzBueHhuQTZqdjFEaWItcGZuN2FzUE9OalJIVzJyeFktdEhreUNkQmlHWlhpSkVpUUthZDMzOFJSUUxJZzVqVUhnRUVGUFFvUQ?oc=5",
-      "fuente": "HD Tecnología",
-      "fecha": "2026-12-19T19:30:30.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Lentes con IA y GTA VI: Los 12 inventos y noticias de tecnología que marcaron el 2026",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcklPZG9zdlB5b2wxZDIxeVh1MjZMNjNRRklJZnFQNW8yeF9hanZqY2x0VllHSDMzNW9HbU52QmlYS2p0S3psOXd0VGV3R0I2YnR1LWltZVRsQTcyWGhrR09nOHpwaE14Rm03Vy0tZHh0WW1SQkI2SkZ5Nk1jYU9xT3ZYY0g5TEVYZThjV1NmVGNsbnJCdGJWdGV6SVNwS2hEM3lwSl85clMwUXp0RTd3Y1lKRUR6bmJCMmRTSU1nQ0RCR0U5d1pISGlmX0YwS0hSbHgzTWRjUdIB3AFBVV95cUxPcUU2UTVGcDdXMTFzZTRiV184SHhuSjJOcWYxMDlUNkVHVGFzcnR1c2dRamh0WkNkMXBHRUdIT1NNb2c5SDgybk1TRmcwYXVxc1dBTnVYRXVpWHhjLVlYTEE4SS14blZYQVpJTmp2eWdMd0FxY3RPd1dnb3lqN09ZemdaajJYVHBRWlVnZmVXSWI1Z2ZVMnpaZWo1V1dPdmJVNlBkanBaRjlFbEd6eVBOaExjWkhsZ0RIaWtwa3ZCSW54ZFE4U3NsX3NQcXNESVh3NVlqM1lQd09OaVVX?oc=5",
-      "fuente": "El Informador",
-      "fecha": "2026-12-19T19:22:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 Hides 7 Movie Cars — The Real Ones Cost Up to $297,000",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0ZVVBaGE4aE8zOU1kRERFZXZwVWppZjRkQ1RnZ0lYdkNWdDdadHVleFFCdjRFYzJwXzEycV9YOHdSUUFCNDBibXJESHpjUVVYT0N2aS1TVG1RVmVNOTl1WGZNZjZQOUNkU3h0QmdMSGw4NXVZ?oc=5",
-      "fuente": "HotCars",
-      "fecha": "2026-12-19T19:00:14.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "How To Get Jason's Original Car Back In GTA 6 (Vapid Ganado Location Explained)",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWRWMkxrZWxCUGhjSHNzSDlqZ181MnFBWGJhdUp4Tno0bE1nVENTb2s5MUE4dlJNZ2ptdnc4akNNMHhXSGNqdjVVRHk3ZnpOempvRWNfSFBIdF9GbzFlU1hTa0FwNi1ua3k4SndscXhzQ3J4QkZoX09TRjJDZGRXSmVyVTdZZkpGUXdqZXJB?oc=5",
-      "fuente": "SVG",
-      "fecha": "2026-12-19T19:00:00.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Peter Molyneux (67 años), creador de Fable: \"GTA VI me ha dejado alucinado, es un juego que solo",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSGVkOVhKamYwek9HejhmMnF5U2NDRFFJSUpiUzZlNldjd3c3U1QyRUVSdjVKZ3hnZlQxcjhsUFZnSHdnWDFxR3k3NFJRbmJWTDMtT2N3bnJmdzhjQVc0VFBzOHIwRkhWU0UxRjF5WlFTczZ4WFFNdi1kY2FiazRsam9DQjNFb3RXem1rU3BEdDNRYjlHRHd3QkJPekI4WnZFbUdQLWtHRXhwSFJwLVVnWEpSbFp4VllUdmZvQW9PN1ZOeW1lOXlDUVhBbVNEUHdDZ2JTSnhRdHZjeVdicW81c2gxSlJoT09XU2tJN1JZMXhpYV9lR0HSAfsBQVVfeXFMTXdPN2tqSTRIS3RwQkJpd0NEOV8ySXVyYkZCMHJMNFVXelRQSVE0cDdSVnV3T2FnOFJVek0yNm1MRzdQRjF6YXVuMHh4VzlHLU15VVV1SXYtZ09Zb29xWWZ5OXd0ZHdVSVZtenN5ZWdQbEllUjBtVWVCQjJGeWJubHFNYzAxaGdPOWJtM1RmcHdrTmJOejJXaUhacXl3eUxpMHhLZ01MVFhSa0lQajdleUs2S25TT0VpWFE3RzRDclZhX1loRl9DX0JTUG5aV3dlcGxJbVkxeWlkMTRfclVEQXAwbWlLdHgzMU9hSE9fUlVSX3Y2V09td0VaMTQ?oc=5",
-      "fuente": "Areajugones",
-      "fecha": "2026-12-19T19:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Cómo subir la resistencia en GTA 6 para siempre: la misión oculta",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyOWtzZl9YeFlMQ1owMUZlV2FYbkhIcFR0REFNbXl6SjdlejV5bk1PdTMzbDVJQlU4c0l1NGYxTXYtV1hsdk5nTExDdTBpTkZPNEZmYUs2MmM0b3VPb0tHQmFxOEF3X3Np?oc=5",
-      "fuente": "Cultura Geek",
-      "fecha": "2026-12-19T18:30:00.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Ahora que ya te conoces bien GTA 6, es hora de ponerse a prueba. Con todos ustedes... el Geoguessr de Leónida",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUmVJYXcyUFZqcTB6NDFYa1dfQzk1cW1GTWdoUFF3TFY0emFpYjNhRzRXMjdHcFlMUW0xSl9EOWlNOEYtQVR6Q19tclEwbHBfeWo3UFVUazRhS29vbGhuQTFEd1QwZERRVW5Cc2dDZjB5STVDUnJtV0FFTG9KcFZJZHpSU1JtUHk3ZE55VElvLXFINXFZVUNmN3c5NTgzUm1YN0dqX0lDclptdnZ4NkJsOGdQdXIzRDVSRWZmcF9Hd3JCU0pUa2NlWTJNRTlCQi1CaFFRN2YySEtEOTlkTFVz?oc=5",
-      "fuente": "IGN España",
-      "fecha": "2026-12-19T18:03:52.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
     },
     {
       "titulo": "GTA VI llega el 19 de noviembre de 2026 a PS5 y Xbox Series X|S",
