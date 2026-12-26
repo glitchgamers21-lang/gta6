@@ -2,8 +2,116 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-26T01:12:03.678Z",
+  "actualizado": "2026-12-26T10:01:52.654Z",
   "items": [
+    {
+      "titulo": "These Grocery Getters In GTA 6 Can Make The Cops Eat Dust In A Pursuit, And You Will Never See It Coming",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVpCWUdrUERrRE1LOFNjZExnS1pTNVZmM2ZZdHd5X3dLREd1RWhZa19NRzNpc1BndTkwSko0UzFWa0NkdkRhbU1xWjlQQ3VwSmtuSjFpREZOYnlDUmFiWVZEVmhXR2QxQ1c0VEtvc2o2Qm1qQ2JKSG11Rjl0RjFWUw?oc=5",
+      "fuente": "HotCars",
+      "fecha": "2026-12-26T09:00:14.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "¿Qué es lo que más te gusta hacer en GTA 6? Su jefe de desarrollo lo tiene claro: lanzar caca de perro a los PNJ",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUFJkZnpyek9UbC1SaV9xYkVjdnR0T19TY1picmxENkczMExOSTVGQW1hNzhpdFZwam53TUpPakRfUHI0TFB1UWZFWnVmRGY3Qk1vUnlpY2NsSkhPdjhjeF9ZRXhlMnRYeUdDVEQ0RjBRSEsxZXVpUmR4VHpCNHppaG5mMm8tY2ptVlE1R0RnVHhkMVE4U05TN1d4bGdzNlhyT3g5OEppenp0M0RGalUxWTVKUUxpcTJyY3pwZUZEYnhZdmpEdGJfb1FWWnp4WDlFcFdIaU1zeVNjWW4xMUFlVFhnZ0psRTBPZEw0VFlHZzdGTl9Lb2c?oc=5",
+      "fuente": "Hobbyconsolas",
+      "fecha": "2026-12-26T08:28:58.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI en PC: de 38,3 a 12,5 segundos con un mod",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmJjN18waV9ETUJkQnRqc2FsNGdYUm8tSnoxTlMybmxiM1hEa1dCTlk2WjB3bzc4Wm9hR0hYUW9jdl9GOHRYeGpBa1hFVy1pT3BlUG1ubU94YXFBQURqdVBiTnd1M1RTOTZrSVVnTGR5dU5QRXJhYXk1OWpXekx1ZTh1LXhuMjRGcmstbm1yV0Z3U1l4ZU5uRjBSMXl1NHVWQUE?oc=5",
+      "fuente": "MuyComputer",
+      "fecha": "2026-12-26T08:09:26.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Un exdesarrollador de GTA 5 cree que Rockstar lleva tiempo trabajando en Red Dead Redemption 3, pero advierte de un gran cambio",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN2ZFNEdBempLR3pZSWk3X0xKUFlwSkViNUhPWWxYSlNtUlo5WnV2eW5xU0ZtZFFPOXpndld1Z3J0eHFwQk5JMUVINm5oSW5kWjU1ZThWMVM3b3hYUlBObGh5cDc2aTkyWEgtMUlwQ25sdENqQUpIbGJfNE0zSkdwQll2S25FRXVhV282WXo1T1pwMkh1aURsVGpRTlNZbHloTEh6VEdDR0c0SXZINmdxM0N1YnZsNlg0NmZsVkdvN2MxWHdmVFpDbUp4X1UzbXNRZ2xoSTdkbjFrN1FTTHhMUGZnNUo3cVhoN2xhOF81Wm9FYlMzRVNyZEJmUlliUdIBgwJBVV95cUxQYWJhVW16UE85NWdxQzdOeWhDQTVRbUtBR1o1RnByTk1ieTRaSnVpSnpZRVpIeWZCTEcwdEFVcVFMSnVzZWxoRElmNGpGaGllV1UzUGdyQkZnc1AxMGJGMzNyTzBSQVhIcXZVSjZmR0NwbmtmLVlUekRTWWp1M2xfcEJLcFJuREJiVVRjck9KUWFlVFVLTWpwVjhwcVFtTlJwVUhsU1NYRGNUTzVzSnZFNWFCMkJIbFhXNDc5NXY4TEcwZlF2eXNYazJTNTVXY3RyN0lCc3VkbXNHc2pWM1F3NUdOQ0hyMTM0NFl0WDNfeFFRUURxSUZsZ2FWbVNJN1Q0S0dj?oc=5",
+      "fuente": "3DJuegos",
+      "fecha": "2026-12-26T08:00:36.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Playtime - Games, Cómo conseguir la Ducati de Marc Márquez en GTA 6",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdTZiT1licE1jTjZzU0k5Q2lUWkpyOGVncmJ6SjJGdDVLaW9oc3lWWFRJYURYemVrNWQ1R1R2Rl9xNUZ4a1VaM1YtWm90ODFlcFAycWV4b1Y1LWxQd0YxcFlOemRWN2NrcG5ZS1hXc20yMG02ZlZreFIyVWhqSzFFLUJQZGtUVE14WVNRaVlnN0JiTzN1ZjhfcmtYcXpCVDJWY3pKM0dCS2M?oc=5",
+      "fuente": "GPOne.com",
+      "fecha": "2026-12-26T07:56:01.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "Prohibición del videojuego GTA VI apaga el entusiasmo \"gamer\" en un Irán con censura y lentitud de internet",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOay1FWXdJSzJjZG93UkNiUXVEZHlTMEphZFhoNFFxTmlHRlF3WTQ1Q0J1ckthUHgzQnFOSWlsTklTMi1BREJmXzIwSUZZT0tLc1pYcmxMOTRPWXMxMGJMSy1KS1dvNTZ4eTlGZVJSMTRPb2p5VDZWZlFVV3Exc05zTml2NTJqcDk2TXlWcmhPQjZKS2FFOV9xbEtlc0Zxdy1nZEVYMlBXQ1JUd0JLeTdnZFZNUzdpODFoVUJVVlY0djVWY3NYNUQyYlBOOHF6M3QwbEVWYVMyWWphRzBhaGNHZGpqbU9UQkJlYkstNTl4YzVEUjVpN3c?oc=5",
+      "fuente": "LatinUS",
+      "fecha": "2026-12-26T04:06:37.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Voice of GTA VI character Arlo talks to Local 10 News",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVVFKUXEwbWNyNXRMY1BQVzZtV245aEc4R3JkR3JGbEstYVotTFhkWEJhaVNjSldQcE1KSklOU29KTEZfQW9JYWplRGthQ1luZ0hzTlZLNDRLTmNuaFJKcWxvbXV1SS12VVliT18tWEdHZFpqbF84ajFVQ3ptNmxaX0NaTDI3ZFBKa00tR2Y2Z1dOMU13LTlCcjJoMkxaRURIZ1E?oc=5",
+      "fuente": "WPLG Local 10",
+      "fecha": "2026-12-26T03:29:54.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "«No le daría dinero a Rockstar»: un bloguero señaló inconsistencias en los documentos de los abogados que cerraron los ports para PC de GTA VI hechos por fans",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQcTdsQnNmOHhuNndLNDNGak80R1NEY2tiM3EzOW9YYjFDX0IzRGpFb2s5YnJramttRTZJaXhNOHJaNVlRQXN6Y09qVi1mZC0wcGpVcnE0OUNjb0phalg0UG5qYkdnOEx4T0NuZGh4NFJDOTJWTWhNam5hQWwwb3kwZjdvZ0pxalo2aFByNWktVE1yZmJqcXpZQm1hY3htaW5zdmtjeVhUOG1KcGJzbC1qVDRKR1ZUSnhhd2hFZnVwM2FoeW5adVJoejNVWWljWGE0Y1FrNWVkQlFKeWZGUHpwSDhpUHdWSmNhSHBWT0VjWE9uVVVCSUdUaTJReFFVeGpGTlFzanlnR1p6NjlTMGY0Sk1IVXpZTkRwRFkxLVRGOWlDUkNG0gGqAkFVX3lxTE8xakhYNkNDSjZQV0YzVFlZSzFWZ1pGUUY2ekpLalIxS2VUT01CdzZPN1c0cEhLZ042UkI0b2NPZWFhR1ZKZkJBUkIzV2tLZWc3WkRaZmlTWGJlX2wxSmJ2VE5OR01WdTVEYzQ5cTRURVRSNkptQUIzeFpQOGJwVFdvLVBmYUpZZGUxbWFoZzdqVEhQT0JTemo0Z0hRaUZ3Um90d1hGS21hak9VNGhxS1lkMUFyWVp2VVNkSnFSMEhFaFRudi0wS3FYQUZBMllLenhIYXc5aHNlbzNTbzF6Uk5BbTZkUDFaNjVKdDNSaE50Q2w4OVl1al84WTMzYW5ZZ21SRnlDX25tMUgwV0NDTG4zeGtJSnQydDVXLTNhbXAwWEdBMW1qYVRtZmc?oc=5",
+      "fuente": "iXBT.games",
+      "fecha": "2026-12-26T02:47:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "El distribuidor de GTA VI intenta obtener los derechos de un nombre que ya utilizan los creadores de un multijugador de fans",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUDZqYXhjOEFhZENDMmh3d210SmxGMHJucU1tb2EtM1ZBa3BrUzRGVjhrbDVDQlVoU1FLT0hMR0Y1X25IeUlMdU83VzNjXzB6TFhNVlFhcGMzd003WFdidTNNbHdZMFNaLUlLV2pwRlJZVDREbndBXzVPRE9EVTFydmV6WU1ERXFrR0R4ZlF4NzVTaUphWndJeVhqVWRnMW1YME9NQ3Jobl9NVkowb3ZYSllqNVBYT3lBdklmREZUN0huWXBKdk5TdFc4S1R2NEw3QXpERDVlS0sxM0prdGtTU1I5NUZSOHJFOWtRaHRydjEzeVdVdms5SDUyY9IBgAJBVV95cUxPeE9WQ3pBbm1WaXRJYkwzSzF3VlFmM1o3OGFSTUpoN3NOVldqemFuNmxpc19uZVhmOUh4ZlVicHZTUkxwNmpwWVRESmRoU0MzUTA3elhIVXJKbTNfOVhxN1o1Z3Z6SlJqaXRUc05vX2hfZUdDaUM3ZzVHRXJoN2tSUEVqM3NJUUw4T2R0U0ZvV2VhSmo5ODVPOFhYTFJBQVF3cmhNcVYwM01oekQ2MGJ3RlRTNU9HMVlBWjYtMnQzYzItY3VnOEg2N1dkaWhCTXlTZzdrdzVsM1VJWWF2MW91Nlo5MThRRGdJU1ViYkZBWktIZnhZSFJiRk9ZUGZKdS1r?oc=5",
+      "fuente": "iXBT.games",
+      "fecha": "2026-12-26T02:33:00.000Z",
+      "imagen": "",
+      "categoria": "Online"
+    },
+    {
+      "titulo": "De ‘GTA 6′ a ‘The Legend of Zelda: Ocarina of Time’: los 10 videojuegos más vendidos de 2026",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd3ljZ3BZTmxJRnE5UmNhdENtNC1LZW9mcl9fdkZVVGc0bXlCX0NhbnVHV2IzbUk3RVB2cG15SC1HUHluR0Yxa1IwZWdNX0NfdHZaQlhHdmZfVFNrQzg2b1p6Sm1ZR3laYzhOWEVGeFNWSjJDdHVIQ3B6YjFQbG5FVU55blh4TWI5U0lueUk4MVI0bTRlWi0yQTRteFJ2RTJ1VGJKZnFiYTlWV0lhd0ViRloxUHFHME5DRGV2WXY0WDJFTWtqWm12bnVUVndQQdIB4gFBVV95cUxQWWQyclk4OFphZXh1Z0tfdzN3eFBjM1UyNWZZWlJUc1RnbWpMR2NBUEJsYnhHcDgzVVo2Qi1YUFBmVG1YTkxUeWVXY2VMTzRzdmdGT19NbXFhZDQ4ekhINm5FTER3cDdCS21FOURvTWFkQXBUMjR2OEVXOHRwZ0YxTzVnN1F4MjQ2dnpSbDBlYU1kYzIwOWQ1NzMtbkVWZGFxQTVZUEpTaENVM003bWFRYXVxQUNTUnlYc245ZkdQaGV5NVpTN3lPY2tRWjJtMTM5cGl3WjBNanlHVTlKOFpRdWFn?oc=5",
+      "fuente": "Bloomberg Línea",
+      "fecha": "2026-12-26T02:10:10.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "5 recortables de Rumi de KPop Demon Hunters como personaje de GTA VI",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcjhyMlRXcG9NVE56eUZWNVdUOXVRODZLRE5sVG5IYl8yRmFRcmZpeU43dElkaXZQcWdfVUVKSmo2ZGJSZTJQaWhBcmZoNEdZaFVRcWFZOWxac0ZjSUM5dUV5bHBmMWJmWkdOa1BqMV9DTXhEV2hBX0hXa051NldFT0V6VFg3anBDNGxMR0dYN0diUnQtdHlvLWdnZGVFcGJYeEttUTZyMXpYaTNNVXlpUjkwOTYxM19zU2c4?oc=5",
+      "fuente": "TV Azteca",
+      "fecha": "2026-12-26T02:02:00.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "Every Car Dealership in GTA 6 and Where to Find Them",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XZS1Ba2hvQTlQeHY2YjRWWWlva2IyYVhJcjRRR29ZekdKZ1ltZENnRXlCYmt0ZV92M3JPendEaTVNQWMzNVl6ZTljb2J4cjZHOVZXLUxmUlVnR01lOUNKVElHVEoyaUpZUlNz?oc=5",
+      "fuente": "HotCars",
+      "fecha": "2026-12-26T02:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "Un actor de GTA 6 sugiere que habría DLC: interpreta a un personaje importante sin desarrollo en la historia original",
       "resumen": "",
@@ -12,6 +120,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-26T00:30:00.000Z",
       "imagen": "",
       "categoria": "Actualización"
+    },
+    {
+      "titulo": "GTA 6: Todas las listas de caza de Bret y cómo completarlas",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZzdDYmlvR0tjVGdOSGs5MXRSVWE5RDFIX1FRNEJ0aWl2MnlYWVp4Y1l0WUZEMFBWbkw3cjRWcHhxMFdSRVhtWGxWOVlQc29oX0lfdW1lZ1VZU3h6ZUM1NDQ2TmtGbVFzMHhJTWhZblBIWVpMVWEwWjkwcF96R0JJQk5UWkROZDczWTFMRlNFUmdhNjdyeEtXZ0xwMWo2Z1VjOUY3OWFDZENua0lQQUHSAbMBQVVfeXFMT19rUXN0aXBKZnRCMHY0N1cwaWp2SlF4b0k3UjNwZk01ZzV5MXBPLWVZZUo5YUhEM2h6ZFlBdkozajkyVF9WRDJnaVg5YXRkYWdwRGwtYUtRcUg2YVZOOTFFek1KM3UzQ2h6Q3hvRVROWnYycXQxSkpYSG9ZdUdTTngxam9ZWUdtTXFlbkRSWXRNbTlnUVVhclFxUVpnb1dIYzRiZWFpUTdPZllaamg0dFd4N1E?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-26T00:24:05.000Z",
+      "imagen": "",
+      "categoria": "Guías"
     },
     {
       "titulo": "Un empleado de GameStop arremete contra el precio de $1400 de la PS5 Pro y el rendimiento de GTA 6 a 30 fps en la consola",
@@ -48,6 +165,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-25T21:39:54.000Z",
       "imagen": "",
       "categoria": "Trucos"
+    },
+    {
+      "titulo": "GTA 6: Animales únicos de Snapmatic (legendarios) y dónde encontrarlos",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTENsdy1LMURMakJOUW1OaDRqUHZZWXA0ajBCUGR0QzdHbzZrNTJ1TjdoRktRSFlfUzJhSm1ibmxZLUM2dEdNdkhkTjc0VF9hME1sWTBmZHl4Ti1adklzVDVnMThUS0VPdFAwRnhGakFnbDVONVZiTmJPOTY1c2hWdDdCWUw3SGtYSDA2VmtQeWdGWktrZWhZV0x1SVBXQVNGTEtBMnl5ZmVSVVVra3VCc2llemRqd9IBuwFBVV95cUxOUEJrZlRNV1hSVXhWZFp0Z2hkbHV2d1lzNmU4WlRFbEpCZlBQUFpheVBzYWVDUlNQbWxhMlBQWTl2VE0yQXN2SWFVN3dMOE14YWswbUJHZXo0TkEwVzEtWG14Z0lLVTJZOVhVdEdNMTRSNUpCNTRpOUo2TmZJZU5ualI5N2xlcHpET0R2cUFabldKc0UxX0pvcXZqbE04MDBpcHBKN082bi1QXzlGelJvT3AyemtwQWhvMDQ4?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-25T20:58:08.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
     },
     {
       "titulo": "¡Erling Haaland se va a Vice City! La estrella del Manchester City muestra el retrato navideño al estilo GTA VI que le regaló su novia Isabel",
@@ -98,7 +224,7 @@ window.GTA_NEWS = {
       "titulo": "¡Para Vice City! Erling Haaland presume su peculiar regalo de Navidad",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUjNkeERtNDFDUHBYUUNONTlXb0k1Um1UTXFMczdTRWo3dm5nTUhBZzdEV3VTNmtoZHpfc3E0VGpkUVJjY3g1UkVYUW1GRWdqaFlrQ3MtUm5yaVU1c1Y3S2JwcTNRMEFFOVpneGNBVVRPQkxuS1RKNFR3d1E1eDBYTEJISGZjT2hKNDh1YlB2anV6YTg5enNsODNteGRBbWFUMFFBRExzQTB2WVI5RXdOcEd3?oc=5",
-      "fuente": "récord",
+      "fuente": "Récord",
       "fecha": "2026-12-25T19:18:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
@@ -111,15 +237,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-25T19:09:12.000Z",
       "imagen": "",
       "categoria": "Online"
-    },
-    {
-      "titulo": "GTA 6: Todas las listas de caza de Bret y cómo completarlas",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZzdDYmlvR0tjVGdOSGs5MXRSVWE5RDFIX1FRNEJ0aWl2MnlYWVp4Y1l0WUZEMFBWbkw3cjRWcHhxMFdSRVhtWGxWOVlQc29oX0lfdW1lZ1VZU3h6ZUM1NDQ2TmtGbVFzMHhJTWhZblBIWVpMVWEwWjkwcF96R0JJQk5UWkROZDczWTFMRlNFUmdhNjdyeEtXZ0xwMWo2Z1VjOUY3OWFDZENua0lQQUHSAbMBQVVfeXFMT19rUXN0aXBKZnRCMHY0N1cwaWp2SlF4b0k3UjNwZk01ZzV5MXBPLWVZZUo5YUhEM2h6ZFlBdkozajkyVF9WRDJnaVg5YXRkYWdwRGwtYUtRcUg2YVZOOTFFek1KM3UzQ2h6Q3hvRVROWnYycXQxSkpYSG9ZdUdTTngxam9ZWUdtTXFlbkRSWXRNbTlnUVVhclFxUVpnb1dIYzRiZWFpUTdPZllaamg0dFd4N1E?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-25T19:02:59.000Z",
-      "imagen": "",
-      "categoria": "Guías"
     },
     {
       "titulo": "GTA VI esconde una emisora de radio secreta con clásicos de Korn y Linkin Park: así puedes encontrarla y escuchar sus canciones",
@@ -419,19 +536,19 @@ window.GTA_NEWS = {
       "categoria": "Guías"
     },
     {
-      "titulo": "¿Y si probamos un coche del GTA 6? Conducimos el Vapid Ganado: un poco de pick-up, otro poco de muscle car... y mucho de cacharro oxidado",
+      "titulo": "The Real Estate Divide That Inspired GTA VI: From Miami Beach to Florida’s Poorest Towns",
       "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZDUtMG5aZDBWNEo4dmNrX1NhbnhJVVBubzBsYlZFd1dGSGVxbUpnbTk4aVE2ZXZzUjltN2xGTGx2cHNKZnhHYV9aRWRwdjRreUFub011MTJtdUk3N1A3LVQ0QkpncjVpVERMWjdmUENtOWxsYnphZFBJVUdVM0NnejFxSmJkUnVzdG5sYThUd1MwUERHMFlRVlJ4R3J3M0Q4RjZHTldoZExJTUlPXzA4elJaaGRsWUh3V3ljNXFydG5hY1A0Snc?oc=5",
-      "fuente": "Top Gear España",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0dVZm52VGMyalBSQXlJQ19vMkNHWFhaR1hYQkQxaHV5TXJmeDRKVndERGx3M3BhcHpMTEgyUFVzaTV1NDc5ZzZxYXl2aVJlNVFnbXQ1WTc2UGpYYVZBT2h0OVA0dF9fakRGMWFQcm5MWTNZbkhrYkNfMmhRWk95M1ZIWnJwOUo1Ny13?oc=5",
+      "fuente": "Realtor.com",
       "fecha": "2026-12-25T10:00:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
     {
-      "titulo": "The Real Estate Divide That Inspired GTA VI: From Miami Beach to Florida’s Poorest Towns",
+      "titulo": "¿Y si probamos un coche del GTA 6? Conducimos el Vapid Ganado: un poco de pick-up, otro poco de muscle car... y mucho de cacharro oxidado",
       "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0dVZm52VGMyalBSQXlJQ19vMkNHWFhaR1hYQkQxaHV5TXJmeDRKVndERGx3M3BhcHpMTEgyUFVzaTV1NDc5ZzZxYXl2aVJlNVFnbXQ1WTc2UGpYYVZBT2h0OVA0dF9fakRGMWFQcm5MWTNZbkhrYkNfMmhRWk95M1ZIWnJwOUo1Ny13?oc=5",
-      "fuente": "Realtor.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZDUtMG5aZDBWNEo4dmNrX1NhbnhJVVBubzBsYlZFd1dGSGVxbUpnbTk4aVE2ZXZzUjltN2xGTGx2cHNKZnhHYV9aRWRwdjRreUFub011MTJtdUk3N1A3LVQ0QkpncjVpVERMWjdmUENtOWxsYnphZFBJVUdVM0NnejFxSmJkUnVzdG5sYThUd1MwUERHMFlRVlJ4R3J3M0Q4RjZHTldoZExJTUlPXzA4elJaaGRsWUh3V3ljNXFydG5hY1A0Snc?oc=5",
+      "fuente": "Top Gear España",
       "fecha": "2026-12-25T10:00:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
@@ -579,123 +696,6 @@ window.GTA_NEWS = {
       "fecha": "2026-12-24T22:41:52.000Z",
       "imagen": "",
       "categoria": "Lanzamiento"
-    },
-    {
-      "titulo": "Más de 500 canciones quedaron fuera de GTA 6, mientras Kerry King vetó de su estación temas de Korn y Linkin Park",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYlNLS2lKNkRoWWR2Z3JPNlJreHVGRXZ1S0c5YkFXb1JrUXNwc1ZQQkRiY3hFeDJval9QUmNIWEYxNEdYQ1c0eUhmRGZTeDdua2RfY2N2bEJsOFJEdG9UbUY2aUw4T2ZYRkhfSDkxRng1SE51OEFPMzBPQ3lHS3NWSG96N01SOUZ4cXRKWjBERlhhcVI1Q1RPOWVwdmU0NW5PVmE1V29jdWFOaGl4Q1JWcXhlSDRZT1hpQ3V3T2E2S0xXZ3dQakJfTjBBams3czNGejJJOVZ0YUFISnZrREk4?oc=5",
-      "fuente": "LEVELUP",
-      "fecha": "2026-12-24T21:47:13.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "‘GTA 6’ Fans May Have Uncovered Evidence of More Nu-Metal Songs Coming to the Game",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHkxZ0RaM1VzZWwwTlBST3ZrdFhWTEx1bVdhU2JvNHYtMHB2MG9YRHByTE1lWjd0MjlKeC1iTkoxX200RVkxSkVtSFdOcnk0SkgyYlVrVU9WRFgwaGp1eWRKck1yOEhNQWIxQklKT0pZX0Q4UFdydjNGRjBZcjZ0MWFlSWFvR3dieTh6bVBSUDlNTTNpN3NkQjVDQ0hxX3dvbU9FTUFrR0FVYnFHZlpvOVB2QQ?oc=5",
-      "fuente": "VICE",
-      "fecha": "2026-12-24T21:13:07.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: la nieve ya activa el hype para enero, sin anuncio oficial",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa2QzelloYWFCMXp0SzdPaTZYUlBWVTIza1NLU3BWRWxfYlhYTjhUbGVZaXVWakZpZGx0UXNiWWhoMXN4VWluV0NSZUt1R3lUbFY0aEtOdkxQbmhrV0dNRi1oaWp2S1Z3UzY5b3dGN1ZrVWV3SzA5d2RLYlZ3ZEg0V2NEWGxtNVc1UEx0UW9xcGV3S05TZ0NYM0pocXlLYkU?oc=5",
-      "fuente": "Softonic",
-      "fecha": "2026-12-24T20:42:03.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Llega el multijugador de GTA VI para 512 jugadores: los modders lo lograron sin la ayuda de Rockstar Games",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORWFINnlqRGNuZUpSaEpITDJZX1BkX1JZLW12SzhPWERqVkVGOWR5c1cwbUZ5S0xxWDYzN0NtM3k2NElIYTJLdllQa21qd05fdmRtM1FSTkt1SXkyenlELXNjb3V2N2ViSTZVdExXNlhfV3RBWDlVblhmUjVxa2h1eU13c1dxdkhsNktDQjFfTkMzVk5adlc3ZjctTmxQTy10bTI0T1hCeWdycUFFTUlZVm9LV25uNEJXMmViYU01VnFJSlNFcGVUYW9oTHdyRDgzTEJyV1JoT3JNRURvYWxya1pB0gHnAUFVX3lxTFA2VHl6eXRjbzR6ZkZtbGltN1BxSnk2Wlpzd1VDSm1rbDltdklxMXRyY3lGMC1iQmRoQnZVSTg3Vm5QczM1UTJOenpLdWZFZmpIbWFTSFZ4NGo1NTc2QkJtMUEyUnY5ZTlWa0FxM0tJQTdJY3dPMG1Rd1lJMUp3dFNCaklnZ1hnUHlwTzQ0M0VTbDN4RXN2U0MtbmNqVmQwcEtpSjhIemdwdkNlSEh5NEZmdE83bnVKYXByMFRjWnFVbTN3UEx0cmg5M29EdE9ZRnZsVE5wdkpGOThqQVc3WGRwS2VkV1BUMA?oc=5",
-      "fuente": "iXBT.games",
-      "fecha": "2026-12-24T20:04:00.000Z",
-      "imagen": "",
-      "categoria": "Online"
-    },
-    {
-      "titulo": "GTA VI, Tequila mejora el port no oficial para PC",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRlZpN3RiRlpRRWxjMlZ5WGlDOHRLZ0Yxd1Q1ZDBwMHVObnNiZVVEQmVvbWF0emNxLTV2aThCbUJpYnowMnJEWmZoYTF4NmxqNHJ2MzM3aWlTSWxJeDdSTzVFdzRTOGJ4YjZWNDlDNHA4SmZFdk5wWVdZSWZYUWtxSHhadzZfQWYtdVpn?oc=5",
-      "fuente": "MuyComputer",
-      "fecha": "2026-12-24T19:13:26.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI lidera las ventas de videojuegos durante 2026 con 61,8 millones de copias",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRnFlVV9PdnZkUTJmMVdXNE9Sbkp1NVJBMFpIeXk0cjNzak5TTmNKNE9ZUi1FNGVRX2JkYnFnZnJPV0FWdFBTU3VSMXVHUmkxbzRCVkN3ZXhBUHVKNkRfOHYwRm1hWlRUdVdkQ0pYbWxCY2tvMXZTVE1qM2F3ZElfWHdHLTc1RjYtMVJNRWdRX2V5RlRNOFFTXzlnOHk4ekxtSWhqaVpaX01OR2kzVWl6TE5nMXcxZ9IBtgFBVV95cUxPZm85aXVuWXctd29vUTRMcGlaOEU0Y3dQWW56S29ySnVEOU1uUzdMT3pRS3liTGZ1UnhjQy1xLVpUaEZ0LThpNi1TTlpCOENkRTVLVFhTdVh1Z1gzdEVWYkRwa3dub3lfVjNINUJoZTRUS2szVkxXV2w5UlhQZHZ2VWV4UlV6cmtjVG5hR2Q3a0dYY1Fyb1hPcDRjUzgwMGFsLUdaY25DYjQ3R0FJemlyZ2E2bFB5Zw?oc=5",
-      "fuente": "LaRepublica.co",
-      "fecha": "2026-12-24T18:53:11.000Z",
-      "imagen": "",
-      "categoria": "Lanzamiento"
-    },
-    {
-      "titulo": "Cerró VODKA, el port de GTA 6 para PC: borraron todo sin explicación",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1saFBjSkRlaldzNjNnc255dmtYVG16NC1ST25mQWdPQ0toZFY4YUs4NG5WZHlCcGpVWERuUWE1bURJbUhuQlRSVmpmVkFXLWFkV0phV0ZfVS10T01ISzNTRjZjYw?oc=5",
-      "fuente": "Cultura Geek",
-      "fecha": "2026-12-24T18:43:08.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "27 Metal Songs May Have Been Cut From ‘GTA 6’ After Slayer’s Kerry King Admitted to Vetoing Bands He Didn’t Like",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdDZucWFRTURDRDZIZ2hDMFRvN0ZUaXFzUm1DR1V4c3p4cFRwc0ZmaXlkejFiSVQ2Vklmd1l3Q1VvLUpKZGlCeklRZ0dsdWdHSWFJN2Q2M0pnY3A5STZHdTFiLUhwUDVqZTVsVXYtTExLdE5NSE9lRXRydDRKVm5XdU5lRWJ6T0JuSHB4WHBjYTBsc0pMYjNTVTlDeUM5RkRCSnBlcmprLTU5cFhsVHhBS3YwZC03Wmw3bEE2R0M2MjNlR1pKZmtfclBWb092bjhobUhYbzFrcHc?oc=5",
-      "fuente": "VICE",
-      "fecha": "2026-12-24T18:08:29.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Tequila 0.6.0, el port de GTA VI para PC con más FPS",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96QVB4WG9tWWJaMXRWMEtod01GNGxQaDdjNTU4b19Rc3VzVXdwQUpwTWtZQk56Y3FibUtRaE5KM3Fmc2Z6alZTMUFNZ21hRXlyS2pDeVNIeFAwZXpBdW8wVnU5aW02SGNtbGRVQUJ5a9IBdEFVX3lxTE5TTTcybW1ZODRJSVJ0OTF4ZVRjUFVYVy1UZmFVc0QzcmZtNVY1dUl0RGVzRlk0d0ZCbXgySGVHMWwwZi1xbDhWVDFNaEFCcXRId0NKLTRzMklzYjI2N3RyQlo5N1QtRXF5WWpyZEVWWVE5cldS?oc=5",
-      "fuente": "HD Tecnología",
-      "fecha": "2026-12-24T18:00:42.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "¡Gracias a Travis Scott tenemos a Lucia de GTA VI en live action! Así es el brutal videoclip de «BURN THIS SHIT DOWN",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWjYwclZvd2E4N1puZ3lpekJ6eURsWnI5YnNmMFIybTJnVTNjLWtURjltQUxIclNhNnM0b281YkluenRSQWlBOEZiTkhlVDJvWTcwSWppMG1kb3VzNy1TcHI3cmVDWjFHQlN3RnRWNGMzWHUwaFc0Y2oxUk01a3lTV2ZmS2pacGFGYVlpYmxQOV9BQU0yZV9zTmhQb1ZYV3RmOXRvR2lxSXlCVExZQW5wc2NvMW5oSFFpWVVBSmdKNDM3QWpwOEptNHp5Um0xVTZEbW9mN2FUZkpEOHVjSk11WGVB?oc=5",
-      "fuente": "Roastbrief",
-      "fecha": "2026-12-24T18:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Se acabó el Vodka: El editor de GTA VI cerró uno de los mejores ports para PC, pero ya hay un sustituto disponible",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTTFTVUE1UzZ2VC1UM09iQWhkVDVhLU1YTUpIUkRxcm13ZHJuT1FFSkpSX0xHWDU1MzdCeFlkVS11NXphMzdET1BqVlZoWnlOZ3RwdEJDOTVHNU0zQWhGb3I2TWZoTkhvZS0tRWdBM3RUWUQtaWdZNlBEZ3V4THpFc2NxQjdZQ1VoUXZkRDVyLXJBdUxreEkxQUI2b0xMZ2h3VG5Lb2IyaGpHTGoyMVlJcERUZVlfMmJROENpVFpvWENEYkpXLTJRUk5qNVJhbjNuT2pHNGNNTjIwRHp3VDgzbjk1dXZVbmh1Zl9N0gHwAUFVX3lxTE8ydWZ1MEZuS1VpZVRqdk5zOWlLQzJ3UUlielVsT3ladjlka2hEdHhSRU10WVVrektWNHNQNjRGQ3lObm9GX056dC1GdFg2NlZYV19wdDdtU3RhWmNFZUxNd3JvYWVaYjkyQnlSWW1nbzR0Nm1RLTVsT01HN3pXZ28yX01EcEFzUS1VdVFSa0tiRlg3TFJUNVhUdjVCbjNQS29iTGRxd19GQm5RallmYXVCdVZObHh1OTJKS19NbGxKV2ROdmNlUmVNYXR1bGt4cWo2UFgyQkVXaDBGZnZIZ055alZkMVZtanNwZWdtR0p2WA?oc=5",
-      "fuente": "iXBT.games",
-      "fecha": "2026-12-24T17:44:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Los grandes representantes del videojuego en Japón eligen sus juegos del año, con GTA 6 y Zelda: Ocarina of Time Remake como claros favoritos",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOWjF5bGdSWXlHZkU1bm8yOEtJT18taFRtN3k4X3dhYi1zNGtKbDk5NzlSNExvNDh5RG43ekVHeVpuZDg0d1QtYTlTVVRWbFB6cmRaUFA1QmFJMUFZZGNsc0FUdjdjbEEteGxDSk9mWXZvZWo5YjF4VVFyRS12MkZfTEpyY0tiMFBkMTJGb2ZFQ1dUQmlQRjkxLUlvZC1LeUoxaUxValMydXhFdF9SaTI3bXcybzhoN1dPN0drSjNGTE93eFozWF91cURLeF9adFV4NmIwS1o5WWRVSzRvLTcwN2ZUUkhsWmJ2TTU4Ylc0em1wbWc1N1dTaWxralRfRlZHOVYzN1JxX0VNSUFOTEFSSQ?oc=5",
-      "fuente": "Hobbyconsolas",
-      "fecha": "2026-12-24T17:30:00.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "GTA 6 en PC se queda sin su port más popular pero tres aún permanecen vivos, y uno de ellos sigue en GitHub sin que Rockstar lo toque",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuaUZqdjA1UVFqa2ZueVJnMlRnMG9kMmVDQmlIOXF1YjhQQUJVa1NmSWFYOWl2YjNERkpSZDF2bzJkOUVLRldvYWo1VUF2TDBicE0zcUdXMWRNRkFCQUxaSWxlSjF0NllZbEhJV3dra2xQVXNzNnc?oc=5",
-      "fuente": "Yahoo",
-      "fecha": "2026-12-24T17:05:05.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
     },
     {
       "titulo": "GTA VI llega el 19 de noviembre de 2026 a PS5 y Xbox Series X|S",
