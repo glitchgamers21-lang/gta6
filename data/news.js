@@ -2,8 +2,260 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-28T01:07:06.252Z",
+  "actualizado": "2026-12-28T11:33:10.196Z",
   "items": [
+    {
+      "titulo": "El actor que da vida a Kordell en GTA 6 cree que jugar a videojuegos es \"la definición de pérdida de tiempo\", declaraciones que han generado un intenso debate",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOWWZ2WkZGbXJiWTZOaGVkTE9MenRXVWZwaWJDSndjcXpyVW9TQlh6SlhqWmYzZUlPY3RqQ3Bubnc5YnZnLW1Fb3hWNWVOUVZwdXNIS1g4SWJUZnlFR3dpYjZSczlxOXY1V0lLRzdPYU92eWF3S2c2NkZUTlM1SWo5SHdiQk94QUdUanJ1Y1hjc05ZbkZNOU1JNGcwTXFPRWpSa1d0Znl2c1Bmc1VUQ2NmUl9UTUNNblVSaXdYRXUtMWo5dG1wRWtfWTNLYTBmWGJuZ1pMTGdOV1hNS1VpNmE5VVBoeldrc0Utbm9BUElwWjdLRUtTMm90bzFQRmhNcDAyQllySVlCUlJLQlh0dFNYa3R3b1pWUDQ4NDdIdHFn?oc=5",
+      "fuente": "Hobbyconsolas",
+      "fecha": "2026-12-28T11:20:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI con path tracing en PC, cuántos FPS da y qué pide",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RcE85MWc5UDB2RTgtaEdkdkRTckpjeUh1aWxfZ1ZEdmw4eGdpV1hiMGxHYWZvemZBSGpGdGdLWmEzdnBLWmU2b1dUVE8zcW80LU1kVkNXOVdsSWJsMXcwTnNvYUF3emNKTGdfejZEZ09GSnfSAXhBVV95cUxNWk9pTlZFQUhpdzJieXFfVG82ZWo1dGdyanFkZWxvbkpjMWhUTG1LTnZIamV5RDNSVG5Md1hBZFVZM29RclQ3YUVieEdMdEIxRXZHUFhWTUxPRHBlcUR1YWhKNXFKYm1HYVY2TmZqenc2Zi1SZ0V1d2I?oc=5",
+      "fuente": "HD Tecnología",
+      "fecha": "2026-12-28T11:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Michael Jai White (59 años), actor de GTA 6: “Para mí, jugar a videojuegos de adulto es la definición de perde",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaXVWbXZvY3dYYUdycFF3QVdqRThFekVMVHdfV0VsVDU1QkgtOW9YNGRPZUtRVzRwSTlBNThaQmw3R3F2N0lTUzVIQm9lODJmNV8wUjAzc0gtRGV4ZVhabHY0OHB3S0RPekJGZ3hVQVlwOWtVMXpmSkdNM3BQQWhzYXA0X1dCTWtBX0tWUFZtTzZyeEstUzdXcXUzdi1UelE0dHdUSzRla3BoR05meVQtcGNnN3BzZEpTaXVUMlJHQW52emRHZkVjN205X1lveXpuUUlOUDVZdGdJLTZmVWM4eUg1SFVqYkVZQThlWEFkb2ZnbGtR0gGIAkFVX3lxTE5RWG9sWElvcEQ5VVBsQk93T3dWeTlOQ2dzeEhoaktlN1pheE5NeFcyTlVnMXBXdXl5NW02ZlUxNlVlcXlTQUVpT0tHRV9iYWxTUU1oQXlhN1U1NkhTLUZDeHBTQnhDaXZDVldlaFlUVXJKcWJ5UFA3ZXJOUDlPTHpDWDhBLWNtNFVoWUl6N3QwN1d5T20yQS1xSmlGTEJNRWhsdXpSQlhDR3dXWEZFYTdQY1dfcjhScWs1X1cwZnFpWVQxT0F1YmxOc0VzNjJ0M2VSXzJSdjVPWGJGcEgyV0poRGQtcHdhcXRmd3ZZdmExQjhWZHdWVEV6T0tsdHh1ZVFoal93elNSSw?oc=5",
+      "fuente": "Diario AS",
+      "fecha": "2026-12-28T10:45:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6's Latest Update Quietly Added A Much-Requested Feature",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xbGZkNGt6NTliZmpRdWhzc2loUmJxbHpYNm9CMVBNeXZEdDkyQ3lDc05LZHN1UFI3d3RNamhQNkV4QU82S3NySE5XbzIzd1dhYjhKQ0gydzZOUDlKTXpJMUYtczR6VEM2VkE?oc=5",
+      "fuente": "ScreenRant",
+      "fecha": "2026-12-28T10:25:14.000Z",
+      "imagen": "",
+      "categoria": "Actualización"
+    },
+    {
+      "titulo": "Nexus Mods “Modathon” de GTA VI para PC en breve",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pRURBZVFNVE1wYWgwczVaeGhlTnFKcU1uUjM2YmRlTHVHcTRURFZpS2xlMzczcDJHTmNvUnN0Vm4zQnptaGYxdmRLc0s5ZENmTnVHWWNmLThMNVM3U0x4U1h0ckk3NDdsdWdVR0E5bkI5a3VOUkFyRWVlSGI?oc=5",
+      "fuente": "El Chapuzas Informático",
+      "fecha": "2026-12-28T10:14:29.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Según la psicología, la \"depresión post-juego\" es real, y muchísimos jugadores de GTA 6 se ven afectados actualmente por ella",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc1ZJLWFYcllsUDk0bF9oT0tkYjZ3V0pRdTBIYXhkRkFhZ0M4SzdhSS1adXhnTnBIbHh2dlZYMmpuWDFnTHktRUVGYlpLbFpINjRWSXloRkR1ZThkd09kX1ZTWUtHYmtOemtLd0loSHpSVmkzcVUzaThwWVFLZGpJWnRneHVEV09FUnhBUUZJc2VBbzFNZlRlaWVRRDc2X2lvZFk2bUp3dmxlOTBTcTcyeXRSN0ZYOTc2cXlybFV5alcwelFXZ2ZzV19R?oc=5",
+      "fuente": "VidaExtra",
+      "fecha": "2026-12-28T10:06:28.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "El easter egg GTA VI que se esconde en la ventana de la habitación 4 del motel (y da miedo)",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12cTVEclk0MWk4eHhNWXV4alBFOFEzcEtNekdUVmlDWUZzWmNxcWdZUUJJN1ZaS2RQWTdHVlFyellfdHl6VHlmZDNicmIxdTJIbkc0OHhFZ0NmZmFacTBDbFNJUUExWWpuZk5BT3lVdw?oc=5",
+      "fuente": "Qué.es",
+      "fecha": "2026-12-28T09:54:42.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
+    },
+    {
+      "titulo": "Airbnb clone discovered in GTA 6 – players wonder what it's really for",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDMxcWhsc1NsVlZBa3pRUzNTXzhQN0dzTW5qSjF0TnVvc3c1R005S0FTOS1scDdGZDhuX0wybHhOZ2ZnZDJDU3ZfR0hCVXdVUzdxbG5IS0ZEVHQxNS1EalZBUXg3TFhoSkdZNzZtSTB0a3hGTzBmeVlpQnBSSlN5a1FxSk9VWEVpUm1kNXRldmhSdXVmcjM2MGhwcmNTVUxsZDFncnA5emZSUDYwR0FqQWhpaw?oc=5",
+      "fuente": "Notebookcheck",
+      "fecha": "2026-12-28T09:09:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 ante una gran decisión: Rockstar podría retrasar su expansión o el modo Online",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbEdQbXlOejllTXJKZW9tZEowc0cxbEpFcEJVaGlXS2dhb3JEMXBvd01IeHZmMU1LNGdZOC1kbkh2X05oaF9QbEhoUmlNNTJoV1UzR0ZwWnhLTnFhYmdlejNYRERjMzA2Q3I4cVVIeGtMMGtFc19uNWFzYU43UDJacnJTc0I5NTNXUzJ5MHhBRklSZThXYUVmNFVPdEhMWk5henNyOUNyM3R6T3ZCRjE0cA?oc=5",
+      "fuente": "Generacion Xbox",
+      "fecha": "2026-12-28T09:00:52.000Z",
+      "imagen": "",
+      "categoria": "Online"
+    },
+    {
+      "titulo": "\"Nunca volverá a haber nada igual\": GTA 6 puede marcar el fin de una era en la industria de los videojuegos",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeEJya0dzSURIWEVRUE5oVFZ0YjZIYTlSUHNCU2ZTdk9ZZ1Nta2MySUhEanY4dWttYkt3bjlIazVDck1CdXpxeXhiU0Zpa3BOMXhmcUVMRklkRnpjZTItWExHbW1iOVBqSjg2YmRsM0NlNkdaVFNNTV9ieWNhcThrcUhVZXpGOVprbXIwMF9QOExxS2NQVWxfSHE4dzJXNzBvRlp2RnFZSGg2MmRNYWtaeHZMU0FFRlBFYlZLZ2ZaSnVUNk85VlBxZUYzMXFCYzN0UTB0SzFBeWk2UdIB3wFBVV95cUxQczE4MWFKb3d2Qk5HYnA5c2RvV1ItYklPTHl3TkhUMkhCN0VDbU5qM1ctOXlXcEpZLVFsQ0t5bVphTHJEeG9zLWtoSnBaUTlseWNVS3dlUXFmWVd0RjlZM1AtWUVpdUltZlhyTVpmSDJRTGd4TEsxZ25CV0hkd0lJNGhjNlJQaE9nenVFLWlBTkFVZlNVZjdWeklnRFRHU3dhWmpfV1B0RzYtclFRUHpwMjUxbG9vRGE1TkFtNEtvV1hEcDlLeTI2T1V3dWJiUEhGUEI1RmJuNHlhZ2FjbW40?oc=5",
+      "fuente": "3DJuegos",
+      "fecha": "2026-12-28T08:20:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Rockstar habría arreglado sin avisar una gran queja de GTA 6: el viñeteado podría ajustarse en el próximo parche",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQM3pPdjVHaGFTdUkzUVZPUmJaeHFXUEwwUy1HQWoySTNNQmJEQ3lNYTZPS1hrYlZ5bkJYYm9kbU5obVRqR2xIN0ZTQzBSQi1LOHFBT1BLbWFMYnAtWnAwbjNVSjdQM25qb3Z3MlFCblJGU3d6RG9yWXpWeFBXQnUwSEZzVFNPTlg3TUJ3MjltTWtqMURCeDFKbmFVZzFSMUQtbUJPVGFXT1ppTi1OeFpMalZnODRJTXFMYXhwNGE4SEJ0c3hTcWw2NERtY0VlSnlHZFFoMzdlTG9NRlNCcmZaYTBJdlI1c3FFVlVVOHI3WXNDUdIB9wFBVV95cUxNMW5Sd01rcVBYemk3UFF5RTNDQ05OOWxrU1J3LTk0UHNyVG5uNWRPbkVtV2V2eTgtZHNTcVBtUHRsbGdBQVJGc09GU2p6Zy1rRmZkT2k2NkRlNTZaNGszYjFSVW1nbXRlNW5fR21SX2F1NjJ5bVdjQm1TTzRqdVlreGRVR2s3NVB1NW53Q0xmVGVWd1hLeUZ2SDVfN3JEWnhCR2NzYTBTVEpKRUFxQXNDWFBmd1RKWDN4YldCTEI4NEJrbS1XNDBuczF6NkR2U19FaTVvWEx5M3dkbl8wQnUtUVNMcGlCSXZGX2V0dFlPeWFaUTVRVklF?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-28T08:03:00.000Z",
+      "imagen": "",
+      "categoria": "Actualización"
+    },
+    {
+      "titulo": "Rockstar registra la marca SIXM y parece claro el RolePlay de GTA 6 a futuro",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOMVk0QW9CN3lPc3JvSTRmNzJrOVJILVhnT05paXBtVUpoTXBzS0hFRkNIblJyQ1lSbGk4ZW1PcFJGSHNib2RCWHduLWpBbTA3dFktd0NlRnludTFYeFNjMVNJSUhjb3RVY1RxcllPdkpvOW10MzlSMENIb0d5eDhibW5wZ3lvc3RPZUpYQ2JxOEdLTnJ1OWtuLUdCZ1UzSWZGd2FIcTREY2ZiUFZmOThHUVhpTmdpd0JmVS1yZ3dtbzVJeEhvSHJDVmNjOWJXd0IxNFIwb0ZYS0JfeVh2NG8zSVJCTW9QS05tRVo3V1ZJMlJvSmI4WDBPbGRRelBLRERlUk16UVNLQ1I4QTJRc0h0MHY4dURFTHlYSU9na2tiZlFlMTI4MzhrZlZvTUo?oc=5",
+      "fuente": "Hobbyconsolas",
+      "fecha": "2026-12-28T08:01:39.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Un jugador convierte su Xbox Series S en una consola portátil capaz de ejecutar GTA 6",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGk3OXdSU0NHOW5nVVpxaVZHdTItRzB2NWgtOXBicEVSNlpSVXJ6X0hPbjEtQ3hoemNFQTFoYTVfWVFVZ1pkYVVBeTB1NXRhTHJiQTMyTnRHd19fb3hYME15NDNoUUZKVEVhNjdLcU5fZGRNaWdDWTlSYUxCVXVtdjZfVjZaZVo0aTlsN2dZN2JvVU9rMnpuNWY1bGVUanlBQWZpWGszM2dGNEd4SzREai1lMA?oc=5",
+      "fuente": "Generacion Xbox",
+      "fecha": "2026-12-28T08:00:36.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA VI arregla uno de sus mayores problemas en una nueva actualización",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTWJmR29ST3ZfdmVGc05xaFVVMUF5VHBSQzJ4cE1aN2NFODI4ZGVCdmNCVGR6NVg1OW9aMHNHLXBvQjhWWEROZmR3VVNpcDNIYXl5Tm1CcXNJQzN2dE5ZT2QweXRDb05zQTFKZEVJOVZNdzhTN0xITF9zRDNWWTdkdHFNN0owS0Qtb3pvbk1GeEhLQ2FwZlV1UVdpZkV4ZGhFWVg2MFBfd2dfOWhNY28xeVkwcmRUa0NzWVczNGplcEtMUl9ab1FsOHBMZU5mUHI5OFd6eDRYQTBEUQ?oc=5",
+      "fuente": "La Razón",
+      "fecha": "2026-12-28T08:00:00.000Z",
+      "imagen": "",
+      "categoria": "Actualización"
+    },
+    {
+      "titulo": "Del GTA VI a Alcaraz: los mejores récords de la nueva edición del libro Guinness",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbjhsZTdMX3ZyTFozVnZGLVZfQzZSOEMwTjV1SlAtRk9kd0FwcGRldllORHBUXzJWWDl6dGpVbFJxTExBT1UwQzhOdGFIUFhvd1FzV3FfTzR1SXhkaDNDbE1VSnFoaUZ3RVdwUGhCTHltd2xjeXF6Z2tXcS1NYjdUd2VIb3p2ZHNsdWdvVE1JZTFndlZoeDk5NU4tNGUwZ2lXOVZyWGNKekprTEVpdkVmelFNSFVuTXpBZHRNNXIwc3pQNWpyRjFZOXlUM3NHT29PQUpB0gHTAUFVX3lxTE95N19JajNzc2k3alpyMkRmY2k4dUhBYTlWYmxLYVpyc3hNR1ZyYm9YM2NUU21lcWl3NXEta3hJdlMzTEFSSXBRZkZJTFptMHl4LWlkX2ZYUk9rZGwwMzlWVnZEWTg5T0RNVG4tclpvdF9NWlFXYWdXRVBORXVRWTg4R1VnM0NOUFJCaGJjQ1NfZnFrMzM1X3ViT1pBZHJWUmlfSzZZeW9wU19KT2x3WXpyYzNWczdVRWU4VkZWOGdRaUZJZm5KSVZKdF94S2xtdzVoOFU?oc=5",
+      "fuente": "LaSexta",
+      "fecha": "2026-12-28T07:46:25.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Best Video Games of 2026: GTA VI Wins 7 Awards",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjh5ZGs4MFdBc1dVQlo0WnliMDh1WXJreVRFclp5VzJac00ya09Ec1dKT2RJMk5mVXUwcjk2WmdiQlEwWE5jVFY0UF9aLWFRaTdaYjBfZWMzdWlLZVJDeHRwd1lPWEtWSFpRVWItREJtbG1EbDZuZ0pJYmZnU3ZySVV3Vk8xLUJlT0tUZlJYX1RNM0Zx?oc=5",
+      "fuente": "shattered.io",
+      "fecha": "2026-12-28T07:37:06.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "El mayor misterio de GTA 6 ha sido resuelto: hay un portal que permite viajar al mapa de Red Dead Redemption, y te contamos cómo hacerlo",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWUxMRUV6TWtqUm4tR1JmUy01dEdGV0FwYkk0aHFSRjFObXBCYVJpWXYwd2QwT2VyM0lEZ05QZ0pydW9nZ0FFTXRydlJRS2xQN1Jkblpkd0hERFlUbHB6SGthMTJlV2N3b3hQeUZid0lYQm5udTRYY2ZCQWpnVnJhWG9LcXRNT3BUNUpQVVYwQkQ2SWxiWEpPRmlFT1pTNzlVZjZzYjBTQWw5NHF5MU9xMDZQb0k1bWstdV9vOG44VlA3aG9XbFZ4eWR3dWdiMy1kMm4takhyUWdkVkdfQVdLVVU0VFpxSFBvRkN2ajJfVWZnS1kyeXBnM0JLSjdNbWgzYVZMbzdoSDM?oc=5",
+      "fuente": "Hobbyconsolas",
+      "fecha": "2026-12-28T07:00:00.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "Nexus Mods dice que pronto se anunciará la fecha de lanzamiento de GTA 6 para PC mientras promociona un maratón de mods",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSFdhd2t3YjNfNldDUk5fdmw5ZjBYSzVjY2lIRk50cWhpVEh2VmQydTNSOGdzREdnWUl3bkp5aG82M1FkNlJ0eFR0S0QtS2YtTWpMWGZlWndkLWdvZVVWZVlqRVZiUzZ1eU9vdkJ1eHlNTTBtZ0N4V25mUjIzTEk0bzVMaC04TS1ueHlhY3dPYmdBaExkbFJRRmVYWHliV0JTczFKTnVFWWFhWFdjQ3F0Zi1TVGRId21vei1lVHlTNm5HZWQ5UldVOUE4QjgzUDk3RlNHT2dFeno0UUtxMW1VMmljSVFjbzVzM19odl90X2pLUHNxLXJN?oc=5",
+      "fuente": "Notebookcheck.org",
+      "fecha": "2026-12-28T05:49:00.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "GTA 6 Mission: Mami Knows Best",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90MEtid0YzN0VJeXluUzBsSTVVS0RtUUN3dWpxeHMwcElzT2NzOTltRmRFZmNVR1hRU3AySGFhbnpRMDBZS25LdzJpRXpWY1FaVDctSmg3Y0dFTGdiZDNHS1ZtbThkRlNESFA4?oc=5",
+      "fuente": "DualShockers",
+      "fecha": "2026-12-28T04:48:33.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "«Grand Death Auto»: GTA VI quedó en el centro de un inesperado debate sobre el doble rasero",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOakVZQi1GNm9RaF9PbFhwU1pJRlBEYWM0VlI5SF9PWklEWnVia3hOajJrOWh6b080RnlXZFhTcXFjNXFzUlNZUjVxRFlHTVcxRjFnTDRfcjBPclF6WHM5OVV2bUtoTFN4MC0xb2YzVU5Vc2VMMzc5d1FmczVIR3ZsV1VRMFdQVFBadjVoU2tpbUVzYjJReldYUTNjZERsMDlBTVBmNTRhVTlLTy1mRDNxdk95bm9CNlZGYmZVS3NObG9qQWhsN0VoVnZtQdIB0AFBVV95cUxQMU0yQlpNS1VUVnJveG4wdVZ2WnhVTGVOSnVfdGJrazJzNkR4MHkyajQ1YnJUaC1NZUlTTThGS2duWmJrZ3JQWTMtTXlFRlc1S2F4a0ZfLWUxU1F6ZEQzdWMwRVc5dzBKcHZuN2xkVDlsRlUwU3FqMk81VEFHQVlHQ1REdmlMMk5ONVZYMzJHNWpZeFZZZHJuRWNrVkoySlBuZEZETnFzanZ4U0dFbjlwNVpvQS0tTUdmY0lhTFpZdWc2ek91ZTBkWjRtQTkwNzho?oc=5",
+      "fuente": "iXBT.games",
+      "fecha": "2026-12-28T04:43:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 New Zealand time trick for Xbox, PS5: How to play hours early",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TYmlTM0pyNXdQRVFQR1dzXzdDZV9DS0ozalBvbU5vcnpDQnVhN3pVaTR4aWNjUG1CclZiQzlBTTVZekxJeXgwNzY3djl0TTNzYTlhUVBvcnFRZEhKQ2ZOSzhmTGJPTkpGUE9CVU9LU2xPZmNCVVNoaUZXelY?oc=5",
+      "fuente": "Mashable",
+      "fecha": "2026-12-28T04:37:28.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "GTA 6 Mission: Top Billing",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Wd256OFFLTzJJNEFQTVQ3Q1JxRGlBekluWUkxclYtTUJIdXZoa1dvRHliREZNNFNzSGFkNzc0SnBfcFFUS3h2NV9PcXAwWnJjYndOWU9EYWN6emluOGROamhZWFd6UQ?oc=5",
+      "fuente": "DualShockers",
+      "fecha": "2026-12-28T04:30:44.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Falsa alarma en internet por la «psicosis por el GTA VI»; ni es psicosis ni la causa este juego",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdEd2N1pLUlNDRFZuakpRdmJLSF9hanFXeXctazFfSTloT0pFUWVFajlxT1UzMGhNUnIxN29QdnMtci1pQUNzY2JGeEx3Y0hxZ3ZoeVZTdklWRXcxV3dnN2J5bHF6MzNVLVVGVXhjQnFxUzZBQ0JwQVI0M1NUc1hSUGdpOWdTYl9na0I1dnlWTEJpTkhQbExIZC1UQ3lOQVR5SzJnbGJ2YTF3NU90LUZrRTlHTmp1OXd3cXJzR0ZlQy1iLWZGb1NKS29YQlAwbW43eXJuVThMWllwdzE3dHQzc2RqbmtNcmdCVmJXN19iS3FlQ3o0ZEHSAfsBQVVfeXFMUEN3Z01qeXFGU2JaT3NiN0hCZTdTUHRWb192ZGx2X0ExT0VxYzF1cjMxa2FfUHAwdG92eElqek9MRUh3MnduWWt5VnJZR2VaSVY0MmQtaGV4d2pxRUF3U3MtYzQ1NEtwdzJDQnUzaXlfZ2RwS1lrN0txOHlVdzZ3T0JsYTZKT2g5NWJ5TTJxUjg2cEZFMmJjNW1iTGdSbXlmck1FNkZMQm5fanhycnhncC1hUUpoTTBneV9FVnNwVTNnVVRXSFZOcWQyYmZoMjRHbk5HQ1ZXNWw1dEVSa0ZhdUVkd3JPRFRoalRGN2Y2SG9BbjBIMzB4NWVPV0k?oc=5",
+      "fuente": "La Voz de Galicia",
+      "fecha": "2026-12-28T04:01:52.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Los 10 momentos culturales que nos deja 2026: del triunfo mundial de Rosalía y ‘La bola negra’ a la fiebre por el GTA VI",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSU5TcWp4cS1RLWFfQ0xkc1lHOGVsNkhqemtqcG9yRkRmQURoUkUzZFZVYzlTSFhwbHl3bXk2YUFzU3N1dDh1Z3o4VUotTE9UYmlDR3lLMjhabVVQN2FQQ1dvQzVkVkE1aTZZQi1ubEdsVzBnZ1otSzFSZkpLb3AxUmFGYmxGRjd5ZkpfY3psclppTDUxNkx2SFNDcUxURE12V1BHckh1bnNLdTVCNTVUcllSNkY3a3QzLW5CcHBCQmVvT3BYaU56YmVza0toajRWZGd2ZHloYXBWTHVSVWVfLWdtam56bjZ6QnNfeERRUHBkUnF5WVQxQWwxZS3SAZcCQVVfeXFMT2RtVEJ6Nk5TVHFQUUxNdjY0NEJOS1p0M01nbXJ5M1RxZWdObHhvMzhFNS1kQ00wTU1XZWlWRE9OU2VDel9MNkV2Z2d3VmpmQkhiS29JRG1PdTJpa2VXYV81SXdGUkJTb2tDOFBFQ3pIRk1yZzlQMTZiX0YxdWlOOXNjWTNtSEJ0bFh4b3lUVDU3SEZLZy1QMXNrSWlqY2tNS2FSX2RlOFVsQjhyc3FnTmpXdUJwNkV0NkYteFRhOF9YV1N1Z3U0dDNLM1NVSEx5R2ZKWl9EYTFnNDMySjB2eEZkeVg5YXJnRVZtQlZLUXRMaDAyMEhLZ042YmIyLUhXRHhXZHRsZ3Q3WGcwU2pVODFITGVVeUE4?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-28T04:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "La estrella de GTA VI considera que los videojuegos son «la personificación de una pérdida de tiempo» para los hombres adultos",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRVhXMmNXNHhsdmN6bnlIaGxrR3h5bE9WeTNSYW01blh6UEZJeXFmekdwbHc3SElfbTdRaWJYUjlIWFd2WWVmS1NHb1BuZXQtZzdTT0hBN0xQdkNILVE4NUUyZ05ObXJhTHpnZ3pBNXozajBjRXRlYXlmSURqZTZoZE1LVXdFWlN1dl9vQmhnT0ZEajNXdno3QjUtaUhkVGlsQ190T2x4Q0MyY0h3OEFKdV9GNzZzaWtPVGxFRk5PUEs5bF9JRDUtbkdR0gGAAkFVX3lxTE9WdG9SUnhjSnAxeHJWLUlldjdYWThaeXFPay1LNnprM0tmdzc2c0FleVRSemVhNi1rRFRtaF9pNFlrR2xWek80aUIxUzlObFZ6OWVvOTlJNGU0VEd0cjIzWGRUUlhjYTU2OF9zT2MyblRDM2JSclFCeWZDRzVGc0RoMnB6d3ZGcWVmekFMYlpDU0ZZd2lHbTMyR1MxQ0xRdEJObkVFbENJczFRVllHbk9SRkNrODFqemJ3ZWNpbER4X21aV3hSdnVvbDAySDV5YjZNYXowRlZuZks5bmR3TW5xNVo5X3Y3RzNIbzFfNDBuU2FMa0NoVUdwTmVfWDdXNVA?oc=5",
+      "fuente": "iXBT.games",
+      "fecha": "2026-12-28T01:26:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 Hides 5 Miami-Style Donks In Vice City, And Here Are All Their Locations",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ndmdqVmFTODltUVdSSERvdVNjdVNCS0swRmNZMnJfLWlqX3lsV19iQkoyYnhmcmluR0tfRUFTQzBINzVmX3VYMzY2cy1fSDVtanJrSi1MZUo4QQ?oc=5",
+      "fuente": "HotCars",
+      "fecha": "2026-12-28T01:01:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "5 Hardest GTA 6 Missions, Ranked",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pTWlOcDJWMHlScWtlQTRqU2JCYWFIaGlCVU5Id1BrSzl0WHBMNmcwdXEwODd2ZDk3dXZSd01ybzRFRi1yRmw3dkpkWk1TMEZKRF9INm5ZWGNVOHJuN2loRFdpQlJIMkI3NlE?oc=5",
+      "fuente": "SVG",
+      "fecha": "2026-12-28T01:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Haaland presume de regalo de Navidad en el que se convierte en 'protagonista' del GTA VI",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZjZVVm5LczgzQkZHSXJzVmY1WFRPcm9XSG5KMkRaUC05c0xNR3g3R0NTbHhCMk5abUx3OWFxMnpBZ0J4QVNXNzFjdkNqQld0dldXa2tBLVp2SDBfNVBmRVMtNW1XNU5BZWVjYzRXTlVGaHhNR1A1UzdUdTlySDJMV0ZGWGl6bXM5aC1HLW4tdWVLUmVPdUJLRDVPTXNTZVR5Nkp1S1V0bHM4MlNjRFBNNzhSd3llVVdmY2FqTEpWRFJTQXBvT3pHNnE2N2RuMTZtaFFTQ9IB4gFBVV95cUxNY1lVMlBrNllJZ2x3dldzTUp4Q2o1NS1CSlVaUjlMVUp4SU0yR1ZkT3BQZDZCTlRFRWo1LTRpMkk0eVZYV1B6QTNNLXFLR0cyczZoM0ZoY0lLTEdQM2JGblBhT0c4YnJHUGhuMzFOS2x0MVp2dkU5bHMxTy1IRFlQdHJwVHVPb3N3Z0tWQ0xHNUtDMkFpYzkyQTh2dFNuSnQ1bmdjT1kzaVhHOE1JVjZxamtfZUJpOFpqRXVEWWF4VnhLZFNtdmdvUXBTV3BFbTZaM21tQ3RWYW5LdTVVazJXeENn?oc=5",
+      "fuente": "Mundo Deportivo",
+      "fecha": "2026-12-27T23:31:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "Cuidado con los vídeos de GTA 6: Denuncian anuncios de apuestas camuflados como notificaciones",
       "resumen": "",
@@ -12,6 +264,24 @@ window.GTA_NEWS = {
       "fecha": "2026-12-27T23:25:35.000Z",
       "imagen": "",
       "categoria": "Guías"
+    },
+    {
+      "titulo": "Los precios de GTA 6 para PS5 se disparan en Japón pese a que no incluye disco y el código de la caja caducará",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSnBmb1RFMXJyN1U1LW9LYW9udUYyNVRNWTJrUFp2Vl93Um5NaTdHeHJBeFowSjJpeFBiVFlBX3k4Wk8yWndKbnBCZzh6TFRHV3RpaWJ5LXpuQ1dvSE43SVh3NDB6bUtCeTg4alViX0diMEMwOW9rck91MzVpOE1fUnpKaEZCVHRUZzJZR1lZTHlvTDRaOEJSNnhlU2J6SkZEZUJ5bDc2RVBxaDJvamJtMUdfS0dmSGZhbnZmZV9ZbGk5MC1uVU5GTWNOVHFjTHRxaVMySHJmaFhyUjZFRHV3b3hNcF9YYVpTT1dV?oc=5",
+      "fuente": "Notebookcheck.org",
+      "fecha": "2026-12-27T23:21:00.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
+    },
+    {
+      "titulo": "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdDNyTVNOVVNkZ0M1ZXFZZG9xS1YwV2tEZkoxemxHMTdELUd4ZG1MaG5wejFid0J4LUIteFZMVTZLaWppT3hEVzItZ0Z5aG1YRGtudVVvRHNVUGZFQzk4RDBBaF9WNTdOM2Z6RHFXd3FLZ2FDbnRfVDRxcFRnTnR0Z1VpWkhOWU8zRTluQmRHWG9aT2ttVkR4dEpJVThGajJJY3JTQWwyeUc2cm9RN2dUSEItaUYxNFZvY2twZA?oc=5",
+      "fuente": "Kotaku",
+      "fecha": "2026-12-27T23:16:29.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
     },
     {
       "titulo": "SixM, Take-Two quiere el nombre de los mods de GTA VI",
@@ -37,6 +307,15 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ia3pkN2xtdkpWMmRwMkJNMEFQdWF5LUNya3RueVRPMkdUSnNvY2F4T2xBOTczS1hyTVcwc1JQZVA5X0lMQ05tOFBlZHg2UTgyU3FMdDIySkYtcXktNnhkS0VHVzlvVEtyUlhtbQ?oc=5",
       "fuente": "Mashable",
       "fecha": "2026-12-27T22:08:15.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "From 'The Odyssey' to GTA VI: the cultural moments that defined 2026",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aRU5MV0pFZ1ZXWnZoNU1lX094Q3pnN0VwZzZLRDBBWmpRMzYzR3FjMlRFR0lqVC15S1ZTSlJ0NGxBcTdmcGJfaHNBX2N1LWNzaFZnLW1PYmlZMmFLVkl2cw?oc=5",
+      "fuente": "Ynetnews",
+      "fecha": "2026-12-27T20:45:47.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -75,6 +354,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-27T20:34:19.000Z",
       "imagen": "",
       "categoria": "Guías"
+    },
+    {
+      "titulo": "GTA 6: los seis lavaderos de coches tienen un curioso competidor",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQN3p4NlpNWEo5WTB3QUNJLXM2TnZvd2RNaWVkbXo3STF5dTJtOVQ4Ul9wclJOQURWcjJNUE1NSzF1cmZwdXIzX3N0aE1YVDRYVUxhREcwaThCWGxCby1ZUFh2Z3IzNkJqVmJtcHBn?oc=5",
+      "fuente": "jeu.video",
+      "fecha": "2026-12-27T20:22:04.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
     },
     {
       "titulo": "GTA 6: los 400 dólares que te vinculan a Kyle McKittrick",
@@ -406,294 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yRC1NamR2YXRvbjJxaHdhNDdQdnVoVHk4cmVjWmZPN2ZjbnFYYkx1QWpCVTdfZTEzQ3k0bUluQXFWeHUzaVViUkU2d3E4M25ndzJISlhyU1ZfYXZIZFAzVmVDRE9wVjlYMjY2bFVn?oc=5",
       "fuente": "Arepa Volátil",
       "fecha": "2026-12-27T11:04:52.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI misterios sin resolver: el hombre planeador y otros cuatro enigmas que nadie ha descifrado",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tU1NSUnF0NmtsVUY5d3VybVhZUFd1S3QwMjB1MkF1dHN1LUVBSHhWSDlRVllCbTZmbE5uYkE5UDE0anBfTTNERWdobVRQNTJFOExma3A0M0huNVFNTzF1S3N3UUhRNjl4YUk1YQ?oc=5",
-      "fuente": "Qué.es",
-      "fecha": "2026-12-27T10:49:52.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Luka Dončić confiesa que aún no ha jugado a GTA VI: «Prefiero el golf, salir y tomar el sol»",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzS1NBMm81TktTXzlVUVRMb1pJMk9hWlhGNHV6Zl96ODgyZkY4dU5udUpleXV6OXF4aUF6eVpCeF94YkE3NDFRdm9kU1NOY015Wld5ZEdjN25MLTU4ZVpYbFZlY3I?oc=5",
-      "fuente": "Qué.es",
-      "fecha": "2026-12-27T10:44:52.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Rockstar explica por qué el final de GTA 4 le hizo cambiar una importante decisión de diseño en GTA 6",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVTNmeFBkdS1odzFEVzBwejMtWDkxb1dPRTBLNWs3dEZtU0lTem1USWxmSG5mRWE3UE5nTU9CUU9JWFp0anEtME9DWlpFaGV5MUZhUnczd3NReXpMNHRTUmV4dlJ3QkF6Y3lhWTZjVWdkeU9rcHhSaEpFWm1XSk9tcktyM0ZrelRQcjNEQUFHMVdqUFVoNkxfcmx0UkhVSHIzWTljWVFDLU5LVVFHNnBTcUhXV1dXMFg4aHZ0dExRYjJQcU1GazNQaWRUZkZ2b0swakdHdmNYbkVEekNvX2hreFUyejXSAeoBQVVfeXFMTS0yM0ZabVk2djEzc2UwWlI4YnR1czRKZXlZdGkteDBNRkg3bFNIS21LSHhDcnIyYy1wZGpORUVZSjZwaGc2aWxrSGhvaUNYbk92MVVMOTZuWld4QTZvdnE3Z2FWay1SUm1QZ2dGZGtnRlFsSlFMNE5GLXR4R3V5T3NTNUlISXo4dzU1OVhuVHlDMzRkR3NaNE44cllOQ3VwWkRELUNWb2hFek15WVVpanowOG4wM0FaMjBUU1NGNWJtcDlpS1o1MlFiWGRUbnNQa1BGTEt4T0t1SEtpbjNKaHdHckhFbko1ejNn?oc=5",
-      "fuente": "Vandal",
-      "fecha": "2026-12-27T10:30:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Why do ER doctors want Rockstar to change GTA 6? Their letter asks for hospitals to be no-violence zones",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHU0OTZzOWhickRxdFQ0NmRWelJ4TjF2cEZMY1F2OF81WFJVWGRBSFJpNzUtOGZwWDFWazYzREN4dnpvTGdkdXpoRzgxOGY3WVREQkJkVUZ4MlM5ZWNneFdTZ2pZbE5sbVhuMzB3UFhna25vM2pfS0kxSEVYMXdyNm1VeDlDTE40cC1GQm5mVjAyd00ybFJHRkpWUE9CRHY1WFRTaVdueV9peG0tazBMLVl0NA?oc=5",
-      "fuente": "Nacionale",
-      "fecha": "2026-12-27T10:26:36.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Si tienes GTA 6, marca el 4 de enero de 2027 en tu calendario",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZUxwX1hlMERIYlVVQ1N6cVRJRkctc3p3Y3NST3h6M0o3M1hSWnFGUnpoakNydDhnQUs5V1VSdkRxYWk3SWZ6WHptQWM5OGxFNnIyYW9KQjBGMzBhWWdndEZOSFRKTkhZdnNtWERPODFvTF9yd2Ita01YYkh3b3FxQkZoVXctcEZjd2twV29aWUY0QQ?oc=5",
-      "fuente": "Generacion Xbox",
-      "fecha": "2026-12-27T09:29:07.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "¿GTA 6 en un test de embarazo? Un YouTuber consigue jugar el AAA de Rockstar en un predictor, aunque tiene truco",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMnIwQUlwVDBlTGV3VWY2R1RWbWFTemlTSTZHb3liVWJhbUFGYTlYV200dmQ3UXRUcHE2V0lVbW9jR1NLOFpNU0FOOHllaTgxYkExTlNjMVh0TUNwaUNDcEJHQ3BtZGNLMzdXNHE0LUpYRGpPRld3ZzVEUlR5aGg2V3lScEpQbjhOb3JzNE1NVUduV1FnaWpreTV1elpua0tHOG1EMzU5SjRNNmxyZmtlcW51Nmc0dUtOZkt1Y1NDZVhNbVJOLXcxdHFpYnc3UHJTVmI5bzJwbVd4UUFCZDN2YnIzUHBKQQ?oc=5",
-      "fuente": "Hobbyconsolas",
-      "fecha": "2026-12-27T08:44:36.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
-      "titulo": "GTA 6's $3.79B Day One Tops IBTimes 2026 List",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNl9hNG1FMFk0TzF0UmEzSnhXSy1xcnFiQ00yMXhCSlRvZTRZVzVhVVQ5bWM2VHFVNHRrcnYwMEJtNE9hRnQ2czc5WnpLWXlpZTNfaU1ETXVMeWNWY1N4MXowQmVWaEFrLTFVUmIwTGduZVl3Q0dJZ1JWa1ZpS0hfY2FnSXRzbXVJNHpjbl9FNA?oc=5",
-      "fuente": "shattered.io",
-      "fecha": "2026-12-27T08:36:43.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Best Early Locations For Easy Cash in GTA 6—Fast Money-Making, Explained",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fWlpTSUJhcnE3S1hyRHF2TkY1dWYzcFpFSXFZbzFMX2d1R05TWW1FblBaQVF6N0Y4eHFZOC11cC1haV9pdHhLOUVzX3hmdHZHcTdEYmFBTU9neHdMWmVNcmd4Vy1PN0hLR3VLRDNQS0xfeHc?oc=5",
-      "fuente": "Insider Gaming",
-      "fecha": "2026-12-27T08:32:25.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Así es GTA VI con trazado de trayectorias y reconstrucción de rayos: la mejora es espectacular",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXB2Vl9xLWhsWG90ejRQQnZyMHZ4S1otNUxZTmdQa0tEcEZHMHZ4cmxYc3ZVUm1OdUFtZHQ3WGJHLUJmdDF3amxobm1lYU1ENTN2MHFQRkZ3MWlOdzJReW5BSnNQQnhzdENUaEl0ZDRiMVdnTzhuNDdsQm1rNzNNVUlCdWhsYng0cFZManRRQll5TUFZb19ONFZfVjZUN0dZTTRXQjJkS0JZSTRhRkVVY0tKV0ZVUkxPRVFib2VmbWJXNUc0d3hhY3d5Mm9TZw?oc=5",
-      "fuente": "MuyComputer",
-      "fecha": "2026-12-27T08:14:30.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Nunca había pisado Vice City, amé Red Dead 2 y esto me ha parecido GTA VI",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRnpBQ05udUg2b0QzTk5HM2YtTEc4NlNtc2VseXE0WEpLcTI2U0gzN05ObWxjanZORzVEZk1XQVZ4YnFlQjVxd1pqcDU4d21SZlRXLWUxWERQV1VTbkZ5YlcyMlpya253ZmxWMWFDZ3NGM2hOSmJnb3A2ckg2aVI5V2hvVGZXUlMyMDdaQ3NSZHA3Y0RLSkVrNEFlMNIBoAFBVV95cUxOdnNVVEdIRUFJTFFBQTNINS1Ib1NCSzJfZzJVZDdxeU1kdlFSZW15b2FsOEhLYVNVSHpHS3JuTkh6RDMwSzRYbXZMcHVQZXVhMFRXdFQzcTB6OUNoclZGRGJxaXF2aXI5NTUtY0djMkNYamVWbzdXbXJpOFkzcWFBN0RfaWFIQjFCQ2UxRkZoaldRem4xOUFjWWtCMTQ1M29L?oc=5",
-      "fuente": "Diario de Sevilla",
-      "fecha": "2026-12-27T08:02:30.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "El verdadero jefe final de 2026 no era GTA 6, sino tu propia biblioteca de juegos",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMVJFWm5DdDZkT3d4UjlDYmRrZlhTZ2pJLUNtUjBBSUZ4cUxVU0dnSC1ZOXl3ZlVtMTBvNDNYemltS0FnaWlZZlQyVXRnWExXdEd1TFpBSjEzT2FjTlpsZ1d3WjF3azZ1d3A3bW42UngxVENiVUFBSWxmcFhHbFNNcll1dzRpMGtCVDVpRE43QkxsTDFJZGFYb3pwdUZ0d19VclA0VWpHbmpJemxlLUFXWnA5MNIBuAFBVV95cUxNZUhCS1RScHA4bXRuQ1VGVGNfbXJGM1lIVlg3LUdTTkdrX19KeUM5WlZtUmJRUFBfQ3pHWE5xNjNmOU51VUVWbmNJVm9feVEzQkpXMWZUQmxUX2hZTzI2QWo3NEYxVC13UXFSbXphM09WS0NLX1pMeEtuaUdyeGVzanQxV3hTV2w3ejJoSmRpeHVRSC1wNkZUbWZIdDhJOWxpYmpkLUhNam15T2c3YzNFMWRPZFlzdHMt?oc=5",
-      "fuente": "3DJuegos",
-      "fecha": "2026-12-27T06:35:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI fue derrotada. En Japón eligen el mejor juego del año",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY2xzV1Rhd0xJVnBjellDWERVdUU1bE9OTVYyRlJoYUJHYnB4QW9lbEZGWWxnSDNGVDMtVU5DejNEbnA4YmxER256RkNYUzhVQWhldXNjMEpDX1BJb2RFOWlLMS1Cb2hJdEdTX1FUNFRPNG54WkhqR1lBcXVkeGIwcG8yS1NHUDRreXg1dzhnMW1LLWFGbmpFSGs0dGozOUd6aVNhY9IBqgFBVV95cUxOZlUzbWw3NnRqOFJWc25sblZjWWluY1NlbmZQOVFLSGYwYzVvQUgzRXJycDRQdTN0eE55TE1mWGxGeXNrV3BMcUJOcVhYeUhseXRodElmOTdZbHdxSXlRWTUxajl5V19taVB5S1VLMWpfN0hndEd3M2xsbU9VZmlzUGtBMHpvSjhHTzVWNkZVOV8tU29jcFFjQXhSR2hFdHZLdVZ6N1JTTkRCZw?oc=5",
-      "fuente": "iXBT.games",
-      "fecha": "2026-12-27T06:16:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "La última actualización de GTA 6 esconde uno de los cambios más solicitados",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXR5VzRwS2FwUV94bXpZZVdwUnpBbjdWQXJqSHVWMFVOdFRSeHNjTlZVNVBRMVk2aFdBMFR5el9rYWVHU3VTQkRINzYyMTZYaHRNbFdIV0NjMDYxMTBXRUU5Tjc3ZGZITFFidlYyOEd0UWgzaE9rOFZ3RDB4a2M5RTYxN0RPTTFwSXdNUzVmWklwejlybm0yeXh1TWtSbmI1c01LejlxNXJTeHFHc3NueTh3?oc=5",
-      "fuente": "Generacion Xbox",
-      "fecha": "2026-12-27T06:00:45.000Z",
-      "imagen": "",
-      "categoria": "Actualización"
-    },
-    {
-      "titulo": "GTA 6: tres escondites para conseguir plata, cartas y un peinado para Lucía",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOUFnLTJIUWpQWWU5aWlISm9wQTJGTWdfYkxWUVpzcFRiNFRGQ3ZOVDlBY3R5S0dydHdpUDNhalVjTkF0VWxaaWROT09NSG80SmxKcDYtYXZPYjdudFhLOWltRElJc3dYd0U1RHBvaEJEUDlaUktBWUE4Mld0T0tsQkFR?oc=5",
-      "fuente": "Locos x Los Juegos",
-      "fecha": "2026-12-27T03:47:56.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "ER Doctors Ask Rockstar to Ban Hospital Violence in 'GTA 6'",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeUZ3Wlk4QjhvVkpNeDZqMTI0cWhhOEJfdDNsX3FCUjZSLWpHUXZEQ3VjX1UtWnhWYWlUZnY2TkhjdmtiVll4dUF0b2hNVmQzaHdZMWw5YnVZbEJOLWRTLVBHQzZHX3ZBT3FNYUVfYzYweHdWWkx3eC02RFNVX2N4dmtMNmhycHFEWF9oU1N3U0UyTWlWcXpaQ2JyR29xU0NPZkY2MzZGbWFlejNzN2pxT0pJbDdZSXA4UU1xdHN2NjU1d3NOY2dHVU43dVB3TWUxN0oyb0xwTEJVZVdUcnFhVm1oM2pESlp3ZXpWZUctVTRxR3BnM01VWHpHcUM?oc=5",
-      "fuente": "Forbes",
-      "fecha": "2026-12-27T02:58:08.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Rockstar intenta solucionar uno de los principales problemas gráficos de GTA VI: los dataminers encontraron un ajuste oculto en los archivos",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNTG00S3A0Rm9NR2pZb0c3OElyR1VoSXBOemdfM3pRaU9RdEg3N01Gb0hWb195RTBVTHlseHM4bWpqQTdGdDJGd0Q3YkJTMkNFUUlDUzExdV85Vk5lenI2eFNQMmlBOWZHc0dhQVNURFN0LUNDOU4tZGNod1JlLVRpZl9wOWZMYjBES1RzZm5hekN3Yy1FQ0NnVVR5NjRPd2lkei1ERDFYa0htNTR3WVFPX3lZVXNnbW9ESTZ3NzNpWnY5ODR2N3c3RmYxbmFTQjdJRlIxbnVhdFk0RzJ0OEkyME82NDEtbDBjbjhyWDNVOXZmTnVkRVFjbFRhVXJVakhrWFJQdnpER21JcGV6Z1lZ0gGUAkFVX3lxTE11WDFpbHgtY3YycE5LQjd5ZEk1ZldhTnJyTVRQUE5Pc3hoSzdlSXl0MnJORTNJaUlWM3YwLVBrS1pQQmZsSXZ4LWg2dEN2TWpYRTRjOTU4eW5WZmpnbTdXcTRFSndtOENuNHJUZF9ScmZNWE1HQ21yeG0tbzB4VVdNMXRZaGV5MS1HWE9saDNGeG0tdGpoLXBlcXNlVkxlcVBSWDdISDdEN1g2S2V1MVBfVkcyRkJuelVjdFdpRmhjYjRsMk9FcG5uVmVCXzhJeThaQjBoQUFobG1heEptWmZUd1FZMkw1ZFFPZUpUMUg5WVRMcVRiaVliZy04bXZhNlVaMTlyQ3JsNktaT2ZMWExwVm5kZA?oc=5",
-      "fuente": "iXBT.games",
-      "fecha": "2026-12-27T02:42:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Más allá de GTA 6: estos son los 10 videojuegos más vendidos de 2026",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZVBmejdMbGhZM1B0STNJeGw4YlR4T01KOUc4djFUQTNlOXNpZmwzT0JydGhZcWVuRjJMajQ1Mi16bGU2azBKRDRnRVA4YVJncEhPdFFkX2FZX1V6MFIzOEl0Z1JBbG9PMk94eV9CRk9vaDFjbVRIMGRkbWNOVDhlUm56R0lXbndmQ2s4ZzhaQlBjeXZ3OHNxZmhMZG1jQWhiRmRFMlloTTlvcXhkNXfSAcgBQVVfeXFMT3llbGxsQU9JTkNWN2JxU3duZUMtcV81TWJ2a1Rxb0FwdFdfMVhKZTV6XzItdjVGa0lzcG1laUtUY3VEWU9lQUI5V0s1NzlZZWpqSFRfSXVVMzRHa1c5WnpzU0h2V3FERGc4QnRsbWpESGV0bUE5cWI0T1oyVlVPWlVvbzdsTkFBN0I4N1BKXy1Td2hGXzdMVktWTHFKRlJpWWlXWVJXN1JLNURTc25RU0FNNGFhNE05OEFycWI3SmYyZ3RrOURQSTU?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-27T01:41:00.000Z",
-      "imagen": "",
-      "categoria": "Lanzamiento"
-    },
-    {
-      "titulo": "SixM Trademark: 2 Filings, 3 Features, 0 GTA 6 Link",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZGY5d2hwVWI3dkpQY1NOb2F1amN3d3RoMDlDbUVTWEpSaUZtaXhQU2ZwYWxtWVVKTjZsUU9FZFFLbzRXcldEelNaT1pnQVQwclFRTlV4U1R5WEFhZVBWSnRib1BnXzROMmY2WDBZREg3UkVBWjZyanhSTm8ySnlCNkZobGFUd2x0VDBVX2pJYk0wZnJoTDdNeGFDNA?oc=5",
-      "fuente": "shattered.io",
-      "fecha": "2026-12-27T01:33:44.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "38 000 médicos piden eliminar parte del contenido de GTA VI: temen la normalización de la violencia y las agresiones al personal sanitario",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcXEzSXAzY3hRanlQSkdHX0xGelpVMHZ2dl9vMGdWeTRtSDlySTkyWXloUWlhOHphSjhqSVM5RjgxampNVFpuQTAtbWdEN2dKSFEtcUhSbUozYUFaNFpjbW1ldkR2RTdSOWRmdVZfZV9YZEJvNlZ3cTdNY1U2N1ZxczVnRG95cEhjc1dzTEdpclVUSVozX2x6d2JPTExUVU5KR1haZ0w3VTRtVTlZamtTZ2ZpZHp5TzRfQjRlU2xfMlRTSGY2Mm1uNUdQNi1DdklEOTVScXA5NGpuanJuRUdzRlliVzNBZko0X0x6SlY2d2ptSXRURUk2MVpZSkpydFY3QzJYM24xNnY3YTRG0gGSAkFVX3lxTE1PWU10ZE1XX1FhNVl3dFJWcTROdWc4UjR2YlZEYmVITGp5SGlueTE5NG9ZU2JLdjJ6SjQ2Ym95RjE0RDIwbXRxWkE3Z2tvczhUMC1CQURBVy0zbjNmNk9pbXplZzF2aE1wOThIWVBvcm5QMkkyUldmRFVsRUtaRHMwR3hkMXR2NlZZenBtY1lEa3VSd2N6ckxraVBSRXdBRUFrN1pyblFjYlZhcDdReXY5RXIxZ0k1cXd0ZldpUldMTmQ4bjhucnFWTFRKQ1AybE9ZTm01TGhaQ2J0dTMxQmJPM3hFcTZ6UE9UeW8ybDBPY2tnS2c2NDYxYmJ2N3NBWkd6UWx6dWFJVFlxQ2kxYThOQWc?oc=5",
-      "fuente": "iXBT.games",
-      "fecha": "2026-12-27T01:32:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "All 4 Bulletproof Vehicles In GTA 6 (Locations Explained)",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdmVoSTF3YWtHMEhIU1ZITkI2LWFDQ05kX0xVNTJnMGIxaGFnclFybnBmbzRKbzlMR3liVzJYSXNlbjBaMEJnRkJlSTU1WVFSTmV3WUxwcXRwbG8xR0VPYmE3SUNZR2I0VER3UUhJZExNbUJ6cVIxM0RvU0plZElsUw?oc=5",
-      "fuente": "SVG",
-      "fecha": "2026-12-27T01:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 permite seguir escuchando la radio al bajar del coche",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BMl9GYkNuZXZub0NPeUlSWTRIdkx0TVh1M2I0SjdfZHloZmFOQ19kUFlNLXZUemtCTGNXN1F5N0VDMUN6Q2JIejBVTno1QkRqTjR5WkhxYzRpakFCMlllZG5oTk5hU2NOWk8ybENCVXZzd1plNXgzSw?oc=5",
-      "fuente": "jeu.video",
-      "fecha": "2026-12-26T23:31:27.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: el concierto de las Real Dimez también pasa por Peewees",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nZ0ZkQkRoRlpLb1lfaWJvOU1rcjN6YTRvb1B2OEljdms1MWExRXNoSk5KQmNpSE5lbmFLWlVFY0JMUHY2bWpSQkxOemZhNi1HWVNtX0t6U19JWV9BSHZaaEliUWtON1lQRW9yY3A4c2I?oc=5",
-      "fuente": "jeu.video",
-      "fecha": "2026-12-26T23:10:27.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Iran bans GTA VI over drug use, sexual content and \"unconventional relationships\"",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsRXk5OW9iNlNJYVd0ZkhaT3RlRU9lWC05QnliS203V0lMNWVFaTJia2NQSGc0MWNsOEVvSU5TaHpnekZOcWh3LTRyZU9zZGthZmVrQ2YwQTYyamNXTV9yY0hwbU4?oc=5",
-      "fuente": "KCRA",
-      "fecha": "2026-12-26T23:10:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "[Análisis] GTA 6: Jason y Lucia cooperan, pero no comparten todo",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0QzFhNDZ6VGpqbnVudFFVa3pIYnlmdVJjZjRCNW8yRmNsQ1Rrc0g2Z2FlQW9NNENTR0hSTlJmU0RNMEFFRWZ3bWVKY0d5dXBOQ18ySDVlUmxIbVA0ckhBX2dDXzRzUlhtZHU4?oc=5",
-      "fuente": "jeu.video",
-      "fecha": "2026-12-26T23:05:20.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 puede recuperar uno de los grandes atractivos de GTA 5. Los dueños de Rockstar registran una marca que apunta en esa dirección",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTjJwNFZlSW1UMHVTRW91NUtOVUV3UjNUdFVCYTZkd1dzSlRreXdJVmRxby1ieWpROWw5Wk5nSjdpVk5DMjV4MkhDSFE2bHVwQmxRTms3TWJ0bGxSSTFFc1o2YmZ3T1JMeGpXYXJHcEpMMmtkYm9WZ1IwWGl2RnBpX1RIRTdId0lPa2VTV0p3eDh3c0JUQ1hFNFZOd0wxWU9kcWNwSklZUU55cjlaaEdRVmpKRVpBQ2xXT3NOcng4eVVHUkJjdFJLQmYwV3JsTzJPeTVidUduT1JIQUE5clpmT2xVNjBmOE5zeVBGaDhoaUVOeV9zc1pteDRZeGJKZ9IBgwJBVV95cUxNRjBOVml0MWM3U0hSQ3U4dnZzUTJqLVRHVnhVQUZYc2ZyRHZCY3R3VU0tTUVDV3hybjl4V3k3WnBUS0lIWXVDZFU0SWtiUDdZR3A4V1NNTUlKOENQRHM4dkpzcE1uVlZ1UFB6QzVORjRHbFVZdXNiVDcwTHVPSzZ4NHlydk5FWGNfc1dBa2JqdkVUdVBiakNrOEgxLUQ5cTM3TlFOZHdpdXlySkJLWXl3UndXeWViTmpUQ0IybmJNcVpOTGZ3MVRWZHpwbElnT2szUVctQ3Q5eDItS29VY1J1VnByZkp6QzlCTUplWXByczV6Uk81NWx1NlZQLWg1MnkxTEQ0?oc=5",
-      "fuente": "3DJuegos",
-      "fecha": "2026-12-26T22:25:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Si juegas a GTA 6 Rockstar tiene nuevos regalos de Navidad para ti",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRzFiVTYwQThIM2ZaTldvSnhVNTNjTmVxQlpjRlRwV25VX0RMbnRfNHU1d2kzU2pVYnlOZlpUNFVwTDUyUFl0amZhWGsySTdWUm42b0xSa3ZaQlQzNGg2S3dXM1ViYmJ4enlHVXZWMjlzaUhlYmlmelVKNzNSblUzWFpmX08tNTFhZ08wOUd5NTlySVpjRGt2Z0RR?oc=5",
-      "fuente": "Generacion Xbox",
-      "fecha": "2026-12-26T22:16:24.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA VI encabeza las cifras de venta de videojuegos en 2026, mientras una productora independiente destaca sorprendentemente en el ranking",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQd0otRFJaUF8tOEF2dWdqSTF5N3QtY0V1el84M2Z1LWZnaTZKb0NpTW9lcVIyNEh5VUlaTWl6N2ZnRzRhOGFRU05peTZWNUxFQk5hVVgyUzNnbDVvLVJHSnFTQk1COTFqaDZtX3Q5Z2NJdzJMTmpIOTd3RDdGT01KMnJaZmU3V3RoV0VHZm1QQ0xqU1FRcWZtSDFGcUtEdFpjc0RoYXdiTDFyT19QRy1wWlBQUXk1TUFhZEVzbjZuMmhydUNlUlZKR09yYzBvYUNvV01LcFBMQ3pwWGRwYVkzYWlqZ1RlSjNzckxuc1VLclF1NVBtMjFQa3lTSktESGhzbHZF?oc=5",
-      "fuente": "Info Arenales",
-      "fecha": "2026-12-26T21:33:37.000Z",
-      "imagen": "",
-      "categoria": "Lanzamiento"
-    },
-    {
-      "titulo": "GamesIndustry.biz Year in Numbers: 1 GTA 6 Section",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcklZcWE0eXNSeW1Pd0NqX2JtRXItWHVLWnJvYlpGYUx2X2RYUHVfWTVzOGtjR09pZlBNUE5yZWg3TmZIZnAwS3BnWGFlX2lSSXNGaEhObWw5YnV1TVM2OEN4aW9iZU1DdFhxMGdVUkF1OHJpRjdiUW9oWGJGQ3d4MmNjZkZROVYzV2hCOU9iZUVGbUg0N2VYeWt0Qjh3QVIyT1E?oc=5",
-      "fuente": "shattered.io",
-      "fecha": "2026-12-26T21:20:07.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: por qué termina tan pronto la noche de JoySystem con Cal",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcmU2T2VBZVhWME5GREJHOTZlcGVTRDFNel91X0NEcTViSW5sbHhIaVFWdUNSSklxV1h0cVNIcXV0SUw2Ul9sQ1lRVVllUmRmWDJ2WlFaTXJCYTk2Z1hORW9USDh3XzZrSkVOLVJ3WUFLRXpLbUJZdmZycU0xZjhWdg?oc=5",
-      "fuente": "jeu.video",
-      "fecha": "2026-12-26T20:47:23.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 100% Completion Walkthrough—A Long Road Trophy & Achievement Guide",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lN1h1UlRhMDN4RkRuVm9DTGM3QXJpZjNGZml3bGFtQkdJaFRmTi04UE1NLWJ5UEFrQm9IdjdfQWptcnJJTTJXZ2d6TXZoY2VGQ2NJTGszYlJjMmpKLVZrWlFLdmZxQzE4aUJ2Z0VwNncyZGZQQkE?oc=5",
-      "fuente": "Insider Gaming",
-      "fecha": "2026-12-26T20:29:48.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Every Easter Egg In GTA 6—Locations & How To Find Them",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UaE53bm1HZ1BYelpneUEtQlRKeHV1MXdNb3Q2T0prU25HMGx2dmlXbFJoOTFVa0sxR2U5aFlteXpwanFoajFodWdoeFRzaTNsYnpYQTdXSmFTTW11OEppVlVNSWdTMlFoZEJPUQ?oc=5",
-      "fuente": "Insider Gaming",
-      "fecha": "2026-12-26T20:28:39.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
-      "titulo": "Every Chapter & Story Mission In GTA 6—Game Length, Explained",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmt6QmdGaTJvck10OC0zRGthUDNFUlpTNTdIc19zbVhSN3FUcU4xMDRSZkkwTWFoX2o3QmZyYWJkSmczLTJkeGxoZ3pWUDZlemZqX2pIMHZIVlBCSzZ2LUVLcy1NVkRfWjllYktNVmtVb1FHYU5Wa3BtSjlCNTlNMWd3VEZQNEN4UmdiX1dscw?oc=5",
-      "fuente": "Insider Gaming",
-      "fecha": "2026-12-26T20:24:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
