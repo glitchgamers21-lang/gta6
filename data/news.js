@@ -2,8 +2,134 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2026-12-29T23:40:29.877Z",
+  "actualizado": "2026-12-30T06:31:16.411Z",
   "items": [
+    {
+      "titulo": "I’ve played GTA 6 for 80 hours, and it's my favorite 'cozy' game of 2026",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SaV9PR3BFcVNUeEVrNWdPbXdHYXBibmxneGtnT2g3SWJzU2JpYURjSWRFY0J5WnIwamVGM1NaeW9kLURmV1czMHhJV0VwR2Z2TEtCYTFGNE91NXpqTFdhLU1sUFdwT3RGazV1emRDOA?oc=5",
+      "fuente": "Tom's Guide",
+      "fecha": "2026-12-30T05:49:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Un actor demanda a Rockstar Games por considerar que utilizó su rostro y características físicas sin autorización para crear a Boobie Ike en GTA 6, aunque la empresa sostiene que s",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxPWkhBcy0wZzkyWThfb0dCNmROeGRjX2VrYkhKS3RUOHJ2X3loS1JiUFZaLVNqODhQcktkTEwteDRsc0J0d193anpmLUlVemdzelk1RXUwVWxWYTlHVGhrMGFLdWhfQmdFSzkxbHBQZTk5UEZCU1Ffa2RwOXFkb2pYQ3ZHTVQwN3dCNEJEYVpRU1JZeVNkaFliSDFRTUVZZHhKbkQtdUVBV1hjeGZESHFlcW9BRUlMYW91UHZLMFM4Zmt1aHE0UFAxdmZzb2NlT3RMUXFsTUtqU0RlZ2E1VExwRnIzeVJ0RU5wYVdtZmluTkdnWkhzdUVKZy1fZmt1andOU2dHaUY3UC1kNzNKVWU3T0pYd0RkOHFQTVRqenRLNWtjVXlBX2V6THh2YTRpWXNsTmxXTjZnMVEybWZLVzNsbzVXWE12WUhqQ0lNaHBPbXl5aHpnZG56a09KNTRUdFBXVFNmOVBfQ1E3bS1nX3ZsbWkwMy1lQ0w3aF9MVktjZEIyQmF5bHZVRWN5bk1ER0tfR04tZlRmUUt1aVNWODY1QUxOLUpHYnVNamVEanJDQ1PSAcsDQVVfeXFMTXgyNWFrQTVlTWZETkswRWkzRkkwRzFqbFlfemo5MFY5UHg1dkFWdmowSFFIWU1UbGZjamtITHdSMzY2QVNvLXFSSXI3SXRGMzJzLXI3YTZxSVJQdDZhSzBKMnk0Z2Z2TzhBbU0zNmMwVHdKcFNjaDd2aEFWazZPU1V4RTh5NW9ULXpxdHYxaGlpUk5RSGNPNkVTc29BQV92eC1tMTA5Ulg5RDZSbllncHFEMjV5dGlXU19pRnVZdUgtRWlnTS1kMElVc0RLb3NhQkhqQWpKTDdKQTRLZHZxdjJ4QWxiTlVnRURiRkFGekd2RkpvUFFBM1E2OE1FZnBjVXRFS2k0bUl5LU5JNGZWWVM3Wnc5cFVwa2JrSklIYkI1YTh5dlp6SmhTWnIySklFNUhEa2MxR2dUdHNLOEFlbEd1ZzIyY1h0QmtJNUU5QmpsU1loeEx2bDczUEp1bHhRU3llanlGZ3AxWnE1cHZEZm1zZktNSl8xYkJTODV5N0RVbWN2Wi13dmNNcTdiaGRtOEhpX3FTRWwwSmdWeEJKNU5zUW1PNEdqSnBrdl9LczJnaGdmTGREcmxjMWdvSnF2Qm1TS00waFdkQzY4?oc=5",
+      "fuente": "El Imparcial",
+      "fecha": "2026-12-30T04:59:13.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Actor demanda a Rockstar Games por utilizar su imagen sin autorización en GTA VI",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT0tURndBVlJ6VExUYTZWVk9fYXJLLS1odVFWaUdjeERSQVZiT2RPOGFKS0V1dFBBek9DMlp5VVo1NElfUzlKSG1tV09EMVlhWnh0NHh2TkRFU2w0Q0ROTHFtRkdTT0ZrT0toM19SZng0UE9zN2ZEWTZKZHFzclQ5ZlpvVXc5a0g3T0YyN050dWtHWnJITUZGYmpkdS1KeXk1d1JtTy1PMlNSR0Fmc1pQd20wTQ?oc=5",
+      "fuente": "Quinta Fuerza",
+      "fecha": "2026-12-30T04:34:15.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Una reciente actualización de GTA 6 introdujo cambios secretos",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRWZqRG9ra3Y5UERRUmFXUWhyUlEteFpQeWcxOGs0ajJkcFFJZ3Qxd0lFZzUwWEFXbG5UVFRQakpKYk1uWlZQVEtETFQzc2dVUFhsbWh2ZVF4T3FkOTQ4RUNGTzZtOEppOXgtS1ByNmk0Z2JmRDZSLUJBWm51NWQzN1dwRjY0d0lrTFV4OGg3Mk1GVExU?oc=5",
+      "fuente": "Generacion Xbox",
+      "fecha": "2026-12-30T04:00:23.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
+    },
+    {
+      "titulo": "Más de 38.000 médicos piden a Rockstar que borre una misión de GTA 6 que incluye una masacre en un hospital",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdVpnQXlTNGc1WEx1cDA2b1hYdmdHNWVRVGp0OG5sVkE1ZXBnaTdTTXdnQ2hXallySnZ1dGlHMG5JbkNtemc2TXRFdWdLZm1lWThYZl9RazhoXzRWOF9MZTJBTU5YTTBzRlc5bE1OUjJ5SVQ0amlkYm14STZUVXlLbkVmT0JJQ1Fndy1EbFFCRkJCM21MSDNWNGloZkRKeXRQejdQM1AzdFRoVU9VdFJzWTZscEZLdWVlNnVUc1RYV2taSnhVSWFpZlBGZ0w0T0VuUXppMWl5VEFSMDhiTlkxdUhB0gH8AUFVX3lxTE44SFpQRHpKMWIxZDZMRF9XN2NHRWVaTXBrQXRuSjNWUDNRMS15d2dsUGo2V2o2V3JhQ1VEQW1WTXF6YWpLdnpLVUlNdnNsYWhFcWMtVTh0RWdwZVAySW91VEZBanh1TGk2SzlWVVF4RzA0UUNQMHk1SmVFXzg2YXZ4MlZqUFlUOTNfTXA0dl8yal80dGVmVk5QM2hSRHBoZDRsZFdCbUlkMFh3WlpOQ01WTnpDZ2x1SGY0TFJqdEpNSlVnUkV2VlRVTjk5aVZVd250b3FZbXZScUxWU09IUEpMbDEtY2puTHZZMUQxMUJFX0t6WVBrSGYtWGFSaA?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-30T02:40:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Documentos relacionados con el litigio de GTA 6 revelan correos electrónicos de Rockstar dirigidos al actor que demandó por el uso su imagen para Boobie Ike",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQVNPZWdhSURGb2JTMkZCUmhoM1BHQnRGT3FrTU02em5tdDNuMFJFRmFleWZZa3pMcktWU3ZyWmhSV1E2NGtNaGRzUUhHTm9KZjhGa29qMDF5c0JBTW82N1VyTGlPd2ZVQ1RTM0hsUVRFcjdtN19jMTkybzZVT2pRZWE4RENOU0FwckYtQ1FzaGtCckkwZVBOcWJsTGc?oc=5",
+      "fuente": "IGN Latinoamérica",
+      "fecha": "2026-12-30T01:36:50.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Galería: Screenshots de Boobie Ike en GTA 6",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZTN5X2R4ZTdBVFlBZEJTUUtrTzY1bmJjTzIySGhpSU0zYzFUX3BoOFlCdU8xLTRlZzN0bHo1d0sxeEl2aGRNMmJkeGRfMlVWYmhxNE10eGstQ1hxazdUVEpnblNKUHZFdlVZRkhwWUo4XzdyRGswZ1loOHMzek1aSEVuV1p0Nm5FUERN?oc=5",
+      "fuente": "IGN Latinoamérica",
+      "fecha": "2026-12-30T01:36:10.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Galería: Explorando GTA 6 a pie",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85aHZpcGhrNGNneDFIVDZabFZTY3FWc0xHMzRfWDBsNXNLcFcwZzdNMUJkLUJMVHlGMW10em9KZ0RkT1NKSGl0ZVNuWDJnakFESVZ0M0ZORmV3OVIxa2duVjFUN2FVc3k0b3oxT3Y3Um9iX0RBWVgySXFpQQ?oc=5",
+      "fuente": "IGN Latinoamérica",
+      "fecha": "2026-12-30T01:36:09.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 - Los mejores eventos y misiones secretas: recompensas y cómo completarlos",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLWlSQ0lHZi1PYlIxb1MyZXZTdkxvODdDclFkTzhRVExWR3RMcVFKNlZtWml0YjJlc3RkVjdpVTBoaUM4MXJWcTcxc05NaGQyYUlpN3dhNVNTT1FKZm1Ib0lGQjFKSlFtMG00VGhVc1ltcEs1elZaOGtxZ1BFcDY3WTZQMDN1Vmk4Tlc1NjNub1BKZzdSXzJSNG4wN2JEOF9ZZW9kTEFPR1lDZDU4QS13d2hZMNIBuAFBVV95cUxNNWpycVRPUFp3RkM4Ui1tc1NxZWhVS2JyczFoZ3pHV3JsdHM1UUNBSnNOc1o5LVJNdG1PcEdSNW5vOFJTcnFVekJ3OUhTVjVoNU5pUGRxNDl3TFlnc3owV2c1QWFvczM1MFpWeFo2YjRPeTBsNzZEYjRsME9PWWVTQ3RzZlVZVzBRZmtwMTVIQ3lSN3dNcnE1VGU3UUI5VW9NQkdHZU5sb0VnSVhxZHJfQUg3NlJOUmJO?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-30T00:28:55.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
+    },
+    {
+      "titulo": "GTA 6 - Asesino de la Comunidad de Vecinos (HOA Killer) y recompensas",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONlBULWNxVnBnem5tNFlLWnlpSmpCMldoRlBpZXFhZFJOUHRlMWQxaW8zTmdPdVJoS1NQWnlIdmQ2Yll3NDJiUHRFYWw3S2VQSlJuVXdwY1hEN25lbFE2cXJ4MG1zRDFsOGQtb09uZ1A5dDV5dTNLZF9XMWF5WEJwZDRxSzRDMFhSbmdUeDJDQm9feXVkZGI4NXdPdU16WGtXeG9CYVhnclh0a2FjOHItWFYyYlJmNk5CTU5aMjVB0gHDAUFVX3lxTE9pbkl0NHE2dmVSZUNzTHlkUlVueTNoMFpKcFVHd05TYXlrOWdmZ2VZNnlBQ3Y5bk8wZldVYmlUbTUzeENsbkxpMjFLd1Vwa1hmRGY1WkhZcHc0bVhvUTFEMF9HQVVlaEpFVGtfRXloTHFXM3czbEdrV081RUw2NWZ1MzdFU2NfNkw3LU1jaXh1bmZ4blhvVkpPSktqNXVrc3VzemprUFlPTVQ1ckh2NGtQRWdQTWp6S1NJM0IyMDFxN3dpWQ?oc=5",
+      "fuente": "Vandal",
+      "fecha": "2026-12-30T00:23:06.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Soulja Boy intenta crear su propio videojuego con IA pidiendo \"gráficos como GTA 6\" y peleas al estilo Def Jam Vendetta",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcUY0eF8zYm9zaEVRTzhIUFR0VmZwN1BnaHotRGhyZW9nWUsxaFd1b25qbWNLMm9WVUpIak4wRy1GcmYzLWVVLUpaSDlpejdaaEVVaV9DV2tlak5WY056TTBlU3RPX2FWNlNkMlBoQ29BdjdVdUtOUEpyUmpzQmpCcWJHTzFBMDlTZjh3UkZjN3RPUEVuU0FuZmRPYi12MDhVcVVtQkV5cjRTWnNkUVY2U0tYRmlrTDB4RDRyQ2E0eVp5eGduSUI2b3NxeGJ1YUhGZFVqbFBJTUdfMk9VRzlHREFoVQ?oc=5",
+      "fuente": "IGN Latinoamérica",
+      "fecha": "2026-12-30T00:10:48.000Z",
+      "imagen": "",
+      "categoria": "Guías"
+    },
+    {
+      "titulo": "Michael Jai White Reveals ‘GTA VI’ Was His Biggest Voiceover Payday",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdTFRMVBIZFhBR0JZSHBnUFhvTU9NcGU3WXdlcVVNM0hCN21ETXUtMEdXeF8tbVNncVpDc0VKc0ZnTHAxcXRJSTZrR0RXV3VWWnM0WXhpSFIwWDhKQXNKWjE1OXB3cUlmRm5FRm1vbTViYUxPaVk5V3pZLWF2cWxXYkVFX3dtWENVX2dfRTdaWQ?oc=5",
+      "fuente": "Complex",
+      "fecha": "2026-12-29T23:58:32.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 6 is still the #1 most-played game on PlayStation and Xbox for all five weeks of tracking since November release",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNlJ3SWg2MlljZXhsQ0tJaDN1WWdmazRzUk5XZUxyU2pGcXJvSjZQOXY3TUdWeHplNjZ0SFdfcGpIXy1yWE9VQW1ZbEZ0cFgzc0JRQWVXbTRqS3RFV2VaeFd4MTlIQk85NU9fSURyYWI1Vi1ncXZ3WjNmZ3hZQmFaM21nT1V2U2NzMnVpVjh1VHlfQWYyMG9uMDRDNFFoZjdBQjFrcGhjWmxUbHpITHZqOHkwaHdtcVhhWlFKSDgzWmQ5elpZcHFSVnBOeTRSZG1JcUFLQ2VzUXlHcURHNWJ3TW03UVQyQ3dsODdQTmNlZHhURFFhTF9HZ2trR2hXbGlE?oc=5",
+      "fuente": "TweakTown",
+      "fecha": "2026-12-29T23:35:03.000Z",
+      "imagen": "",
+      "categoria": "Lanzamiento"
+    },
+    {
+      "titulo": "‘Grand Theft Auto VI’: los 80 mejores ‘easter eggs’ encontrados en Leonida hasta ahora",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQy1BY2pyWkpGbWZINl9jNDRWOGVGRXctWEZSU2V2VHhOc3lnMU1YWTZSZmlnU2VmeU5aTzJkbVFnYkp2UWhlUjdZeXRzelY4T2JiR1hOT2lnU2ZVeG5PcEg1a3I2U09SbzFkQTFJQkswNXMwUVIxZm00YU1yNEFEX18tbHVtSUVOVXh0WjA4MzdHWkloNTItSDdnNEdyUzQ4cnRpek4yR05SbDRH?oc=5",
+      "fuente": "Independent en Español",
+      "fecha": "2026-12-29T23:31:00.000Z",
+      "imagen": "",
+      "categoria": "Trucos"
+    },
     {
       "titulo": "El actor que acusó a Rockstar de usar su imagen para GTA VI presentó nuevos detalles del proceso judicial",
       "resumen": "",
@@ -32,11 +158,29 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
+      "titulo": "GTA 6 Update Makes Jason and Lucia’s Relationship Harder to Maintain",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVy1lQ0lqSWVjQ19ERDJPT1VGRXFTT055M1hOcHlhRU0ybkRiazZ3aWJhempCTkFILTRoSkNCRTJKd1Bmcmd1T0RHM0liYzI3aVFxMV8tV3hueUlsSGhfSU1GQmJMNnEyaV9WTE9OSnBuZ3Q4UUh5eFZ4Q2ljWTlzcFNkR1M?oc=5",
+      "fuente": "VICE",
+      "fecha": "2026-12-29T22:06:36.000Z",
+      "imagen": "",
+      "categoria": "Actualización"
+    },
+    {
       "titulo": "GTA VI: 38 mil paramédicos le exigen a Rockstar que elimine la violencia de los hospitales",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMVJBNDgzNHVUa1c2TldzQ0RDSGYyZmtmMGRSanNnU09wajVob1hmRWpkT1VUYWhfSy15X3ZKS1RNZzdPeXJ1SVpXaV9yc21kV1NsOUo1c0VSU3psbXdqZ3VJNlRHbEUyNl9rRDZXdmpNWUdKaUppN1R5UGFoZDJjVHFkZzRnYUFjRWQwWTJGRURmQ0JrQ3pGWDFHQTJDeWlHNDNPRXZ2cjNYYzRQSXNRU2FRcGNKTWNBc3VlNDBCTzhTUlZlZmFQb3d2M1dycDZRdTVFX3FUOWdHRVk?oc=5",
       "fuente": "NewsDigitales",
       "fecha": "2026-12-29T21:41:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "GTA 4 Completely Reshaped Rockstar’s Approach to GTA 6’s Postgame Content",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUjVWMHp0ZnFraHVWWlRIMksxNFZ2Zl9sUFVJM3AxQVhEOHpiNjRkcXBkdEdMb0hma2g5SHBkS0hrNm9HVHlfUUplcl9ZV3JlOVo0NjEwd2RTd0NMSDB5eUV6Z2tFYmhfejFMRUlWdVdaS0pVOW5vOHNRSnVmcm5JbUt3WHZUQUw5eWNiWXp6MDE2Q21WamRfUDBjcXlQOXlfeWhtMUx6dThoQQ?oc=5",
+      "fuente": "ComicBook.com",
+      "fecha": "2026-12-29T21:38:12.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
@@ -102,6 +246,15 @@ window.GTA_NEWS = {
       "fecha": "2026-12-29T18:32:00.000Z",
       "imagen": "",
       "categoria": "Actualización"
+    },
+    {
+      "titulo": "Over 22 million a day: GTA 6 dominates Christmas week on PlayStation and Xbox, Alinea estimates",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQekNMZVEtandjcTN1SFRsdDNaeFl0d3N5UGtkWW9FZVluTDI1akpBNVZSeGVYekZZZ0tEcXF2LV9VUFZpOFRiQmVEOVVoTjVldGtXdmpnR2JaNnVlbmlHUXRFc1dwVElQbEEtcUJoaEExRDZDcGdoS2RISGVSakd0NnU3dmNVY0ZiYXpqRmZoRTFybmJkZ3l4UFlkb0FaTTc3ZXZEQ21QTFJ2by1HYTRDaHRHZ0U0TTBOT1dDaFVLUENCeHRWZ2RlYmR1Y2pzNHdXZ0E?oc=5",
+      "fuente": "Inven Global",
+      "fecha": "2026-12-29T18:01:24.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
     },
     {
       "titulo": "Rockstar revela nuevo contenido de GTA 6 que llegará pronto",
@@ -401,7 +554,7 @@ window.GTA_NEWS = {
       "categoria": "Noticias"
     },
     {
-      "titulo": "GTA 6 Budget: What Rockstar Says and Who’s Guessing",
+      "titulo": "GTA 6 Budget: Rockstar Won’t Say What It Cost to Make",
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MTmxpaWFTU3hvS1JVM01NS01IdDIyUzBTUHNtSVY1MHYwV2J1MkZGVHRXeVhNVWstVXNUTXVQVzVoaEVROG5zSG5yc01WUjJvNU9WWXhISlA?oc=5",
       "fuente": "Digital Boom",
@@ -541,159 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNnhLSjZOZWM1UldHOF9GLWlkT3RILTFmckxjX2N1NkREZ0FEc3ZsN1VWV0lLUVRsd1VjOTB2N0ZsT3pJVUdmU1FETmpEWW1CYm9zU3ZjT005YUo4ZTFKRHpELWRfT2RTQm1mZzR5YmNzeFgyTklUUTZwZFJuRVlmVWFSWFh5dnF6dDBPVlEtZV9WclBDVndvU0V3RC01QQ?oc=5",
       "fuente": "GAMINGbible",
       "fecha": "2026-12-29T12:00:02.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Dónde encontrar todas las vallas publicitarias de Peewees en GTA 6: cómo activar la misión opcional y qué recompensas puedes conseguir",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNXYybldYY2t6VXdTREx2ZkYyWUdaNUZhRFJMdV9mY0doRVhGbUJWeEJmQzItM1hKRTZzSUNRVlFnR25Zb0NEZC1GaHpTNGVnOGtNWkd2YTkwc0lVNk43d2h6eThZRjVxb2plUElleVViQVVoRktqZ2FCYkpfWTFEYmtYVjc0Z2UwREgwQi0yUklYWml4VU1xaFdiNjYtX2tyWlNVazMyOGxOUVNnWUdiTDJIRzc1a1gwRU9MRDVNSk9TcnR5b1RiVHdRRjYxaGhiRU80OTI2LUZmWFhvUGgzNW1oWVFNVVdVU2NTZzc5b0RwUXZNSng5X3RYcW5fNjRkTDVYUkdiR3Q5Nmc?oc=5",
-      "fuente": "Hobbyconsolas",
-      "fecha": "2026-12-29T12:00:00.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Rockstar Adds Highly Requested 'Vignette Removal' To GTA 6, But There's A Snag",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTmRSeGpmQUJ2SzVOQjFBSlMyUFJzSjBDYk9OaHZNNHNISklFT2pRekZXcWF4WmZUMmlDY1dJM2RWVWh0RnVFdDFlUERhcHRleGFjY28zQ2JyeWhQNWVuMldSSkRERmRJcWFlUUFUZUJOdGswX0pUQmlvMVFlRXh4c1QyVmZ0RVl4VjZaOW1PWGYwcGJvNnljcjgyR3BrekJDem5SUTNDeGZNbWxPVWtPZFhB?oc=5",
-      "fuente": "Pure Xbox",
-      "fecha": "2026-12-29T12:00:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXzU3cEE2T05LLWxmNkxEUzQtRlJRUUxNOWF3blk2aXY2MXIwWlpTTVAwTV82U2pLcFp2d1gzR2JLaXRxQ0xrMEpwRENiSWN5MURRYktkd0NSRl9MNlJzN0llejhwOFFmZnhBRGJIMzYyS0JsejVoRTdLTVdwOG9wV2JiUW1JVDRXRUJ5X09Ddm9CcUNMancxV0hkb1dPX1ZYaG5SWW9kSzBVaUxpaFBWRg?oc=5",
-      "fuente": "IGN",
-      "fecha": "2026-12-29T11:58:37.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: un nuevo vídeo apunta a una opción para reducir el viñeteado",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQenJzMlI3RTczQTFHRVFMcGNOT0tkQmZxZi1NbzRRbFp1WmRIdkoydWxyY2R4cjhIdVg1V1RQcEJIWUVwOHVMNWVDcExvdmt4X1ZiUzl6cUY0NURZS2JQUVluMUZoUlVvZXVSMUdWZ0h3ekQ2RmVQVHVJekl2Q09qdkYtbktVVDJCSVFZY3FwYlVuQU8wZHdTb0lDQVZDcW5YbGJJ?oc=5",
-      "fuente": "Softonic",
-      "fecha": "2026-12-29T11:57:46.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "What Did Cal See at the End of GTA 6?Hard Drive Ending Explained",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVQ0ZRZG80VDlIMVhNRlc4Q2NoRlAzZkRLV3FocVBhOEN2RHhmRmNZaWVwdDBtNFFQZG01VnFsWERNZ3FSLVQ0QVk2ellxYnpYOXFwZDJVaklMRjFDdG52M0JKMXBxT1l1SFNLdkQ0c2ZnNmcxTi1IbQ?oc=5",
-      "fuente": "VICE",
-      "fecha": "2026-12-29T11:57:33.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Jugadores de GTA 6 creen haber encontrado pistas de un servicio de alquiler de casas como Airbnb eliminado del juego, aunque podría tener otra explicación",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNVEpackR6MmYzWFVJX2tiSXkwZGZfcWdMNk1zXzZFeE1EaGR6Nm0xLWFHTUNzRjdIenZwdlNya19QbUE1XzVGVl9IVkxGaUpVemZhTXN4ZFE5Uzd3dmdTc2NZdUdQWk9BVDlZNnY5MEJfbl9Ga2RFbUNkeHA4MjdLWEs0QzI1dVgtZllieEFpbklIcFdQNXduS2szdnlmYWNfNjd5Mk15REI2Z1ozVWczOFk4dVRvVC01TVczTHpjcEY2dGlzNUxXZGUzLVctb2hHMU1MV2VfaHN0QXhLem85S0o2TzVEVmg0VGxHc3NlWkJnSnhlSDY5bDY0QjRJQjhXQkp1clVwUnNmZ3JyaWNkTklVd3FRSG51a19oQVdIRQ?oc=5",
-      "fuente": "Hobbyconsolas",
-      "fecha": "2026-12-29T11:20:00.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Un actor demanda a los creadores de GTA VI: acusa a Rockstar de robar su imagen",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORVVuVExIajFyRE9LSmVZRHRudVlXbTBfTFBkYTNFODFSTlBoajVHODZLbnh4YzJ4NXUyUlFITUVQb2NXZzItNXZpc2VKUEFQVGE5N0RNWkJWbjktYWNyZFNNQk9ZeUxSeFZsQUItTW9JUWZldXNCRUZHeElyU0RmS3MxT1JvYm5ObUdZbTBITmowV0E5ZlhfTTdWZXVibWFkdDFKS05YRC1kSUY1YmpDRGg5TV80c0U4M3A0a3dR0gHDAUFVX3lxTE5MSlRCR3FZUUVSWlo3bkxxRDFMT3hXUktJYnN0UU41ZkRINWRxVVZrNFJkYVF2TGtHTGR0TmZPM3hYcHdCZjdNeG1mSTdESnBLVmlud09MUU50Q08zUWFBUG56ZkFyckROWGZQb3g5cWF0ejRVLVRGektxUXIybldRWkVmb1RWVm9kanlRbXdXZXBhckJnYlVHdU5lMDM2d3V0UXNKRV9JMHhRdW5RMWFyZFRuNmVtWXBHNXFKa0Y0bHJ2OA?oc=5",
-      "fuente": "iXBT.games",
-      "fecha": "2026-12-29T11:18:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Manni L. Perez brings Lucia from ‘GTA VI’ to life in Travis Scott’s video for “BTSD”",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRm54ZmRSb0EtSlBsa2g3Vkd6eGtsRFJvRkZGTUJYd3ViSEM5REh3OHJiLUZwRm5sWUNPTjdwN1BhZWxHTFhtUXd3dng4UFR0d2tzQk9IaVVxU0pnVWhBclVNLWdWc1d3RmRLUDNEZUFDd0dpUUt0MnY3OWlRbkhZa3ZmcHdDVkVXMDVDdlptbkZtQzI1ZGluWG5yNWVRVXE4QTBHN3ZZNkhsOGs1MFktOW9BSi1XRVU4WHhTQw?oc=5",
-      "fuente": "Big Country News |",
-      "fecha": "2026-12-29T11:12:50.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6: I Drove On GTA 6 Cars For 76 Hours And Here Are My Favorite Cars",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNVJuMDJYby1ReXRBV2ExcHZiY2JUWlJRbkQ3LVNxRUJxYXdxeG1mQWozbGlqUldmSHdldENaTG9OU1dHMURXbEpvOVhOTElfT1Y5Nk41OXZ4TmstUGpXbDRicUc2cUE4OEJqOGIzMWJabXVFRUdHZU0xUGFyR1Z1SEd2N2pjR1k?oc=5",
-      "fuente": "HotCars",
-      "fecha": "2026-12-29T11:00:19.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Si juegas a GTA 6 de aquí al 31 de diciembre consigue estos regalos de Rockstar",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUFl4bHlIOUEwTUxBdnplRzhGSFRFTFZGbW0teW41Qjh0SmlsRmNRUE1OS0FyU1lROW53Z3kzbVVGalFHa2s5akE4ZHgweDE0VldrbngyRndqdGt5bVNQbVVGNTNFYnlodXY1VEVZbXpwODRRYm9QeVpmZnhpU203WHo5RWZwNUxOMXAyTTdZQUt4VUN1VVhwSmZxekEtTWVLc1I0dG5yZmQydUk?oc=5",
-      "fuente": "Generacion Xbox",
-      "fecha": "2026-12-29T10:49:03.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Un actor de GTA 6 demanda a Rockstar Games por utilizar su apariencia sin permiso",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdlliN015RXNFX0FaZ0ZZdGRtSFFEdTQ5NV9aTmZ2QUVOMV9yY0xyYjJiX2pvTmkzdmZKWVRyWlRDZEQzUzg2RDhESENHTTlGQ0pwOVBlR0xacGNLeEhnQUNMMUJncjczOFFkZndTZV9PM3lRMGMyTS1aU0tSd01NYllyTlhlMVd1LXRrMGFfb1RKY0xXVU1ER2RtX1l3VTdmMjk0alJ0NnU0ZDJJQmJrU3RFMVdPSlh3ME9LVjljbmtJSzgyNm5B0gHbAUFVX3lxTE1JVC1uWEVtMEVEWGJ5MHE0M0l0aHFlRmo1SUxUYlZrdGpvcmJCeWtHcHVmWnhQcG54MkUtYzE4QkVpMDc3M05Mc0h2bmxHX2RhUnY3Q3ZVLUhuM1J1ZkVSV3lObWdFaHdzY1JfemJsZndBYzduNENOS0lZSlI1NkhlcVNrdnhISncxUnIxLVBQNS13YzFuNDdOeWlmZnV1T1hBbjNzWmE5aUp0YjRlN0trOFN1ekljcEgteGRKczNoTUlGamxQTzFsRF9QdHd0V09vSlJTTWFQNlBBbw?oc=5",
-      "fuente": "Diario AS",
-      "fecha": "2026-12-29T10:45:59.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Adiós al viñeteado negro: GTA VI esconde un ajuste gráfico que podría cambiar por completo su aspecto",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWk5uRm9SRWoxX0F6NWdmMEdRdXFWalB3N2NBb24wdi13T2ZTVXhqNzF4OGRwU1BlQXZndTYzZUVXX25jSnN3YTJEMHlRcmhndWZtWDBIYVE2VWl3VWtOSG9kYk5zNGZUck9uVGllWDQ5Yl9ZbExwUGhjd2ZlRE1yTlc1V1h4QTY4Njl1Snc0SDItZXk0Si1ITnFQSmRpQ2J0Y0o3M1ZNQnFiM2dKZzZjeWRvYk1RNzRkTXU4clJOSkUtaGhFQTNSS05ZajJyck5fbzB5WlZXVml5d9IB3wFBVV95cUxQQUpxYndMTkZ4cVlaeGZONEx5ZWllOXVJcXI3b2pwNDlYOTNKTzR2aDRlMFZKdXdqRTRGZVh0ZW1BUXUxLXU4MzItVVptRlp0OXVxQXM2ZHA2ald2YThhSTFVemxOOVBMbWVqQWp6bEVXTm1jUndka0lwZkpUTTB0dTBVczBLTlVON2pxVzMtUjFIR2l4R0pZcmNCN0ZoRzZra3NISWxpa0Q4czlmNlRDaVN2RXczbXVabmZrblR0NTAzcENmRUxTNk5XcUNKVl9rcWx5bG5ESUF5N0JfUEpN?oc=5",
-      "fuente": "Areajugones",
-      "fecha": "2026-12-29T10:31:20.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "A Complete Guide To Capturing Incredible Photos In GTA 6's Photo Studio",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQczBkSUxFdVRjWGExNHA0Y2VZTlNOQ3NOV0NGanBVNVR6ajZYSmVsazVPcnFmSGlUdDNIeFJCcDdRSGh2T2c0a2JESWNkU25ZZjFVdzQyM01iSEc0Skt6Snlfb2VwMXFGQUpnbHAwRTYzMHJUSlBqQWpmNFo5cDVYQ2d0bFNxdw?oc=5",
-      "fuente": "TheGamer",
-      "fecha": "2026-12-29T10:30:22.000Z",
-      "imagen": "",
-      "categoria": "Guías"
-    },
-    {
-      "titulo": "Un actor de 'GTA VI' revela por qué Rockstar no quiere hacer una película de 'Grand Theft Auto'",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaUFzSGR4SmZOSXQySmJMdlItTUpGcTNSS1FQMnN6dFh0aHJoZmpyVzNSVjlOX255Sk9lZkNYTVZQQklZemRtTm0yakphQkR6MFU5MmFVaDhGaGhSNWhsUkFGQVliMzd1QkFXQjV2UTlnMXBya0ttODdHcGlNMWR1V0djYXhKWkVHX21MTTlaTDVWY0RPWGFCWWZkX09MS3p0RjZUWkZvVFlsZlpQd1VwZzU0WjIyV2c0c0ZHbDhLdTRhUDA4M2xOV0hUNG5kMHJMem1VUWR5NXctZm1XRkZsb0lkWFpROWM?oc=5",
-      "fuente": "El Séptimo Arte",
-      "fecha": "2026-12-29T10:25:04.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Doctors Send Letter to Sam Houser Over GTA VI Hospital Violence",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOEsyLW9ESVdqV3h2U1lGX1g1RG1CbTlRdU1hRnhId2wwQklMdFFSNGlQR2hZcE10bHFHcTA4ZUNqajk4aDBzVmVhRGdGckRlLVN3WEVrX1VMSzNCY3RUVkU1TFl3RV95R1B0WFVSOUNtaW5aTEo2ZVdmYjd6cGJmMmJtU3F5Y0JSSHNCOTliZzNGZlRK?oc=5",
-      "fuente": "RockstarINTEL",
-      "fecha": "2026-12-29T10:06:52.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 esconde cuatro motos con los colores de MotoGP: así puedes conseguir las de Marc Márquez y Jorge Martín",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CcmNOY1lnZFh5UDA2RVJkd1paazBvaHdzU2dCbmRkbUM0d0NTSWI0WExrOEhsY0tMckpQa2FaUFRmeVF1MlVOYXM3VTUxbngyWThaZmdHUGN6dlVpWWU1Y2hrZXJ5RFg2dWpjQXFoNA?oc=5",
-      "fuente": "SoyMotero.net",
-      "fecha": "2026-12-29T10:04:58.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Nexus Mods Is Getting Ready for GTA VI With a New Dedicated Hub",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV1ZUd2xsWkcwdWpETDYyTWcwQWdMTVZRcW96Ykh0X3RIdTFpcC1XeTVEU05zejRITmtvakdpMkpWSUZ1U3JyaWZXMHk1b0I4QUZyel9RbUkwSGFrU243VnhTbUw1cUJoR3g4Ql9Zdnk0RmhqVWxnNWptWVlVUXRoZVZINEl3Y0l3Q2RvYndzeEtxYzk3?oc=5",
-      "fuente": "RockstarINTEL",
-      "fecha": "2026-12-29T10:03:51.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
