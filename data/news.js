@@ -2,8 +2,26 @@
    (GitHub Actions lo reescribe cada pocas horas). Los elementos con
    "fijo": true se conservan siempre. */
 window.GTA_NEWS = {
-  "actualizado": "2027-01-01T23:39:45.487Z",
+  "actualizado": "2027-01-02T06:20:08.959Z",
   "items": [
+    {
+      "titulo": "Modders logran jugar a GTA 6 dentro del propio GTA 6 en PC gracias a ViceBox - Video y Screenshots",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jak1wWVlRR0xrM0gwVUJSWmVZZW41VmdpRmdOMnlPbWt3Z3VFbkNMcjJUUVpsYlJwdFhrM3JCa3lacFhMOUljWVRhOGFFanZhX2NUQm9jUHhnTEVFR3dwbkV6bE1zM1ZKZkRFVWllUkQwQQ?oc=5",
+      "fuente": "PC Master Race Latinoamérica",
+      "fecha": "2027-01-02T02:46:39.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "¡Rosca de reyes al estilo GTA VI!",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LMTFCU1lBeFR2MDB4QVVVQXd0Vmc1OXR5SGxJRnNKaEtHTEhiQUZTTEVnWHpuLU9wYm5wQkh5T1Y0SGZQRi1sZk50NnlacmdwbHpCYW1TRVBzVWl5UThHVkFJT05nY1RPRWNz?oc=5",
+      "fuente": "Tabasco HOY",
+      "fecha": "2027-01-02T02:03:45.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
     {
       "titulo": "Los fans esperan que el CEO de Take-Two anuncie novedades sobre GTA 6 para PC o GTA Online en la conferencia inaugural del CES 2027",
       "resumen": "",
@@ -57,6 +75,15 @@ window.GTA_NEWS = {
       "fecha": "2027-01-01T20:17:02.000Z",
       "imagen": "",
       "categoria": "Noticias"
+    },
+    {
+      "titulo": "Cómo \"GTA VI\" resucitó un clásico pop de 2015 y lo llevó al Billboard Hot 100 por primera vez",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOXdUaVJMNm5MQUNTSm0xZlpILURyQmtSUlhiQmlwbkZDMzJINW5oWXlVSW14N3FwSlVVcEg2azZEUkNod2k3ZjlTOERYb2dBcW1IdjZLRmRfdEdhMldZXzRIQU5pZ1BvUmVjWDctVDV3WWhGazM2a0NKQnM0Si1CcmJ6SlcxUEtrYlUwUk5VMEQ2NnlBUmliRnZlbVNJa0VhUzUzblhpV19ELWpOMDFpQjdFZ3plbS1hMWlzdnBWN3JqX2Iz0gHKAUFVX3lxTE5nQWJBNmhUc0VZSy1WZ2FzRkNneGlhRGIxc1NEQ1ExUE1nbUlqRW83R2dBbDM3LUNlQm9wcXdsNDlIelF0bUhmUFVIQURlMEZVT1lBUkk3NlpGS0JmSVY3eFZWZHpyV1Q0am91TXVkR2dMUGNxQkF4U0daTDM0aFBUYmRIOWhaaEwwX3pRNkM2ZklUTnU4V0NpUVFmU2I0X1IyLWpIM0NDbUg1RmdTQlFIVGFpZkkzTS1EQl83NDdMU2xROWpEMFBzTFE?oc=5",
+      "fuente": "Rock&Pop",
+      "fecha": "2027-01-01T19:20:29.000Z",
+      "imagen": "",
+      "categoria": "Guías"
     },
     {
       "titulo": "GTA 6: dónde encontrar la pistola de Raúl y sus gafas de sol, incluso después del final",
@@ -189,6 +216,15 @@ window.GTA_NEWS = {
       "resumen": "",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcXJNZ3dmOGxHcTF6UlF0VVpBYnBsM013V2NfcFRwbXlDS2dPN0dwemFoeWZrWjFkd3BXeFJ1WDdVSXU4cFl5QUw4LU5qcXlpeW9scVFlcVd4azR4RkQzWi1pdEwwaXZKRHBIUXEzSEdFWHRaTHFKQlNfa0psNXctSHRTWjV1dUFCNFhadFFaUUVsZTRfQ0tybmMzNVgwb3JGZjNaV19OQzFSMm5uZ1BoeDU1c3JueDJ2TGZMdUFlN3kxM3c4dmFkaHBEV2oyWDdBWlR0cV9oMUFzTUhNa2ZFdTh5WWV3UG1sZWVvak8tdFI0WFBRS3F0R0ROc0lYUms?oc=5",
       "fuente": "Hobbyconsolas",
+      "fecha": "2027-01-01T14:00:00.000Z",
+      "imagen": "",
+      "categoria": "Noticias"
+    },
+    {
+      "titulo": "Everyone's talking about GTA 6, but these indie devs are looking elsewhere",
+      "resumen": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONmE4M1lfeG83ZEZscTM4cUY2YXo4UWNzUV90Q0hqZHpnOTByUDlOWTF4S0ItQlg4TTBlMXdObmlBc3hGci1JR2lEYnJkMnk1LVlxOE1NMUdyWTB2bUJTZW1JZEsyQmdlaVNuZXdkQ1VLbWh6NTZGMmNBSWRUXzlobWhzd0M0aW9GaUx4X0VQeUhwWmhDQk1TVXBWSk0yWnFYRV9pR2JTX2ItN2ROZEE?oc=5",
+      "fuente": "Creative Bloq",
       "fecha": "2027-01-01T14:00:00.000Z",
       "imagen": "",
       "categoria": "Noticias"
@@ -658,42 +694,6 @@ window.GTA_NEWS = {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd0o1dENfd3BHRHNaODNhSXd0QkJsR05mcEhsTzl4RXNraC1iWDlrcnhlVTRmQ0M1M085TV8yQXpvbml4WU9Xd0tUbDFqemxLUVhnQm0tbFZ6ck90bExJUC0zWUJ0cjhNSExaYm1CTklScGtBaVhHdlFjVi10ZGJSbzY1S2tpNVNLMEhkQnNwUUNyaEJUdzNfLXdyWkRyX083S0ZFMm9EakpmTWxWQjZmSmhlbHBpMS1BNHNwRkZLYURZQ1puUUJFVzl3?oc=5",
       "fuente": "Notebookcheck.org",
       "fecha": "2026-12-31T14:45:00.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Los cambios secretos de GTA 6 no han sentado bien y los jugadores piden a Rockstar que rectifique",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUF9fSGtpdFBVWHpHaDhyRDB0XzBvY19hZnVUSjg5NVRzZ0gwN3o5MEFFem9tVjl2aXREZ3UzNlh6ZURQMTlxVnhrTUt4UkRsNU5lZWUzdV9lcUg1eWNNY2QzZDVuNGxDSVZtWkJKelBHNFpWR0gwTHRTUWZIXy1qQzQyRVRMMnNxV3Q1X3dsTmhMdGYyellXRnpwNWZYVGE1YVRxZU9SZ3AwZ1BPc1dlMnJEaGFaaW1TTDdLelZpakxCdUk?oc=5",
-      "fuente": "Generacion Xbox",
-      "fecha": "2026-12-31T14:42:44.000Z",
-      "imagen": "",
-      "categoria": "Trucos"
-    },
-    {
-      "titulo": "El protagonista de GTA 6 elige el mejor disco de rock del 2026 y se rinde ante esta banda: \"Pucha que amo estas canciones\"",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMWpTa1NlZUg3eWQ5V2JjY0h5R1gwRlZnZ0ZoLWZHbFNCb0ZNWFdJTUdyal9pSktUaXJkbVIzVFNZV2JUQ1Zsd2hNeVJvTzdoSDl0eE9RUkNNQUVIYUpjbWF1V2RGak95b0d0NjYyMWloekluVUNTUERtYUJLbGZocmRyZ3MzUmdfeFc1a0FIc2tfM0NoaFN1RElzTjZPV2E5aGhxVlZzbG9OLVFib3FvclpjRUFDR3pCVGUzUnZPdmpUTlVhU1RtOXhOVm9NQzFDUWZOTTM2V0JfcVlBYXFNZVZ3X2FocGdubnfSAe8BQVVfeXFMUFhYdGlqZktxRmlkS1cyNmJXOVpEeVpnWmtVMUZ0OFlVajllbVF2ZVMtdE5HUWtwRUtDSGJGOXZtY3hBZHFpMEp5Q2ZHc1RhU2hONUd1aU5TanVZOUFxbFRoVGktdklHNkEtdVBURi1GTDdsdTc2SVRUWS1WV2lZV1VqdTBjVXVDZjZmR1p3N1dmWnVvZ3ZJUTB4MUpCZHpoR2UwOGVObk1vUjY4eTgzZFhzaF9CZWNseXZHNUczUTR2RG5wQU03dlZZa2lNVzlvaGdOV2dfU3NqcTdjQ1VHTHZpNHYyaU16X3pjMllKLXM?oc=5",
-      "fuente": "Rock&Pop",
-      "fecha": "2026-12-31T14:35:18.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "Actor de GTA 6 se defiende de las críticas luego de decir que jugar videojuegos es perder el tiempo: “pueden dejar de seguirme y no apoyar mi trabajo”",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOelhudVN0ckdoWVhUaVVtcW10d21BQWNSVFA0c2tsWXRSdnJUdGtEbHFfS2luVHNlTUc5Y1JTTGVfdlgzWU44cndJQmdUcUJ5ZFJLSmVSWXJXZHVfblhwUDZNVkIyVXVZeXV4cTJHYmtualZaUUtkdDBSbjVoMjUzZVZoM05XVXdtdW5qTkR4M0RnZ3AyNGJkM1h1azNHZ2NoSUZWd09KWEM1SnluRWdBQ1NTR2VIUi1GU0E3OTBmSVJmaF90aThRYXF0UmNlMjJrbzV2b3d4STVidC1pR0ZiMDBBUFRJSElYM0JhdWJraFgyXzhuZFFoUEpLVXRqZzdzeEItSmhZOURDWDJ6QVE?oc=5",
-      "fuente": "LEVELUP",
-      "fecha": "2026-12-31T14:33:21.000Z",
-      "imagen": "",
-      "categoria": "Noticias"
-    },
-    {
-      "titulo": "GTA 6 \"Expansion Packs\" Mentioned In New Trademark Filing",
-      "resumen": "",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40N3UzdXl4SFItZUVOVzRxVUVRZG8yWHBvb2gwdnVpQURQZzViRlJ1QW5EOTBuaXk2eVM1c2YzSzBjeGprVXZJLWcxc2JqWHVFOG5nOTNaek5IdkxUVjlfeUJBeVpCaVRSWnVvWEdTQTdIQ2s5eDFudDM4cw?oc=5",
-      "fuente": "ScreenRant",
-      "fecha": "2026-12-31T14:29:18.000Z",
       "imagen": "",
       "categoria": "Noticias"
     },
